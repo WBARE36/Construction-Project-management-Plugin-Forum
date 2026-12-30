@@ -1,0 +1,35 @@
+name: Collaboration enquiry
+description: Reach the maintainer about a custom plugin, pilot, integration, workshop or partnership.
+title: "[Collaboration] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Give a general example only. Leave out contact details, commercial terms, budgets, project names, files and client information. For private enquiries, [email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Collaboration).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to discuss?
+      options:
+        - Custom plugin for a team or project
+        - Paid pilot for one workflow
+        - Custom integration or report
+        - Team training
+        - Sponsored open-source improvement
+        - Research or community contribution
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would help your team?
+      placeholder: Our planners would like to compare two schedule exports and explain any milestone movement.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public request
+      options:
+        - label: I have removed sensitive project and personal information.
+          required: true

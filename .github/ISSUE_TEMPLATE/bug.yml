@@ -1,0 +1,27 @@
+name: Report a reproducible issue
+description: Share synthetic input and a result we can check.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Please remove all real project information. For sensitive reports, follow SECURITY.md.
+  - type: input
+    id: environment
+    attributes:
+      label: Plugin, version, host and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and smallest fictional example
+      description: Provide a command or prompt and a few synthetic rows.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual and expected results
+      description: Include the arithmetic or the evidence rule you expected.
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+id,task,owner,days,after
+A10,Coordinate ceiling,Design lead,2,
+A20,Replace duct section,MEP lead,4,A10
+A30,Install signs,Fit-out lead,3,
+A40,Witness integration test,Commissioning lead,2,A20 A30
+A50,Operator walkthrough,Facilities lead,1,A40
