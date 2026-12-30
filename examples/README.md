@@ -7,9 +7,9 @@ This project is fictional. The review date is 15 June 2026. Every figure below c
 Run these commands from the project root. The second writes a new file and refuses to overwrite an existing one.
 
 ```sh
-python pourframe.py demo
-python pourframe.py demo --format html --out review.html
-python pourframe.py demo --format json
+python icpp.py demo
+python icpp.py demo --format html --out review.html
+python icpp.py demo --format json
 ```
 
 The [Markdown snapshot](report.md) and [HTML snapshot](report.html) are checked against the current code in the test suite. Download the HTML to use the review-only filter.
@@ -27,7 +27,7 @@ The [Markdown snapshot](report.md) and [HTML snapshot](report.html) are checked 
 Copy the six CSV files into a new private folder. Change A10 from two days to four. Leave A30 unchanged. Run the following command with your copy.
 
 ```sh
-python pourframe.py report private/experiment --as-of 2026-06-15 --only controls
+python icpp.py report private/experiment --as-of 2026-06-15 --only controls
 ```
 
 The finish boundary should move to 26 June, and A30 should now have five days of float. Restore the original duration before testing a different scenario.

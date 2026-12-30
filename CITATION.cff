@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If Pourframe supports your research, please cite the version you used."
-title: "Pourframe — Construction Project Management Plugins"
+message: "If ICPP supports your research, please cite the version you used."
+title: "Intelligent Construction Project Plugins (ICPP)"
 type: software
 repository-code: "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
-url: "https://pourframe.wahidbillah-edu.chatgpt.site/"
+url: "https://icpp.wahidbillah-edu.chatgpt.site/"
 authors:
   - family-names: "Billah"
     given-names: "Wahid"
     website: "https://github.com/WBARE36"
-version: "0.1.0"
+version: "0.2.0"
 license: MIT
 keywords:
   - construction project management

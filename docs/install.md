@@ -2,6 +2,8 @@
 
 Use the [standalone demo](../README.md) without an agent, or use one or more skills through a compatible host. The six plugins are independent. None requires an MCP server.
 
+Upgrading from the original release? See the [migration notes](../CHANGELOG.md).
+
 ## Install from GitHub
 
 For the Field plugin, run the two commands for your host. Review the [source](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) before enabling a plugin. If a team policy restricts external marketplaces, consult your administrator.
@@ -10,14 +12,14 @@ For the Field plugin, run the two commands for your host. Review the [source](ht
 
 ```sh
 codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-codex plugin add pourframe-field@pourframe
+codex plugin add icpp-field@icpp
 ```
 
 **Claude Code session**
 
 ```text
 /plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-/plugin install pourframe-field@pourframe
+/plugin install icpp-field@icpp
 ```
 
 This is a community marketplace. You can also clone the repository and register a local copy using the instructions below.
@@ -28,13 +30,13 @@ From the repository root, register the local checkout. Pick only the install com
 
 ```sh
 codex plugin marketplace add .
-codex plugin add pourframe-lead@pourframe
-codex plugin add pourframe-design@pourframe
-codex plugin add pourframe-commercial@pourframe
-codex plugin add pourframe-controls@pourframe
-codex plugin add pourframe-field@pourframe
-codex plugin add pourframe-handover@pourframe
-codex plugin list --marketplace pourframe
+codex plugin add icpp-lead@icpp
+codex plugin add icpp-design@icpp
+codex plugin add icpp-commercial@icpp
+codex plugin add icpp-controls@icpp
+codex plugin add icpp-field@icpp
+codex plugin add icpp-handover@icpp
+codex plugin list --marketplace icpp
 ```
 
 These commands were checked with Codex CLI 0.172.0-alpha.2 in an isolated profile. If your CLI lacks a command, check `codex plugin --help` and your desktop plugin directory. The [OpenAI marketplace](../.agents/plugins/marketplace.json) also supports repository-based discovery. Start a fresh session after installation.
@@ -46,10 +48,10 @@ From the same checkout, validate and install the example plugin. Replace `field`
 ```sh
 claude plugin validate .
 claude plugin marketplace add .
-claude plugin install pourframe-field@pourframe
+claude plugin install icpp-field@icpp
 ```
 
-Open a fresh session. Try `/pourframe-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format. Native Claude installation remains to be tested by a maintainer with Claude Code.
+Open a fresh session. Try `/icpp-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format. Native Claude installation remains to be tested by a maintainer with Claude Code.
 
 ## Other hosts
 
@@ -59,7 +61,7 @@ Every plugin includes a root Agent Plugins 1.0 manifest and standard `skills/<na
 
 Read the skill before running it. The Python checks read CSV and emit JSON. Host file execution, PDF splitting, IFC reading, rendering and image generation depend on separately available tools and explicit permission. Without those tools, use a manual evidence review or a proposed plan.
 
-The bundled scripts can be run from a plugin folder even without an agent. For example, from [the Field plugin](../plugins/pourframe-field/) use the following command.
+The bundled scripts can be run from a plugin folder even without an agent. For example, from [the Field plugin](../plugins/icpp-field/) use the following command.
 
 ```sh
 python skills/field-queue/scripts/check.py skills/field-queue/examples/field.csv --as-of 2026-06-15

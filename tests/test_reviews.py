@@ -6,7 +6,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 
-import pourframe as pf
+import icpp as pf
 
 
 class ReviewTests(unittest.TestCase):
@@ -153,7 +153,7 @@ class ReviewTests(unittest.TestCase):
 
     def test_cli_only_and_overwrite_protection(self):
         dest = self.tmp / "out.json"
-        cmd = [sys.executable, str(pf.ROOT / "pourframe.py"), "demo", "--only", "field",
+        cmd = [sys.executable, str(pf.ROOT / "icpp.py"), "demo", "--only", "field",
                "--format", "json", "--out", str(dest)]
         result = subprocess.run(cmd, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)

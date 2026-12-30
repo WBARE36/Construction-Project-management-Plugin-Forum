@@ -1,4 +1,4 @@
-"""Draw a calendar-day chart from a Pourframe JSON report."""
+"""Draw a calendar-day chart from a ICPP JSON report."""
 
 import argparse
 from datetime import date

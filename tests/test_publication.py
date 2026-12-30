@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from zipfile import ZipFile
 
-from pourframe import ROOT
+from icpp import ROOT
 from tools.site import DOCS, check_archive, verify
 
 
@@ -57,7 +57,7 @@ class PublicationTests(unittest.TestCase):
         issue = project + "/issues/new?template=collaboration.yml"
         self.assertTrue((ROOT / ".github/ISSUE_TEMPLATE/collaboration.yml").is_file())
         pages = ["README.md", "COLLABORATE.md", "docs/index.html"]
-        for plugin in (ROOT / "plugins").glob("pourframe-*"):
+        for plugin in (ROOT / "plugins").glob("icpp-*"):
             manifest = load(plugin / "plugin.json")
             self.assertEqual(manifest["author"], {**author, "url": owner})
             self.assertEqual(manifest["repository"], project)
@@ -80,6 +80,15 @@ class PublicationTests(unittest.TestCase):
         for manifest in ROOT.glob("plugins/*/plugin.json"):
             self.assertEqual(load(manifest)["license"], "MIT")
 
+    def test_upcoming_releases(self):
+        for page in ["README.md", "ROADMAP.md", "docs/index.html"]:
+            body = read(page).lower()
+            for term in ["quantity takeoff plugin", "full project scheduling framework", "awaiting publication"]:
+                self.assertIn(term, body, page)
+        downloads = list((DOCS / "downloads").glob("*.zip"))
+        self.assertEqual(len(downloads), 6)
+        self.assertTrue(all(item.name.startswith("icpp-") for item in downloads))
+
     def test_site_links(self):
         self.assertTrue((DOCS / ".nojekyll").exists())
         for filename in ["index.html", "demo.html"]:
@@ -96,7 +105,7 @@ class PublicationTests(unittest.TestCase):
     def test_catalogue_matches_website(self):
         page = read("docs/index.html")
         matches = re.findall(r'class="entry" data-group="(\w+)"><b>[^<]+</b><code>([^<]+)</code><p>(.*?)</p>', page)
-        actual = [("pourframe-" + group, skill, html.unescape(text)) for group, skill, text in matches]
+        actual = [("icpp-" + group, skill, html.unescape(text)) for group, skill, text in matches]
         with (DOCS / "workflows.csv").open(encoding="utf-8", newline="") as stream:
             expected = [(r["plugin"], r["skill"], r["description"]) for r in csv.DictReader(stream)]
         self.assertEqual(actual, expected)

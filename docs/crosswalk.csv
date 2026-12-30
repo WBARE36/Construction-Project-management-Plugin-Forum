@@ -1,77 +1,77 @@
 number,reference_author,reference_identifier,reference_url,reference_terms,plugin,skill
-1,Constructelligence Lab,construction-skill-finder,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,route-work
-2,Constructelligence Lab,bid-go-no-go,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,bid-screen
-3,Constructelligence Lab,constructability-risk-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,buildability-review
-4,Constructelligence Lab,programme-and-sequencing-options,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,sequence-options
-5,Constructelligence Lab,unit-rate-sanity-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,rate-review
-6,Constructelligence Lab,takeoff-review-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,quantity-review
-7,Constructelligence Lab,change-order-pricing-narrative,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,change-price
-8,Constructelligence Lab,productivity-assumption-stress-test,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,production-test
-9,Constructelligence Lab,value-engineering-options,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,value-options
-10,Constructelligence Lab,design-brief-from-conversation,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,owner-brief
-11,Constructelligence Lab,specification-section-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,spec-outline
-12,Constructelligence Lab,code-and-accessibility-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,access-review
-13,Constructelligence Lab,design-review-agenda,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,design-workshop
-14,Constructelligence Lab,photorealistic-exterior-render,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,exterior-view
-15,Constructelligence Lab,interior-render-iteration,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,interior-options
-16,Constructelligence Lab,render-critique-before-client,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,visual-review
-17,Constructelligence Lab,load-path-sanity-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,structural-query
-18,Constructelligence Lab,mep-coordination-clash-triage,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,services-clash
-19,Constructelligence Lab,schedule-narrative-for-owner,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,owner-programme
-20,Constructelligence Lab,lookahead-constraint-sweep,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,make-ready
-21,Constructelligence Lab,delay-time-impact-narrative,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,delay-chronology
-22,Constructelligence Lab,weekly-progress-report,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-controls,weekly-review
-23,Constructelligence Lab,daily-report-from-notes,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,daily-log
-24,Constructelligence Lab,rfi-drafting,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,rfi-draft
-25,Constructelligence Lab,meeting-minutes-and-action-log,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,meeting-decisions
-26,Constructelligence Lab,punch-list-from-photos,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-handover,punch-review
-27,Constructelligence Lab,closeout-and-om-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-handover,handover-gaps
-28,Constructelligence Lab,defect-and-warranty-claim-response,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-handover,warranty-triage
-29,Constructelligence Lab,drawing-revision-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,revision-check
-30,Constructelligence Lab,inspection-and-test-plan,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,inspection-plan
-31,Constructelligence Lab,spec-to-submittal-register,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,submittal-extract
-32,Constructelligence Lab,submittal-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,submittal-review
-33,Constructelligence Lab,jsha-from-task-description,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,task-risk-review
-34,Constructelligence Lab,toolbox-talk-from-near-miss,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,crew-brief
-35,Constructelligence Lab,method-statement-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,method-review
-36,Constructelligence Lab,site-safety-inspection-report,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-field,safety-observations
-37,Constructelligence Lab,contract-risk-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,contract-matrix
-38,Constructelligence Lab,notice-letter-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,event-notice
-39,Constructelligence Lab,cost-to-complete-forecast,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,cost-forecast
-40,Constructelligence Lab,pay-application-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,payment-review
-41,Constructelligence Lab,subcontract-scope-gap-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,trade-gaps
-42,Constructelligence Lab,subcontractor-prequalification,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,supplier-review
-43,Constructelligence Lab,case-study-from-facts,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,project-story
-44,Constructelligence Lab,proposal-tailoring,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-lead,proposal-review
-45,Constructelligence Lab,ifc-data-extraction-script,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-design,model-inventory
-46,Constructelligence Lab,job-cost-analysis-in-python,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,pourframe-commercial,job-cost-audit
-47,ChineduNlem,orchestrator,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-lead,decision-review
-48,ChineduNlem,state,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-lead,shift-handoff
-49,ChineduNlem,skillify,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-lead,practice-improvement
-50,ChineduNlem,risk,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-controls,risk-review
-51,ChineduNlem,programme,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-controls,critical-path
-52,ChineduNlem,cost,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-commercial,cash-bridge
-53,ChineduNlem,quality,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-field,quality-portfolio
-54,ChineduNlem,hse,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-field,mobilisation-review
-55,ChineduNlem,report,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-controls,monthly-review
-56,ChineduNlem,rfi,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-field,field-queue
-57,ChineduNlem,output,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-controls,report-export
-58,ChineduNlem,investigate,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-field,defect-cause
-59,ChineduNlem,scope,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-lead,scope-boundary
-60,ChineduNlem,careful,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-lead,authority-check
-61,ChineduNlem,retro,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-handover,lessons-review
-62,ChineduNlem,document-release,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,pourframe-handover,release-audit
-63,dleerdefi,/construction:project-setup,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-lead,project-kickoff
-64,dleerdefi,/construction:sheet-splitter,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,sheet-index
-65,dleerdefi,/construction:spec-splitter,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,spec-index
-66,dleerdefi,/construction:schedule-extractor,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,schedule-extract
-67,dleerdefi,/construction:submittal-log-generator,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-field,submittal-dates
-68,dleerdefi,/construction:bid-tabulator,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-commercial,bid-tab
-69,dleerdefi,/construction:bid-evaluator,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-commercial,award-review
-70,dleerdefi,/construction:code-researcher,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,code-sources
-71,dleerdefi,/construction:subcontract-writer,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-commercial,subcontract-brief
-72,dleerdefi,/construction:rfi-drafter,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-field,rfi-answer-check
-73,dleerdefi,/construction:submittal-review,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-field,resubmission-check
-74,dleerdefi,/construction:pe-review,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,package-review
-75,dleerdefi,/construction:tag-audit-and-takeoff,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-design,tag-reconcile
-76,dleerdefi,/construction:construction-guide,https://github.com/dleerdefi/claude-code-construction,MIT,pourframe-lead,team-assessment
+1,Constructelligence Lab,construction-skill-finder,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,route-work
+2,Constructelligence Lab,bid-go-no-go,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,bid-screen
+3,Constructelligence Lab,constructability-risk-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,buildability-review
+4,Constructelligence Lab,programme-and-sequencing-options,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,sequence-options
+5,Constructelligence Lab,unit-rate-sanity-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,rate-review
+6,Constructelligence Lab,takeoff-review-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,quantity-review
+7,Constructelligence Lab,change-order-pricing-narrative,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,change-price
+8,Constructelligence Lab,productivity-assumption-stress-test,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,production-test
+9,Constructelligence Lab,value-engineering-options,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,value-options
+10,Constructelligence Lab,design-brief-from-conversation,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,owner-brief
+11,Constructelligence Lab,specification-section-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,spec-outline
+12,Constructelligence Lab,code-and-accessibility-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,access-review
+13,Constructelligence Lab,design-review-agenda,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,design-workshop
+14,Constructelligence Lab,photorealistic-exterior-render,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,exterior-view
+15,Constructelligence Lab,interior-render-iteration,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,interior-options
+16,Constructelligence Lab,render-critique-before-client,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,visual-review
+17,Constructelligence Lab,load-path-sanity-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,structural-query
+18,Constructelligence Lab,mep-coordination-clash-triage,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,services-clash
+19,Constructelligence Lab,schedule-narrative-for-owner,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,owner-programme
+20,Constructelligence Lab,lookahead-constraint-sweep,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,make-ready
+21,Constructelligence Lab,delay-time-impact-narrative,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,delay-chronology
+22,Constructelligence Lab,weekly-progress-report,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-controls,weekly-review
+23,Constructelligence Lab,daily-report-from-notes,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,daily-log
+24,Constructelligence Lab,rfi-drafting,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,rfi-draft
+25,Constructelligence Lab,meeting-minutes-and-action-log,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,meeting-decisions
+26,Constructelligence Lab,punch-list-from-photos,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-handover,punch-review
+27,Constructelligence Lab,closeout-and-om-checklist,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-handover,handover-gaps
+28,Constructelligence Lab,defect-and-warranty-claim-response,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-handover,warranty-triage
+29,Constructelligence Lab,drawing-revision-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,revision-check
+30,Constructelligence Lab,inspection-and-test-plan,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,inspection-plan
+31,Constructelligence Lab,spec-to-submittal-register,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,submittal-extract
+32,Constructelligence Lab,submittal-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,submittal-review
+33,Constructelligence Lab,jsha-from-task-description,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,task-risk-review
+34,Constructelligence Lab,toolbox-talk-from-near-miss,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,crew-brief
+35,Constructelligence Lab,method-statement-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,method-review
+36,Constructelligence Lab,site-safety-inspection-report,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-field,safety-observations
+37,Constructelligence Lab,contract-risk-review,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,contract-matrix
+38,Constructelligence Lab,notice-letter-draft,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,event-notice
+39,Constructelligence Lab,cost-to-complete-forecast,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,cost-forecast
+40,Constructelligence Lab,pay-application-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,payment-review
+41,Constructelligence Lab,subcontract-scope-gap-check,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,trade-gaps
+42,Constructelligence Lab,subcontractor-prequalification,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,supplier-review
+43,Constructelligence Lab,case-study-from-facts,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,project-story
+44,Constructelligence Lab,proposal-tailoring,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-lead,proposal-review
+45,Constructelligence Lab,ifc-data-extraction-script,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-design,model-inventory
+46,Constructelligence Lab,job-cost-analysis-in-python,https://github.com/constructelligence-lab/construction-agent-skills,CC BY 4.0,icpp-commercial,job-cost-audit
+47,ChineduNlem,orchestrator,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-lead,decision-review
+48,ChineduNlem,state,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-lead,shift-handoff
+49,ChineduNlem,skillify,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-lead,practice-improvement
+50,ChineduNlem,risk,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-controls,risk-review
+51,ChineduNlem,programme,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-controls,critical-path
+52,ChineduNlem,cost,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-commercial,cash-bridge
+53,ChineduNlem,quality,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-field,quality-portfolio
+54,ChineduNlem,hse,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-field,mobilisation-review
+55,ChineduNlem,report,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-controls,monthly-review
+56,ChineduNlem,rfi,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-field,field-queue
+57,ChineduNlem,output,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-controls,report-export
+58,ChineduNlem,investigate,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-field,defect-cause
+59,ChineduNlem,scope,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-lead,scope-boundary
+60,ChineduNlem,careful,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-lead,authority-check
+61,ChineduNlem,retro,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-handover,lessons-review
+62,ChineduNlem,document-release,https://github.com/ChineduNlem/claude-civil-pm-skills,MIT,icpp-handover,release-audit
+63,dleerdefi,/construction:project-setup,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-lead,project-kickoff
+64,dleerdefi,/construction:sheet-splitter,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,sheet-index
+65,dleerdefi,/construction:spec-splitter,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,spec-index
+66,dleerdefi,/construction:schedule-extractor,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,schedule-extract
+67,dleerdefi,/construction:submittal-log-generator,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-field,submittal-dates
+68,dleerdefi,/construction:bid-tabulator,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-commercial,bid-tab
+69,dleerdefi,/construction:bid-evaluator,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-commercial,award-review
+70,dleerdefi,/construction:code-researcher,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,code-sources
+71,dleerdefi,/construction:subcontract-writer,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-commercial,subcontract-brief
+72,dleerdefi,/construction:rfi-drafter,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-field,rfi-answer-check
+73,dleerdefi,/construction:submittal-review,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-field,resubmission-check
+74,dleerdefi,/construction:pe-review,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,package-review
+75,dleerdefi,/construction:tag-audit-and-takeoff,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-design,tag-reconcile
+76,dleerdefi,/construction:construction-guide,https://github.com/dleerdefi/claude-code-construction,MIT,icpp-lead,team-assessment

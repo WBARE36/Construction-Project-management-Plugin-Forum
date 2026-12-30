@@ -1,0 +1,23 @@
+{
+  "name": "icpp-handover",
+  "version": "0.2.0",
+  "description": "Track commissioning, operator readiness, warranty, closeout and asset records.",
+  "author": {
+    "name": "Wahid Billah",
+    "url": "https://github.com/WBARE36",
+    "email": "wahidbillah.edu@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "icpp",
+    "construction",
+    "project-management",
+    "handover",
+    "commissioning",
+    "closeout",
+    "construction-project-management"
+  ],
+  "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
+  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+}

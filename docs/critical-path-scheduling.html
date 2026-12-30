@@ -2,24 +2,24 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Calculate the critical path and total float | Pourframe</title>
+<title>Calculate the critical path and total float | ICPP</title>
 <meta name="description" content="Work through a five-activity construction schedule. Calculate the nine-day critical path and see why signage has three calendar days of total float.">
 <meta name="author" content="Wahid Billah">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://pourframe.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html">
-<meta property="og:site_name" content="Pourframe">
+<link rel="canonical" href="https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html">
+<meta property="og:site_name" content="ICPP">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Calculate the critical path and total float | Pourframe">
+<meta property="og:title" content="Calculate the critical path and total float | ICPP">
 <meta property="og:description" content="Work through a five-activity construction schedule. Calculate the nine-day critical path and see why signage has three calendar days of total float.">
-<meta property="og:url" content="https://pourframe.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html">
-<meta property="og:image" content="https://pourframe.wahidbillah-edu.chatgpt.site/site/social.png">
-<meta property="og:image:alt" content="Pourframe construction project management plugins with an isometric concrete frame">
+<meta property="og:url" content="https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html">
+<meta property="og:image" content="https://icpp.wahidbillah-edu.chatgpt.site/site/social.png">
+<meta property="og:image:alt" content="ICPP construction project management plugins with an isometric concrete frame">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Calculate the critical path and total float",
-  "url": "https://pourframe.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html",
+  "url": "https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html",
   "description": "Work through a five-activity construction schedule. Calculate the nine-day critical path and see why signage has three calendar days of total float.",
   "author": {
     "@type": "Person",
@@ -31,13 +31,13 @@
       "https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en"
     ]
   },
-  "mainEntityOfPage": "https://pourframe.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html",
-  "image": "https://pourframe.wahidbillah-edu.chatgpt.site/site/social.png",
+  "mainEntityOfPage": "https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html",
+  "image": "https://icpp.wahidbillah-edu.chatgpt.site/site/social.png",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "WebSite",
-    "name": "Pourframe",
-    "url": "https://pourframe.wahidbillah-edu.chatgpt.site/"
+    "name": "ICPP",
+    "url": "https://icpp.wahidbillah-edu.chatgpt.site/"
   }
 }</script>
 <link rel="icon" href="site/icon.png">
@@ -45,7 +45,7 @@
 </head>
 <body class="guide">
 <header><div class="wrap">
-<nav aria-label="Main"><a href="index.html" class="brand"><img src="site/icon.png" alt="">Pourframe</a>
+<nav aria-label="Main"><a href="index.html" class="brand"><img src="site/icon.png" alt="">ICPP</a>
 <a href="index.html#guides">Examples</a><a href="index.html#plugins">Plugins</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">GitHub</a></nav>
 <div class="guide-head"><div class="tag">Project controls &nbsp;/&nbsp; Worked example</div>
 <h1>Calculate the critical path and total float</h1><p>A three-day signage task can start three days later without delaying the clinic walkthrough. The ceiling and duct work determine when testing can start.</p></div></div></header>
@@ -61,9 +61,9 @@
 <h2>Where does the float come from?</h2><p>Signage can finish as late as day 6. Its earliest finish is day 3, so its total float is 6 − 3 = 3 calendar days. A10, A20, A40 and A50 have zero float. The finish boundary is the start of 24 June.</p>
 <p>In a copy, increase A10 from two to four days. The finish moves to day 11. Signage now has five days of float. This simplified model uses calendar days and finish-to-start links without lags. Review working calendars, resource limits and contractual constraints separately.</p>
 <h2>Reproduce the result</h2>
-<p>Use Python 3.10 or newer. From the root of the <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">Pourframe repository</a>, run this command to review only the controls register.</p>
-<pre><code>python pourframe.py report examples/cedar-quay --only controls --as-of 2026-06-15</code></pre>
-<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/examples/cedar-quay/activities.csv">Inspect activities.csv</a><a href="demo.html">See the full report</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/main/plugins/pourframe-controls">Explore the plugin</a></div></section>
+<p>Use Python 3.10 or newer. From the root of the <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">ICPP repository</a>, run this command to review only the controls register.</p>
+<pre><code>python icpp.py report examples/cedar-quay --only controls --as-of 2026-06-15</code></pre>
+<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/examples/cedar-quay/activities.csv">Inspect activities.csv</a><a href="demo.html">See the full report</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/main/plugins/icpp-controls">Explore the plugin</a></div></section>
 <section><h2>Related examples</h2><div class="guide-links"><a href="construction-rfi-review.html"><span>Field operations</span><strong>Review overdue RFIs and missing closure evidence</strong></a><a href="construction-cost-forecast.html"><span>Commercial review</span><strong>Compare a construction cost forecast with budget</strong></a></div></section>
-</main><footer><div class="wrap row"><a href="index.html">Pourframe</a><a href="index.html#collaborate">Discuss a custom plugin with Wahid Billah</a></div></footer>
+</main><footer><div class="wrap row"><a href="index.html">ICPP</a><a href="index.html#collaborate">Discuss a custom plugin with Wahid Billah</a></div></footer>
 </body></html>

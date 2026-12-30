@@ -1,5 +1,14 @@
 # Roadmap
 
+## Developed and awaiting publication
+
+Wahid Billah has developed two additional tools. Neither is included in the current downloads. Release dates have yet to be announced.
+
+| Upcoming tool | Related capability available today |
+| --- | --- |
+| Quantity takeoff plugin | [Review an existing quantity takeoff](plugins/icpp-commercial/skills/quantity-review/SKILL.md) |
+| Full project scheduling framework | [Check critical path and float on a simplified network](plugins/icpp-controls/skills/critical-path/SKILL.md) |
+
 ## Next validation work
 
 1. Have a site engineer and a quantity surveyor independently reproduce the clinic example. Record disagreements with the expected result.

@@ -1,14 +1,20 @@
-![Pourframe building frame and four levels of construction](assets/cover.png)
+![Intelligent Construction Project Plugins (ICPP) and a four-storey structural frame](assets/cover.png)
 
-# Pourframe · Construction Project Management Plugins
+# Intelligent Construction Project Plugins (ICPP)
 
-**Six general-purpose AI plugins for construction project management.** Pourframe helps construction teams review RFIs, drawing revisions, costs, schedules and handover records. Use 84 agent skills with Codex or Claude Code, or run six Python checks offline.
+**Six general-purpose AI plugins for construction project management.** ICPP helps construction teams review RFIs, drawing revisions, costs, schedules and handover records. Use 84 agent skills with Codex or Claude Code, or run six Python checks offline.
 
-**Need a custom plugin?** [Email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Custom%20plugin) to discuss a version tailored to your team’s workflows, templates or reports.
+**Need a custom plugin?** [Email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20plugin) to discuss a version tailored to your team’s workflows, templates or reports.
 
-[**Project website**](https://pourframe.wahidbillah-edu.chatgpt.site/) · [Sample report](examples/report.md) · [Install](docs/install.md) · [Browse skills](docs/skills.md) · [Project templates](templates/README.md) · [Collaboration options](COLLABORATE.md)
+[**Project website**](https://icpp.wahidbillah-edu.chatgpt.site/) · [Sample report](examples/report.md) · [Install](docs/install.md) · [Browse skills](docs/skills.md) · [Project templates](templates/README.md) · [Collaboration options](COLLABORATE.md)
 
 Maintained by **[Wahid Billah](https://github.com/WBARE36)**, Civil Engineer. MIT licensed.
+
+## Upcoming releases
+
+I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. I’ll share the download links here when they’re available.
+
+The six plugins available today include a [quantity review skill](plugins/icpp-commercial/skills/quantity-review/SKILL.md) and a [critical path check](plugins/icpp-controls/skills/critical-path/SKILL.md). The two upcoming tools are separate releases.
 
 ## Try a project review
 
@@ -22,7 +28,7 @@ cd Construction-Project-management-Plugin-Forum
 From a local checkout, run the fictional Cedar Quay Clinic project with Python 3.10 or newer. The checks use the standard library and need no account or API key.
 
 ```sh
-python pourframe.py demo
+python icpp.py demo
 ```
 
 | Question at the weekly meeting | Evidence from the sample |
@@ -36,12 +42,12 @@ python pourframe.py demo
 
 ![Nine-day schedule showing the critical activities and three days of float on signage](examples/sequence.svg)
 
-Follow a worked example with the original records. [Review overdue RFIs](https://pourframe.wahidbillah-edu.chatgpt.site/construction-rfi-review.html) · [Calculate critical path and float](https://pourframe.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html) · [Check a cost forecast](https://pourframe.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
+Follow a worked example with the original records. [Review overdue RFIs](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html) · [Calculate critical path and float](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html) · [Check a cost forecast](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
 
 [Trace the figures to the six input files](examples/README.md), or generate a self-contained report and open it in your browser.
 
 ```sh
-python pourframe.py demo --format html --out review.html
+python icpp.py demo --format html --out review.html
 ```
 
 ## Choose a plugin
@@ -50,12 +56,12 @@ Each plugin contains focused instructions for AI agents and one Python check tha
 
 | Plugin | Skills | Typical work | Local check |
 | --- | ---: | --- | --- |
-| [Lead](plugins/pourframe-lead/) | 16 | Scope, governance, owner decisions | Decision ageing |
-| [Design](plugins/pourframe-design/) | 18 | BIM, specifications, drawing control | Revision comparison |
-| [Commercial](plugins/pourframe-commercial/) | 15 | Quantity surveying, tenders, payment and change | Cost forecast |
-| [Controls](plugins/pourframe-controls/) | 10 | Construction scheduling, progress and risk | Critical path and float |
-| [Field](plugins/pourframe-field/) | 17 | RFIs, submittals, site diaries and quality | Field action queue |
-| [Handover](plugins/pourframe-handover/) | 8 | Commissioning, asset records and warranty | Evidence gaps |
+| [Lead](plugins/icpp-lead/) | 16 | Scope, governance, owner decisions | Decision ageing |
+| [Design](plugins/icpp-design/) | 18 | BIM, specifications, drawing control | Revision comparison |
+| [Commercial](plugins/icpp-commercial/) | 15 | Quantity surveying, tenders, payment and change | Cost forecast |
+| [Controls](plugins/icpp-controls/) | 10 | Construction scheduling, progress and risk | Critical path and float |
+| [Field](plugins/icpp-field/) | 17 | RFIs, submittals, site diaries and quality | Field action queue |
+| [Handover](plugins/icpp-handover/) | 8 | Commissioning, asset records and warranty | Evidence gaps |
 
 ### Install the Field plugin
 
@@ -65,14 +71,14 @@ Add the public marketplace and install Field for your host. [See all installatio
 
 ```sh
 codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-codex plugin add pourframe-field@pourframe
+codex plugin add icpp-field@icpp
 ```
 
 **Claude Code**
 
 ```sh
 claude plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-claude plugin install pourframe-field@pourframe
+claude plugin install icpp-field@icpp
 ```
 
 In a fresh session, try this request.
@@ -84,14 +90,14 @@ The local checkout and all six plugins were tested with Codex CLI. The commands 
 ## Work with your own data
 
 ```sh
-python pourframe.py init private/site-a
-python pourframe.py find "payment"
+python icpp.py init private/site-a
+python icpp.py find "payment"
 ```
 
 Use the [input guide](docs/inputs.md) to populate a register. This example checks costs only.
 
 ```sh
-python pourframe.py report private/site-a --only commercial --as-of 2026-06-15 --format json
+python icpp.py report private/site-a --only commercial --as-of 2026-06-15 --format json
 ```
 
 Keep project data out of version control. Check the host’s data policy before sharing records with an agent. The responsible professional retains authority over safety, approvals, payment and notices.
@@ -109,6 +115,6 @@ Keep project data out of version control. Check the host’s data policy before 
 
 I’m available for custom plugin development, paid pilots, reporting integrations, team workshops and research collaboration. Tell me which project decision is difficult today, what your team works from and what a useful result would look like. Start with a fictional example.
 
-[**Discuss a collaboration**](COLLABORATE.md) · [Example pilot](docs/pilot.md) · [GitHub](https://github.com/WBARE36) · [Email](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
+[**Discuss a collaboration**](COLLABORATE.md) · [Example pilot](docs/pilot.md) · [GitHub](https://github.com/WBARE36) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
 
 [MIT license](LICENSE) · [Governance](GOVERNANCE.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md)

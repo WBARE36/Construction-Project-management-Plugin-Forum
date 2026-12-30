@@ -1,6 +1,6 @@
 # Rights and attribution
 
-Copyright © 2026 Pourframe contributors. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
+Copyright © 2026 Pourframe contributors. The original copyright notice retains the earlier project name. Intelligent Construction Project Plugins (ICPP) is the current name. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
 
 | Material | What the project provides |
 | --- | --- |
@@ -12,6 +12,6 @@ Copyright © 2026 Pourframe contributors. Original project material is available
 
 The [source notes](docs/origins.md) identify the three collections that informed the task list. The [mapping](docs/crosswalk.csv) retains the original identifiers, attribution, reported terms and source URLs. The project uses newly written instructions, examples and scripts. No external skill implementation, course, contract form or standards text is redistributed.
 
-Constructelligence Lab's [Construction Agent Skills](https://github.com/constructelligence-lab/construction-agent-skills) is referenced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The task names in the catalogue are paired with new Pourframe workflows. The other collections are [Civil PM Skills](https://github.com/ChineduNlem/claude-civil-pm-skills) by ChineduNlem and [Claude Code Construction](https://github.com/dleerdefi/claude-code-construction) by dleerdefi. References do not imply endorsement.
+Constructelligence Lab's [Construction Agent Skills](https://github.com/constructelligence-lab/construction-agent-skills) is referenced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The task names in the catalogue are paired with new ICPP workflows. The other collections are [Civil PM Skills](https://github.com/ChineduNlem/claude-civil-pm-skills) by ChineduNlem and [Claude Code Construction](https://github.com/dleerdefi/claude-code-construction) by dleerdefi. References do not imply endorsement.
 
 Optional consulting, training and implementation work can be agreed separately. Contact, attribution in a public project profile and paid support are never required to run the tools. The MIT notice requirements still apply. Check the terms of any agent host or external software you choose to use.

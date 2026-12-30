@@ -41,7 +41,7 @@ def build(folder, target):
 def package(target):
     target.mkdir(exist_ok=False, parents=True)
     digests = []
-    for folder in sorted((ROOT / "plugins").glob("pourframe-*")):
+    for folder in sorted((ROOT / "plugins").glob("icpp-*")):
         archive = build(folder, target)
         digests.append(f"{sha256(archive.read_bytes()).hexdigest()}  {archive.name}")
     (target / "SHA256SUMS").write_text("\n".join(digests) + "\n", encoding="ascii", newline="\n")

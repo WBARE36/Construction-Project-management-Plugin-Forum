@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from zipfile import ZipFile
 
-from pourframe import ROOT, PLUGINS, DEMO
+from icpp import ROOT, PLUGINS, DEMO
 from tools.package import package
 
 
@@ -24,7 +24,7 @@ def load_csv(path):
 class DistributionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.dirs = sorted((ROOT / "plugins").glob("pourframe-*"))
+        cls.dirs = sorted((ROOT / "plugins").glob("icpp-*"))
         cls.skills = list((ROOT / "plugins").glob("*/skills/*/SKILL.md"))
         cls.names = {p.parent.name for p in cls.skills}
         cls.workflows = load_csv("docs/workflows.csv")
@@ -95,7 +95,7 @@ class DistributionTests(unittest.TestCase):
         records = load_csv("templates/records.csv")
         self.assertEqual(len({row["stage"] for row in records}), 12)
         links = {(r["id"], path) for r in records for path in r["workflows"].split()}
-        expected = {(record, row["plugin"].removeprefix("pourframe-") + "/" + row["skill"])
+        expected = {(record, row["plugin"].removeprefix("icpp-") + "/" + row["skill"])
                     for row in self.workflows for record in row["records"].split()}
         self.assertEqual(links, expected)
         self.assertTrue(all(r["workflows"] for r in records))
@@ -113,7 +113,7 @@ class DistributionTests(unittest.TestCase):
     def test_standalone_tools(self):
         adapters = set()
         for key, (name, filename) in PLUGINS.items():
-            path = ROOT / "plugins" / f"pourframe-{key}" / "skills" / name
+            path = ROOT / "plugins" / f"icpp-{key}" / "skills" / name
             adapters.add((path / "scripts/runner.py").read_bytes())
             self.assertEqual((path / "examples" / filename).read_bytes(), (DEMO / filename).read_bytes())
         self.assertEqual(len(adapters), 1)
