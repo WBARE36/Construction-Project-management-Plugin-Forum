@@ -1,120 +1,73 @@
-![Intelligent Construction Project Plugins (ICPP) and a four-storey structural frame](assets/cover.png)
+![ICPP. Intelligent Construction Project Plugins](assets/cover.png)
 
-# Intelligent Construction Project Plugins (ICPP)
+# Intelligent Construction Project Plugins
 
-**Six general-purpose AI plugins for construction project management.** ICPP helps construction teams review RFIs, drawing revisions, costs, schedules and handover records. Use 84 agent skills with Codex or Claude Code, or run six Python checks offline.
+**ICPP helps construction teams decide what needs attention before the next site meeting.** Check an overdue RFI, compare drawing revisions or explain a cost overrun using the project records you already keep.
 
-**Need a custom plugin?** [Email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20plugin) to discuss a version tailored to your team’s workflows, templates or reports.
+[**Try the sample report**](examples/report.md) · [**Get started**](START-HERE.md) · [Choose a plugin](#choose-a-plugin) · [All 84 workflows](docs/skills.md) · [Project website](https://icpp.wahidbillah-edu.chatgpt.site/)
 
-[**Project website**](https://icpp.wahidbillah-edu.chatgpt.site/) · [Sample report](examples/report.md) · [Install](docs/install.md) · [Browse skills](docs/skills.md) · [Project templates](templates/README.md) · [Collaboration options](COLLABORATE.md)
+[![Windows and Linux tests](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/actions/workflows/checks.yml) · [MIT license](LICENSE) · Python 3.10+ · Codex and Claude Code
 
-Maintained by **[Wahid Billah](https://github.com/WBARE36)**, Civil Engineer. MIT licensed.
+## Try a two-minute review
 
-## Upcoming releases
+**Would you close NCR-03?** Open the [four field records](examples/cedar-quay/field.csv) from the fictional Cedar Quay Clinic. The firestop issue is marked closed, but its evidence cell is empty. Compare it with **ITP-02**, which has a reference. [See what the report flags](examples/report.md).
 
-I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. I’ll share the download links here when they’re available.
+With the Field plugin installed, open a fresh chat, attach [field.csv](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/examples/cedar-quay/field.csv) and try this prompt.
 
-The six plugins available today include a [quantity review skill](plugins/icpp-commercial/skills/quantity-review/SKILL.md) and a [critical path check](plugins/icpp-controls/skills/critical-path/SKILL.md). The two upcoming tools are separate releases.
+> Review these field records as of 15 June 2026. Which answers are late, and which closed items still need evidence? Give me the record, owner and next action for each.
 
-## Try a project review
+Expect two different actions. Ask the MEP lead for a response to **RFI-17**. Ask the quality lead for the closure record for **NCR-03**.
 
-Clone this repository or [download the source ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/archive/refs/heads/main.zip) and open the extracted folder.
+## Choose a plugin
 
-```sh
-git clone https://github.com/WBARE36/Construction-Project-management-Plugin-Forum.git
-cd Construction-Project-management-Plugin-Forum
-```
+Each download includes its own Python reader, one automated register check and instructions for related tasks. If you already use Codex or Claude Code, follow the [installation guide](docs/install.md). The ZIPs are for local use or inspection.
 
-From a local checkout, run the fictional Cedar Quay Clinic project with Python 3.10 or newer. The checks use the standard library and need no account or API key.
+| I want to… | Start with | Workflows | Download |
+| --- | --- | ---: | --- |
+| Chase RFIs, inspections and quality actions | [Field](plugins/icpp-field/) | 17 | [Field ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-field-0.2.1.zip) |
+| Check the site drawing against the issue register | [Design](plugins/icpp-design/) | 18 | [Design ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-design-0.2.1.zip) |
+| Reconcile forecast costs and pending changes | [Commercial](plugins/icpp-commercial/) | 15 | [Commercial ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-commercial-0.2.1.zip) |
+| Identify critical activities and available float | [Controls](plugins/icpp-controls/) | 10 | [Controls ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-controls-0.2.1.zip) |
+| Prepare overdue decisions for the client | [Lead](plugins/icpp-lead/) | 16 | [Lead ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-lead-0.2.1.zip) |
+| Find missing handover records | [Handover](plugins/icpp-handover/) | 8 | [Handover ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-handover-0.2.1.zip) |
 
-```sh
-python icpp.py demo
-```
+**Want a plugin for your team?** These are general-purpose tools. [Email Wahid Billah, Civil Engineer](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) about a personalised plugin, reporting template or pilot. [Discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) using a fictional example.
 
-| Question at the weekly meeting | Evidence from the sample |
-| --- | --- |
-| What needs a client decision? | **DEC-04** is three days overdue. |
-| Is the site using the current drawing? | **M-204** shows C03 on site and C04 in the authorised register. |
-| How does the forecast compare with budget? | The forecast is **SAR 15,000** above budget. An additional SAR 8,000 is pending. |
-| Which task has room to move? | **A30** has three days of float in a nine-day schedule. |
-| Which field records need follow-up? | **RFI-17** is late. **NCR-03** lacks a closure reference. |
-| Is the handover evidence complete? | **3 of 5** listed requirements have acceptance references. |
+## Follow a decision back to the evidence
 
-![Nine-day schedule showing the critical activities and three days of float on signage](examples/sequence.svg)
+The [clinic report](examples/report.md) uses six input registers. Follow the [drawing discrepancy](examples/cedar-quay/drawings.csv), [SAR 15,000 forecast variance](examples/cedar-quay/costs.csv) or [nine-day schedule](examples/cedar-quay/activities.csv).
 
-Follow a worked example with the original records. [Review overdue RFIs](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html) · [Calculate critical path and float](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html) · [Check a cost forecast](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
+![Nine-day schedule with three days of float on the signage activity](examples/sequence.svg)
 
-[Trace the figures to the six input files](examples/README.md), or generate a self-contained report and open it in your browser.
+**Every workflow requires Python.** Six checks calculate results locally. The other 78 workflows guide a compatible AI host through a review. For guided work, ask for the source, a confidence score from 0 to 3, the reason, any assumption and the next action. The score describes evidence strength. [See file support, required libraries and limits](plugins/icpp-field/TOOLS.md).
+
+Use redacted copies approved for your host. Keep confidential material out of GitHub issues. Have the responsible professional review safety, payment, design and release decisions.
+
+<details>
+<summary><strong>Run all six checks offline with Python</strong></summary>
+
+[Download the full project](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/archive/refs/heads/main.zip). Extract it and open a terminal in the folder containing `icpp.py`. The demo uses Python 3.10 or later and needs no API key.
 
 ```sh
 python icpp.py demo --format html --out review.html
 ```
 
-## Choose a plugin
+Open `review.html` in a browser. To try your own records, read the [input guide](docs/inputs.md) first.
 
-Each plugin contains focused instructions for AI agents and one Python check that runs independently. Start with the discipline you work in.
+</details>
 
-| Plugin | Skills | Typical work | Local check |
-| --- | ---: | --- | --- |
-| [Lead](plugins/icpp-lead/) | 16 | Scope, governance, owner decisions | Decision ageing |
-| [Design](plugins/icpp-design/) | 18 | BIM, specifications, drawing control | Revision comparison |
-| [Commercial](plugins/icpp-commercial/) | 15 | Quantity surveying, tenders, payment and change | Cost forecast |
-| [Controls](plugins/icpp-controls/) | 10 | Construction scheduling, progress and risk | Critical path and float |
-| [Field](plugins/icpp-field/) | 17 | RFIs, submittals, site diaries and quality | Field action queue |
-| [Handover](plugins/icpp-handover/) | 8 | Commissioning, asset records and warranty | Evidence gaps |
+## Project resources
 
-### Install the Field plugin
+[22 blank logs](templates/README.md) · [156 project records](templates/records.csv) · [36 competency tests](templates/competencies.csv) · [223 references](docs/sources.csv) · [Practice prompts](docs/playbook.md) · [Download checksums](docs/downloads/SHA256SUMS)
 
-Add the public marketplace and install Field for your host. [See all installation options](docs/install.md).
+## Upcoming releases
 
-**Codex**
-
-```sh
-codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-codex plugin add icpp-field@icpp
-```
-
-**Claude Code**
-
-```sh
-claude plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
-claude plugin install icpp-field@icpp
-```
-
-In a fresh session, try this request.
-
-> Use field-queue on examples/cedar-quay/field.csv as of 2026-06-15. Prepare a short site meeting note. Separate late answers from missing closure evidence and cite the record IDs.
-
-The local checkout and all six plugins were tested with Codex CLI. The commands above use the GitHub source. Claude Code installation and independent field evaluation remain open. A host may require separate permissions or subscriptions.
-
-## Work with your own data
-
-```sh
-python icpp.py init private/site-a
-python icpp.py find "payment"
-```
-
-Use the [input guide](docs/inputs.md) to populate a register. This example checks costs only.
-
-```sh
-python icpp.py report private/site-a --only commercial --as-of 2026-06-15 --format json
-```
-
-Keep project data out of version control. Check the host’s data policy before sharing records with an agent. The responsible professional retains authority over safety, approvals, payment and notices.
-
-## Explore the project
-
-| Looking for | Start here |
-| --- | --- |
-| Practical exercises | [Six review prompts](docs/playbook.md) · [Evaluation cases](docs/evaluation.md) |
-| Project setup | [156 records](templates/records.csv) · [36 competency tests](templates/competencies.csv) · [22 blank logs](templates/README.md) |
-| Research and licensing | [223 references](docs/sources.csv) · [Workflow origins](docs/origins.md) · [Attribution](NOTICE.md) |
-| Development | [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Releases](CHANGELOG.md) |
+I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. The available [quantity review](plugins/icpp-commercial/skills/quantity-review/SKILL.md) and [critical path check](plugins/icpp-controls/skills/critical-path/SKILL.md) cover narrower tasks.
 
 ## Work with Wahid Billah
 
-I’m available for custom plugin development, paid pilots, reporting integrations, team workshops and research collaboration. Tell me which project decision is difficult today, what your team works from and what a useful result would look like. Start with a fictional example.
+I’m a civil engineer and the maintainer of ICPP. I work with teams on custom plugins, paid pilots, workshops and research. Tell me what decision your team needs to make, what records you use and what a useful report should show.
 
-[**Discuss a collaboration**](COLLABORATE.md) · [Example pilot](docs/pilot.md) · [GitHub](https://github.com/WBARE36) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
+[**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20collaboration) · [GitHub](https://github.com/WBARE36) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
 
-[MIT license](LICENSE) · [Governance](GOVERNANCE.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+[Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md) · [Attribution](NOTICE.md) · [License](LICENSE)
