@@ -1,6 +1,6 @@
 # ICPP · Lead
 
-Part of Intelligent Construction Project Plugins (ICPP). Maintained by [Wahid Billah](https://github.com/WBARE36), Civil Engineer. Copyright © 2026 ICPP contributors.
+Part of Intelligent Construction Project Plugins (ICPP). Maintained by [Wahid Billah](https://github.com/WBARE36). Copyright © 2026 ICPP contributors.
 
 The original instructions, scripts, sample records and artwork in this package are available under the [MIT license](LICENSE). Retain the copyright and permission notices with copies or substantial portions. External publications and software retain their own terms. See the [source notes](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/NOTICE.md).
 

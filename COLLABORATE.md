@@ -1,7 +1,5 @@
 # Work with Wahid Billah
 
-**Civil Engineer · Lead maintainer of ICPP**
-
 ICPP’s six general-purpose plugins cover common construction management tasks. If your team uses its own forms, approval steps or reporting rules, I can build a custom plugin around them. Start with one task and a fictional example of the result you need.
 
 **Email** · [wahidbillah.edu@gmail.com](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) for paid work and private enquiries.
