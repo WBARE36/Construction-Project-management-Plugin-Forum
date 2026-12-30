@@ -1,14 +1,14 @@
 {
-  "name": "pourframe",
+  "name": "icpp",
   "interface": {
-    "displayName": "Pourframe"
+    "displayName": "Intelligent Construction Project Plugins (ICPP)"
   },
   "plugins": [
     {
-      "name": "pourframe-lead",
+      "name": "icpp-lead",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-lead"
+        "path": "./plugins/icpp-lead"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -17,10 +17,10 @@
       "category": "Productivity"
     },
     {
-      "name": "pourframe-design",
+      "name": "icpp-design",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-design"
+        "path": "./plugins/icpp-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -29,10 +29,10 @@
       "category": "Productivity"
     },
     {
-      "name": "pourframe-commercial",
+      "name": "icpp-commercial",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-commercial"
+        "path": "./plugins/icpp-commercial"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -41,10 +41,10 @@
       "category": "Productivity"
     },
     {
-      "name": "pourframe-controls",
+      "name": "icpp-controls",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-controls"
+        "path": "./plugins/icpp-controls"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -53,10 +53,10 @@
       "category": "Productivity"
     },
     {
-      "name": "pourframe-field",
+      "name": "icpp-field",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-field"
+        "path": "./plugins/icpp-field"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,10 +65,10 @@
       "category": "Productivity"
     },
     {
-      "name": "pourframe-handover",
+      "name": "icpp-handover",
       "source": {
         "source": "local",
-        "path": "./plugins/pourframe-handover"
+        "path": "./plugins/icpp-handover"
       },
       "policy": {
         "installation": "AVAILABLE",

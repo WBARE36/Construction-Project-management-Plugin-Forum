@@ -4,7 +4,7 @@ Use a contemporaneous snapshot. The review date is the start of the remaining sc
 
 ## Common rules
 
-- Copy the [examples](../examples/cedar-quay/) or run `python pourframe.py init private/job`. Populate at least one row in every register you intend to review.
+- Copy the [examples](../examples/cedar-quay/) or run `python icpp.py init private/job`. Populate at least one row in every register you intend to review.
 - Provide UTF-8 CSV, optionally with a byte order mark. Use a comma delimiter and the exact headers below. Header order may vary. Quote text containing commas. Blank lines are skipped. Surrounding cell whitespace is trimmed.
 - The first character of an ID must be an ASCII letter or digit. Subsequent characters can also include dots, underscores, slashes and hyphens. Use at most 80 characters. IDs are unique within each file, ignoring case. Preserve revision labels and leading zeroes as text.
 - Use YYYY-MM-DD dates, lowercase status values and role names in the owner column. A reference is an identifier or file location supplied by the team. Checks do not fetch or verify referenced files.
@@ -68,7 +68,7 @@ Use one row per required record. Allowed statuses are `missing`, `submitted`, `r
 Save a JSON review containing the controls section. The chart generator writes a new SVG. It uses D0 for the start, orange bars for zero float, green bars for positive float and a dashed extension for available float. Milestones appear as diamonds. Labels are shortened to fit. Use the JSON for full identifiers, exact dates and calculated float.
 
 ```sh
-python pourframe.py demo --format json --out sample.json
+python icpp.py demo --format json --out sample.json
 python tools/schedule_chart.py sample.json sample.svg
 ```
 

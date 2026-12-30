@@ -11,7 +11,7 @@
 python tools/site.py --refresh
 python tools/site.py
 python -B -m unittest discover -s tests -v
-python pourframe.py demo
+python icpp.py demo
 python tools/package.py
 ```
 

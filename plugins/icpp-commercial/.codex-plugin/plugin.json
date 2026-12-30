@@ -1,0 +1,36 @@
+{
+  "name": "icpp-commercial",
+  "version": "0.2.0",
+  "description": "Reconcile budgets, bids, notices, payment records and change exposure.",
+  "author": {
+    "name": "Wahid Billah",
+    "url": "https://github.com/WBARE36",
+    "email": "wahidbillah.edu@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "icpp",
+    "construction",
+    "project-management",
+    "commercial",
+    "quantity-surveying",
+    "cost-control",
+    "construction-project-management"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ICPP · Commercial review",
+    "shortDescription": "Costs, bids and contracts",
+    "longDescription": "Reconcile budgets, bids, notices, payment records and change exposure. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
+    "developerName": "Wahid Billah",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Reconcile the forecast and show pending changes separately."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate"
+  },
+  "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
+}

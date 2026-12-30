@@ -11,4 +11,4 @@ Start with the work you need to manage. Copy the files you plan to use into a pr
 | Manage cost and change | [Notices](logs/notices.csv) · [Changes](logs/changes.csv) · [Cost forecast](logs/cost_forecast.csv) · [Payment](logs/payment.csv) |
 | Transfer the asset | [Tests](logs/test_results.csv) · [Outstanding work](logs/outstanding_work.csv) · [Assets](logs/assets.csv) · [Handover](logs/handover.csv) · [Defects](logs/defects.csv) |
 
-The blank logs are working templates. To generate the six specific CSV headers expected by the Python checks, run `python pourframe.py init private/job`. See the [input contract](../docs/inputs.md) before mapping a working log.
+The blank logs are working templates. To generate the six specific CSV headers expected by the Python checks, run `python icpp.py init private/job`. See the [input contract](../docs/inputs.md) before mapping a working log.

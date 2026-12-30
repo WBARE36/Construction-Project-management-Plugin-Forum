@@ -1,4 +1,4 @@
-# How Pourframe is maintained
+# How ICPP is maintained
 
 Wahid Billah, Civil Engineer ([@WBARE36](https://github.com/WBARE36)) is the lead maintainer and release owner. The maintainer reviews the project scope, evidence rules, contributions and release readiness. The community can propose changes and challenge assumptions through issues and pull requests.
 

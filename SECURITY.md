@@ -2,7 +2,7 @@
 
 Use fictional records for public issues. Never post client drawings, credentials, contracts, identifying details or production exports.
 
-For a sensitive issue, use GitHub's private vulnerability reporting facility if enabled. If unavailable, [email the maintainer](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Security%20contact) to agree on a private channel before sharing sensitive details. The current release line is the maintenance target.
+For a sensitive issue, use GitHub's private vulnerability reporting facility if enabled. If unavailable, [email the maintainer](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Security%20contact) to agree on a private channel before sharing sensitive details. The current release line is the maintenance target.
 
 The offline scripts read CSV, calculate locally and print text or JSON. The root CLI starts the bundled scripts with the current Python interpreter and writes files only on request. The HTML report is self-contained. Reports can contain sensitive material. Store them privately.
 

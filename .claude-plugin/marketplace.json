@@ -1,39 +1,42 @@
 {
-  "name": "pourframe",
+  "name": "icpp",
   "owner": {
     "name": "Wahid Billah",
     "email": "wahidbillah.edu@gmail.com"
   },
   "plugins": [
     {
-      "name": "pourframe-lead",
-      "source": "./plugins/pourframe-lead",
+      "name": "icpp-lead",
+      "source": "./plugins/icpp-lead",
       "description": "Turn owner questions, project briefs and team reviews into traceable decisions."
     },
     {
-      "name": "pourframe-design",
-      "source": "./plugins/pourframe-design",
+      "name": "icpp-design",
+      "source": "./plugins/icpp-design",
       "description": "Review drawing releases, scope interfaces, specification evidence and model information."
     },
     {
-      "name": "pourframe-commercial",
-      "source": "./plugins/pourframe-commercial",
+      "name": "icpp-commercial",
+      "source": "./plugins/icpp-commercial",
       "description": "Reconcile budgets, bids, notices, payment records and change exposure."
     },
     {
-      "name": "pourframe-controls",
-      "source": "./plugins/pourframe-controls",
+      "name": "icpp-controls",
+      "source": "./plugins/icpp-controls",
       "description": "Review remaining schedule logic, production constraints, risks and reporting inputs."
     },
     {
-      "name": "pourframe-field",
-      "source": "./plugins/pourframe-field",
+      "name": "icpp-field",
+      "source": "./plugins/icpp-field",
       "description": "Triage field records and prepare RFIs, quality checks, site reports and safety review questions."
     },
     {
-      "name": "pourframe-handover",
-      "source": "./plugins/pourframe-handover",
+      "name": "icpp-handover",
+      "source": "./plugins/icpp-handover",
       "description": "Track commissioning, operator readiness, warranty, closeout and asset records."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Intelligent Construction Project Plugins (ICPP) provides six plugins for construction project management."
+  }
 }

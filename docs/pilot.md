@@ -22,7 +22,7 @@ A brief description of the meeting, the person who makes the decision and a fict
 Use the [four sample rows](../examples/cedar-quay/field.csv) with a cut-off of 15 June 2026. From the project root run the following command.
 
 ```sh
-python pourframe.py report examples/cedar-quay --only field --as-of 2026-06-15
+python icpp.py report examples/cedar-quay --only field --as-of 2026-06-15
 ```
 
 | Record | Expected result | Who checks it |
@@ -38,4 +38,4 @@ Two records should be flagged. In a private copy, add a fictional evidence refer
 
 A first pilot covers one register, one agreed file format and one recurring decision. Confirm the fee, timing, data handling, review owner, acceptance criteria and ownership of custom deliverables before starting. Live integration, automated notices and changes to source systems require separate decisions.
 
-[Discuss a field pilot with Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Field%20review%20pilot) · [Explore other collaborations](../COLLABORATE.md)
+[Discuss a field pilot with Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Field%20review%20pilot) · [Explore other collaborations](../COLLABORATE.md)

@@ -4,7 +4,7 @@ A project team can run the six local checks without an agent. An agent user can 
 
 | Area | Start here | Responsibility |
 | --- | --- | --- |
-| Command line | [pourframe.py](../pourframe.py) | Dispatch selected checks and render JSON, HTML, Markdown or plain text |
+| Command line | [icpp.py](../icpp.py) | Dispatch selected checks and render JSON, HTML, Markdown or plain text |
 | Plugin source | [plugins](../plugins/) | One self-contained folder per professional discipline |
 | Discovery | [Codex catalogue](../.agents/plugins/marketplace.json) and [Claude Code catalogue](../.claude-plugin/marketplace.json) | Point each host to the six plugin folders |
 | Field library | [templates](../templates/) | Working registers and a competency assessment |
@@ -17,7 +17,7 @@ A project team can run the six local checks without an agent. An agent user can 
 
 ## Follow a field record
 
-The Field plugin reads [field.csv](../examples/cedar-quay/field.csv) at the requested cut-off. Its [check](../plugins/pourframe-field/skills/field-queue/scripts/check.py) flags overdue queries, actions due today and closed records without an evidence reference. The CLI renders those rows with the original identifiers and owners. The [sample report](../examples/report.md) captures the expected output. A qualified person still verifies the underlying records.
+The Field plugin reads [field.csv](../examples/cedar-quay/field.csv) at the requested cut-off. Its [check](../plugins/icpp-field/skills/field-queue/scripts/check.py) flags overdue queries, actions due today and closed records without an evidence reference. The CLI renders those rows with the original identifiers and owners. The [sample report](../examples/report.md) captures the expected output. A qualified person still verifies the underlying records.
 
 ## Source of truth
 

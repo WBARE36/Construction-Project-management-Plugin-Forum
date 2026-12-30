@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        This request is public. Give a general example only. Leave out contact details, commercial terms, budgets, project names, files and client information. For private enquiries, [email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Collaboration).
+        This request is public. Give a general example only. Leave out contact details, commercial terms, budgets, project names, files and client information. For private enquiries, [email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration).
   - type: dropdown
     id: kind
     attributes:

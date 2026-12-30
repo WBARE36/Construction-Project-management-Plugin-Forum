@@ -1,10 +1,10 @@
 # Work with Wahid Billah
 
-**Civil Engineer · Lead maintainer of Pourframe**
+**Civil Engineer · Lead maintainer of ICPP**
 
-Pourframe’s six general-purpose plugins cover common construction management tasks. If your team uses its own forms, approval steps or reporting rules, I can build a custom plugin around them. Start with one task and a fictional example of the result you need.
+ICPP’s six general-purpose plugins cover common construction management tasks. If your team uses its own forms, approval steps or reporting rules, I can build a custom plugin around them. Start with one task and a fictional example of the result you need.
 
-**Email** · [wahidbillah.edu@gmail.com](mailto:wahidbillah.edu@gmail.com?subject=Pourframe%20%7C%20Collaboration) for paid work and private enquiries.
+**Email** · [wahidbillah.edu@gmail.com](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) for paid work and private enquiries.
 
 **GitHub** · [Start a public collaboration request](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) with a general example only.
 

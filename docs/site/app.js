@@ -29,5 +29,5 @@ if (user && /^[a-z0-9_-][a-z0-9_.-]*$/i.test(repo) && repo !== 'index.html') {
   link.href = 'https://github.com/' + project;
   link.hidden = false;
   document.querySelector('#commands').textContent =
-    'git clone https://github.com/' + project + '.git\ncd ' + repo + '\npython pourframe.py demo';
+    'git clone https://github.com/' + project + '.git\ncd ' + repo + '\npython icpp.py demo';
 }
