@@ -8,7 +8,7 @@ authors:
   - family-names: "Billah"
     given-names: "Wahid"
     website: "https://github.com/WBARE36"
-version: "0.2.0"
+version: "0.2.1"
 license: MIT
 keywords:
   - construction project management

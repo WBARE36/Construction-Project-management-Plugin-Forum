@@ -1,6 +1,6 @@
 {
   "name": "icpp-field",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Triage field records and prepare RFIs, quality checks, site reports and safety review questions.",
   "author": {
     "name": "Wahid Billah",

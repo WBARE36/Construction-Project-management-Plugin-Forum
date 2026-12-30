@@ -6,6 +6,8 @@ Review remaining schedule logic, production constraints, risks and reporting inp
 
 For a local example, open [critical-path](skills/critical-path/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
+Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+
 | Skill | Use it to |
 |---|---|
 | [sequence-options](skills/sequence-options/SKILL.md) | Compare viable construction sequences against a target date. |

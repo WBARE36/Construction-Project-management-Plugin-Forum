@@ -6,6 +6,8 @@ Reconcile budgets, bids, notices, payment records and change exposure.
 
 For a local example, open [cost-forecast](skills/cost-forecast/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
+Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+
 | Skill | Use it to |
 |---|---|
 | [rate-review](skills/rate-review/SKILL.md) | Rebuild construction unit rates and identify implausible allowances. |

@@ -6,6 +6,8 @@ Triage field records and prepare RFIs, quality checks, site reports and safety r
 
 For a local example, open [field-queue](skills/field-queue/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
+Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+
 | Skill | Use it to |
 |---|---|
 | [daily-log](skills/daily-log/SKILL.md) | Turn shift notes and photo references into a factual construction diary. |

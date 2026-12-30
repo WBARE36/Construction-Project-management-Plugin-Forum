@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — Evidence readers for all six plugins
+
+- Require a Python evidence check across the 84 workflows and record the libraries used.
+- Include local file readers and a common confidence scale for guided reviews.
+- Correct ZIP ordering across Windows and Linux.
+
 ## 0.2.0 — Intelligent Construction Project Plugins (ICPP)
 
 - Renamed the marketplace to `icpp` and the six plugins to `icpp-*`. The 84 skill names are unchanged.
