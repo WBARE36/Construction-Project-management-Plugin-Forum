@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en" id="top">
 <head>
+<link rel="alternate" type="text/plain" href="llms.txt" title="Project guide">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Intelligent Construction Project Plugins (ICPP)</title>
@@ -57,14 +58,30 @@
 <div>
 <div class="tag">Construction project management &nbsp;/&nbsp; v0.2.1</div>
 <h1>Intelligent Construction Project Plugins</h1>
-<p>Check RFIs, drawing revisions, costs, schedules and handover records before your weekly meeting. Use six open-source plugins with Codex or Claude Code, or run the Python checks offline.</p>
-<div class="actions"><a class="primary" href="demo.html">Open the clinic demo</a><a href="#plugins">Get the plugins</a></div>
+<p>Check RFIs, drawing revisions, costs, schedules and handover records before your weekly meeting. Explore the example here, or use the six Python plugins with Codex or Claude Code.</p>
+<div class="actions"><a class="primary" href="#try">Try a field review</a><a href="#plugins">Get the plugins</a></div>
 </div>
 <div class="art"><img src="site/cover.png" alt="Isometric four-level concrete frame with the top slab highlighted"></div>
 </div>
 </div>
 </header>
 <main class="wrap">
+<section class="split" id="try">
+<div>
+<div class="tag">First review &nbsp;/&nbsp; No installation</div>
+<h2>Which item needs proof?</h2>
+<p>It’s 15 June at Cedar Quay Clinic. Two items are marked closed. Check the evidence column before the meeting.</p>
+<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/START-HERE.md">Get started with Field</a><a href="demo.html">See the full report</a></div>
+</div>
+<div class="exercise">
+<table><caption>Field log · Fictional example</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Evidence</th></tr></thead>
+<tbody><tr><th scope="row">NCR-03</th><td>Closed</td><td>Missing</td></tr>
+<tr><th scope="row">ITP-02</th><td>Closed</td><td>INS-32</td></tr></tbody></table>
+<details><summary>Check my answer</summary>
+<p><strong>NCR-03.</strong> Ask the quality lead for the firestop inspection record. ITP-02 has a reference. Verify the referenced record before accepting it.</p></details>
+</div>
+</section>
 <section class="split">
 <div>
 <div class="tag">Example project &nbsp;/&nbsp; Cedar Quay Clinic</div>
@@ -77,7 +94,7 @@
 <section id="plugins">
 <div class="tag">Downloads &nbsp;/&nbsp; 6 independent plugins</div>
 <h2>Choose a review</h2>
-<p>Each ZIP contains agent instructions, a standalone Python check and fictional sample data. Extract one to inspect its contents and run the included example.</p>
+<p>Every ZIP includes a Python reader, one register check and fictional sample data. Try a plugin with the sample before sharing approved copies of your own records. <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/plugins/icpp-field/TOOLS.md">Check supported files and libraries</a>.</p>
 <div class="cards"><article><div class="tag">16 skills</div><h3>Project leadership</h3><p>Track overdue decisions, scope boundaries and who can approve the next step.</p><a download href="downloads/icpp-lead-0.2.1.zip">Download lead ZIP</a></article>
 <article><div class="tag">18 skills</div><h3>Design coordination</h3><p>Compare authorised sheet revisions with site copies and flag drawing issues.</p><a download href="downloads/icpp-design-0.2.1.zip">Download design ZIP</a></article>
 <article><div class="tag">15 skills</div><h3>Commercial review</h3><p>Reconcile the forecast against the approved budget and isolate pending changes.</p><a download href="downloads/icpp-commercial-0.2.1.zip">Download commercial ZIP</a></article>
@@ -199,7 +216,7 @@
 </section>
 <section id="start" class="split">
 <div><div class="tag">Quick start</div><h2>Run the checks locally</h2>
-<p>Use Python 3.10 or newer from the project folder. The six data checks use the standard library and work offline. Agent features depend on your host and permissions.</p>
+<p>Use Python 3.10 or newer from the project folder. The six register checks work offline. All guided reviews require Python. Drawings, images and office files need extra libraries. If a required tool is missing, the affected result stays open.</p>
 <p class="hint">ICPP is a community marketplace. Installation was tested locally in Codex CLI. Claude Code testing is pending.</p>
 <div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/install.md">Installation guide</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/main/templates">Project templates</a></div></div>
 <div><pre><code id="commands">git clone https://github.com/WBARE36/Construction-Project-management-Plugin-Forum.git
