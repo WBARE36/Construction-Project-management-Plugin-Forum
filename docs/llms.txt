@@ -1,6 +1,6 @@
 # Intelligent Construction Project Plugins (ICPP)
 
-> Six general-purpose construction project management plugins by Wahid Billah, Civil Engineer. The MIT-licensed project contains 84 guided workflows. Six register checks run locally with Python. The example uses fictional records.
+> Six general-purpose construction project management plugins by Wahid Billah. The MIT-licensed project contains 84 guided workflows. Six register checks run locally with Python. The example uses fictional records.
 
 ## Learn and install
 

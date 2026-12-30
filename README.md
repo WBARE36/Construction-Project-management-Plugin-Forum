@@ -31,7 +31,7 @@ Each download includes its own Python reader, one automated register check and i
 | Prepare overdue decisions for the client | [Lead](plugins/icpp-lead/) | 16 | [Lead ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-lead-0.2.1.zip) |
 | Find missing handover records | [Handover](plugins/icpp-handover/) | 8 | [Handover ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-handover-0.2.1.zip) |
 
-**Want a plugin for your team?** These are general-purpose tools. [Email Wahid Billah, Civil Engineer](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) about a personalised plugin, reporting template or pilot. [Discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) using a fictional example.
+**Want a plugin for your team?** These are general-purpose tools. [Email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) about a personalised plugin, reporting template or pilot. [Discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) using a fictional example.
 
 ## Follow a decision back to the evidence
 
@@ -66,7 +66,7 @@ I’ve developed a **quantity takeoff plugin** and a **full project scheduling f
 
 ## Work with Wahid Billah
 
-I’m a civil engineer and the maintainer of ICPP. I work with teams on custom plugins, paid pilots, workshops and research. Tell me what decision your team needs to make, what records you use and what a useful report should show.
+I work with teams on custom plugins, paid pilots, workshops and research. Tell me what decision your team needs to make, what records you use and what a useful report should show.
 
 [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20collaboration) · [GitHub](https://github.com/WBARE36) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
 
