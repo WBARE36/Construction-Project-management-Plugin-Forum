@@ -26,7 +26,7 @@ def build(folder, target):
         filenames.update(folder.glob(pattern))
     archive = target / f"{folder.name}-{manifest['version']}.zip"
     with ZipFile(archive, "x") as bundle:
-        for path in sorted(filenames):
+        for path in sorted(filenames, key=lambda p: p.relative_to(folder.parent).parts):
             if path.resolve() != path or not path.is_file():
                 raise ValueError(f"missing or linked component {path}")
             info = ZipInfo(path.relative_to(folder.parent).as_posix())
