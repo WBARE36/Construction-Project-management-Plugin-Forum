@@ -1,0 +1,20 @@
+# Intelligent Construction Project Plugins (ICPP)
+
+> Six general-purpose construction project management plugins by Wahid Billah, Civil Engineer. The MIT-licensed project contains 84 guided workflows. Six register checks run locally with Python. The example uses fictional records.
+
+## Learn and install
+
+- [Project and downloads](https://icpp.wahidbillah-edu.chatgpt.site/): scope, examples and the latest public packages.
+- [Source repository](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum): plugin manifests, Python code and tests.
+- [First review](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/START-HERE.md): start with four field records.
+- [Workflow catalogue](https://icpp.wahidbillah-edu.chatgpt.site/workflows.csv): find a task by name and related record.
+- [Sources](https://icpp.wahidbillah-edu.chatgpt.site/sources.csv): background reading and access notes.
+- [Custom integrations](https://icpp.wahidbillah-edu.chatgpt.site/#collaborate): contact the maintainer.
+
+## Worked examples
+
+- [RFI tracking](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html)
+- [Critical path scheduling](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html)
+- [Construction cost forecasting](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
+
+All results are drafts requiring professional review. A reference or example cannot establish a fact about a specific project.
