@@ -3,5 +3,5 @@ version = 1
 [[annotations]]
 path = ["**"]
 precedence = "closest"
-SPDX-FileCopyrightText = "2026 Pourframe contributors"
+SPDX-FileCopyrightText = "2026 ICPP contributors"
 SPDX-License-Identifier = "MIT"

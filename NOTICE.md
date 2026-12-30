@@ -1,6 +1,6 @@
 # Rights and attribution
 
-Copyright © 2026 Pourframe contributors. The original copyright notice retains the earlier project name. Intelligent Construction Project Plugins (ICPP) is the current name. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
+Copyright © 2026 ICPP contributors. ICPP means Intelligent Construction Project Plugins. Contributor attribution continues across the project name change. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
 
 | Material | What the project provides |
 | --- | --- |
