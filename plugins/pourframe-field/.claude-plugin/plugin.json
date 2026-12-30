@@ -1,0 +1,22 @@
+{
+  "name": "pourframe-field",
+  "version": "0.1.0",
+  "description": "Triage field records and prepare RFIs, quality checks, site reports and safety review questions.",
+  "author": {
+    "name": "Wahid Billah",
+    "url": "https://github.com/WBARE36",
+    "email": "wahidbillah.edu@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "project-management",
+    "field",
+    "rfi",
+    "quality-control",
+    "construction-project-management"
+  ],
+  "homepage": "https://pourframe.wahidbillah-edu.chatgpt.site/#plugins",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
+  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+}

@@ -1,0 +1,85 @@
+plugin,skill,description,records
+pourframe-lead,route-work,Find the right construction workflow when a request spans several trades or project stages.,D02.04
+pourframe-lead,bid-screen,Decide whether a tender is worth pursuing before committing estimating time.,D01.06 D01.09 D06.03
+pourframe-lead,value-options,Compare value engineering alternatives against an unchanged performance requirement.,D01.02 D03.01 D05.07
+pourframe-lead,owner-brief,Turn interviews into a measurable owner brief and traceable acceptance criteria.,D01.01 D01.03 D03.01 D03.13
+pourframe-lead,meeting-decisions,"Convert project meeting notes into decisions, unresolved actions and a review agenda.",D02.09 D02.10 D08.13
+pourframe-lead,project-story,Prepare a public construction case study from approved evidence.,D12.09 D12.12
+pourframe-lead,proposal-review,Align a technical proposal with client questions and documented capability.,D06.04 D06.05
+pourframe-lead,decision-review,Prioritise overdue owner decisions and coordinate the people needed to resolve them.,D02.05 D02.09
+pourframe-lead,shift-handoff,Prepare a project or shift handoff that another person can resume.,D02.07 D02.10 D08.05
+pourframe-lead,practice-improvement,Turn a recurring project lesson into a reusable team procedure and test.,D12.12 D02.12
+pourframe-lead,scope-boundary,"Clarify scope, interfaces and exclusions before an offer or change.",D05.01 D05.02 D06.05
+pourframe-lead,authority-check,Review whether a consequential instruction is ready for human sign-off.,D02.05 D02.06 D02.12
+pourframe-lead,project-kickoff,Set up a construction project with clear management duties and reporting routines.,D02.01 D02.02 D02.03 D02.04 D02.08 D02.13
+pourframe-lead,team-assessment,Assess construction team skills against practical evidence and plan mentoring.,D02.03 D07.07
+pourframe-lead,investment-gate,Frame an investment decision before authorising a construction phase.,D01.02 D01.04 D01.05 D01.07 D01.08 D01.11 D01.12 D01.13
+pourframe-lead,neighbour-impact,"Manage community impacts, environmental commitments and project complaints.",D01.10 D03.11 D07.12
+pourframe-design,buildability-review,"Review a design package for construction access, sequence and interface risks.",D03.04 D04.11 D07.10
+pourframe-design,spec-outline,Draft a specification outline from approved owner requirements and design evidence.,D03.02 D04.03 D04.12
+pourframe-design,access-review,Prepare accessibility and code review questions for a design team.,D03.09 D04.09
+pourframe-design,design-workshop,Plan a multidisciplinary design review focused on unresolved decisions.,D04.01 D04.02 D04.04 D04.09
+pourframe-design,exterior-view,Prepare or render a realistic exterior view based on approved geometry and materials.,D03.13 D04.03
+pourframe-design,interior-options,Explore interior design alternatives while keeping the approved room constraints fixed.,D03.01 D04.09
+pourframe-design,visual-review,Review architectural visualisations before client presentation.,D04.09 D04.12
+pourframe-design,structural-query,Prepare a structural coordination query about apparent load path discontinuities.,D03.05 D04.03 D04.10
+pourframe-design,services-clash,"Triage mechanical, electrical and plumbing conflicts by system and location.",D04.06 D04.10 D08.07
+pourframe-design,revision-check,Compare drawings held on site with the authorised issue register.,D04.07 D04.08 D04.12 D04.13
+pourframe-design,model-inventory,Extract or plan an auditable IFC asset inventory using supplied model data.,D04.05 D04.06 D11.09
+pourframe-design,sheet-index,Index or split a multi-sheet drawing PDF with revision traceability.,D04.08 D04.13
+pourframe-design,spec-index,Index a project manual and separate sections while retaining source pages.,D04.12 D08.08
+pourframe-design,schedule-extract,"Extract door, room, finish or equipment schedules from drawing sheets.",D04.08 D05.04
+pourframe-design,code-sources,Identify authoritative code sources and local amendments for a specific project question.,D03.09 D03.10
+pourframe-design,package-review,Perform a project engineer’s completeness review before a construction package is issued.,D03.02 D04.09 D04.12
+pourframe-design,tag-reconcile,"Reconcile tags between plans, schedules and quantity takeoffs.",D05.04 D04.08
+pourframe-design,site-evidence,Audit site investigation evidence before committing to design assumptions.,D03.03 D03.04 D03.05 D03.06 D03.07 D03.08 D03.12
+pourframe-commercial,rate-review,Rebuild construction unit rates and identify implausible allowances.,D05.04 D05.06
+pourframe-commercial,quantity-review,Check a quantity takeoff before issue for pricing.,D05.04 D05.05
+pourframe-commercial,change-price,Prepare the pricing narrative and build-up for a proposed variation.,D10.09 D10.10 D10.11
+pourframe-commercial,contract-matrix,Review an executed agreement for operational duties and contract risks.,D02.06 D06.11 D06.12
+pourframe-commercial,event-notice,Draft a fact-based event notice for authorised contractual review.,D10.08 D10.12
+pourframe-commercial,cost-forecast,Reconcile forecast final cost to approved budget by work package.,D05.07 D10.04 D10.05
+pourframe-commercial,payment-review,Check a payment application against measured progress and earlier certificates.,D10.01 D10.06 D10.07
+pourframe-commercial,trade-gaps,Compare subcontract scope coverage and identify unpriced interfaces.,D06.05 D06.09
+pourframe-commercial,supplier-review,Screen suppliers against stated prequalification criteria.,D06.03 D06.12 D07.13
+pourframe-commercial,job-cost-audit,Audit an exported job-cost ledger with reproducible calculations.,D05.03 D10.04 D10.05
+pourframe-commercial,cash-bridge,"Reconcile cost exposure, invoicing, certificates and project cash timing.",D05.11 D10.04 D10.07
+pourframe-commercial,bid-tab,Tabulate competing construction bids on a like-for-like basis.,D06.04 D06.06 D06.07 D06.09
+pourframe-commercial,award-review,Evaluate a tender using the issued criteria and verified commercial comparison.,D06.07 D06.08 D06.09 D06.10
+pourframe-commercial,subcontract-brief,Prepare a subcontract drafting brief after a documented award decision.,D06.05 D06.10 D06.11
+pourframe-commercial,supply-tracker,"Work backwards from installation to procurement, review and delivery deadlines.",D06.01 D06.02 D06.13 D08.09
+pourframe-controls,sequence-options,Compare viable construction sequences against a target date.,D01.08 D05.08 D08.02
+pourframe-controls,production-test,Stress-test a productivity assumption and required crew plan.,D05.10 D08.04 D10.03
+pourframe-controls,owner-programme,Explain schedule movement to an owner using two programme versions.,D05.09 D10.02 D10.03
+pourframe-controls,make-ready,Prepare a practical lookahead by testing near-term work readiness.,D08.02 D08.03 D08.04
+pourframe-controls,delay-chronology,Develop a delay event chronology and test claimed programme impact.,D10.02 D10.08 D10.12
+pourframe-controls,weekly-review,Prepare a weekly construction report from field records and commitments.,D08.04 D08.05 D10.01 D10.13
+pourframe-controls,risk-review,Update a project risk and opportunity register using current evidence.,D01.09 D02.11 D05.12
+pourframe-controls,critical-path,Compute a remaining-work critical path and float for a simple finish-to-start network.,D05.02 D05.08 D05.13 D10.02
+pourframe-controls,monthly-review,"Compile an owner’s monthly review across programme, costs, risk and assurance.",D05.13 D10.05 D10.13
+pourframe-controls,report-export,Prepare a controlled reporting pack in requested document or spreadsheet formats.,D04.07 D10.13 D12.11
+pourframe-field,daily-log,Turn shift notes and photo references into a factual construction diary.,D08.05 D08.06 D08.12
+pourframe-field,rfi-draft,Draft a request for information when project documents conflict or lack an installation detail.,D08.07 D08.11
+pourframe-field,inspection-plan,Build an inspection and test plan from agreed work steps and project specifications.,D09.01 D09.02 D09.06 D09.07 D09.13
+pourframe-field,submittal-extract,Find submission requirements in a specification or purchase package.,D08.08 D09.03
+pourframe-field,submittal-review,Review a product or shop drawing submission against the specified requirements.,D08.08 D09.03 D09.05
+pourframe-field,task-risk-review,Prepare a job hazard discussion for a competent supervisor and work crew.,D07.08 D07.09 D07.10
+pourframe-field,crew-brief,Prepare a toolbox discussion following a reported observation or near miss.,D07.07 D08.12
+pourframe-field,method-review,Review a contractor’s method statement for missing prerequisites and interfaces.,D07.08 D07.10 D07.11 D08.01
+pourframe-field,safety-observations,Organise inspection observations into safety actions and verification follow-up.,D07.05 D07.06 D08.12
+pourframe-field,quality-portfolio,"Assess quality records for lot traceability, testing gaps and recurring issues.",D09.01 D09.04 D09.08 D09.09 D09.12
+pourframe-field,mobilisation-review,Review construction mobilisation evidence before a work front is opened.,D07.01 D07.02 D07.03 D07.04 D07.05 D07.06 D07.07 D07.13
+pourframe-field,field-queue,"Triage overdue RFIs, inspections, nonconformances and submittals for a site meeting.",D08.03 D08.07 D08.08 D09.06 D09.10
+pourframe-field,defect-cause,Investigate nonconformance and evaluate corrective action evidence.,D09.10 D09.11
+pourframe-field,submittal-dates,Build a submission calendar from required-on-site dates and review allowances.,D06.02 D08.08
+pourframe-field,rfi-answer-check,Review an RFI response before closing the query or briefing the crew.,D08.07 D08.11 D10.09
+pourframe-field,resubmission-check,Compare a revised submittal with earlier comments and delivered material.,D08.08 D09.03 D09.04
+pourframe-field,setting-out-review,Check setting-out records for consistency before requesting survey release.,D03.03 D08.10 D09.07
+pourframe-handover,punch-review,Convert a walkdown or labelled photo set into a reviewable punch list.,D11.06 D09.11
+pourframe-handover,handover-gaps,Identify missing handover evidence and incomplete operations and maintenance packages by system.,D11.02 D11.07 D11.08 D11.09 D11.10 D11.11 D11.12 D11.13
+pourframe-handover,warranty-triage,Prepare a response to a defect or warranty report after transfer.,D11.11 D12.07
+pourframe-handover,lessons-review,Run a project retrospective and check whether promised benefits were measured.,D12.09 D12.12 D12.13
+pourframe-handover,release-audit,Audit a final document transmittal or archive before controlled release.,D04.13 D11.07 D12.11
+pourframe-handover,commissioning-review,Review commissioning readiness and trace test results to owner requirements.,D11.01 D11.02 D11.03 D11.04 D11.05 D12.08
+pourframe-handover,operations-transfer,Prepare an operational readiness review with facilities staff.,D11.09 D11.10 D11.11 D11.12 D11.13
+pourframe-handover,final-account,Reconcile final account and release obligations before closing a contract.,D12.01 D12.02 D12.03 D12.04 D12.05 D12.06 D12.10

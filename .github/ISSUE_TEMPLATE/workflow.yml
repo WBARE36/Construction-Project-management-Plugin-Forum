@@ -1,0 +1,23 @@
+name: Propose a construction workflow
+description: Describe a decision that a project team needs to make.
+title: "[Workflow] "
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Role and decision
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Fictional input and expected result
+      description: Show one normal case and one case with incomplete evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Who reviews the result and what must never be inferred?
+    validations:
+      required: true

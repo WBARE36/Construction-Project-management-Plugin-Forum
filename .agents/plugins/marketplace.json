@@ -1,0 +1,80 @@
+{
+  "name": "pourframe",
+  "interface": {
+    "displayName": "Pourframe"
+  },
+  "plugins": [
+    {
+      "name": "pourframe-lead",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-lead"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pourframe-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pourframe-commercial",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-commercial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pourframe-controls",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-controls"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pourframe-field",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-field"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pourframe-handover",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pourframe-handover"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

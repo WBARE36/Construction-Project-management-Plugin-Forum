@@ -1,0 +1,22 @@
+{
+  "name": "pourframe-design",
+  "version": "0.1.0",
+  "description": "Review drawing releases, scope interfaces, specification evidence and model information.",
+  "author": {
+    "name": "Wahid Billah",
+    "url": "https://github.com/WBARE36",
+    "email": "wahidbillah.edu@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "project-management",
+    "design",
+    "bim",
+    "document-control",
+    "construction-project-management"
+  ],
+  "homepage": "https://pourframe.wahidbillah-edu.chatgpt.site/#plugins",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
+  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+}
