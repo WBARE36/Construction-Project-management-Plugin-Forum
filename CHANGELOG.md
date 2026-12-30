@@ -8,7 +8,7 @@
 
 ### Moving from 0.1.0
 
-The original Pourframe release is available in [Git history](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/1a3bfbebcea161d379ebc5bfd25c2e2172f32dfc). Install the new IDs using the [installation guide](docs/install.md). For example, `pourframe-field@pourframe` is now `icpp-field@icpp`. Disable the earlier copy in your host to avoid duplicate skills. Existing CSV formats are unchanged. Use `python icpp.py demo` for new work. The previous command still works.
+Install the current plugin IDs using the [installation guide](docs/install.md). Disable earlier copies in your host to avoid duplicate skills. Existing CSV formats are unchanged. Run the clinic example with `python icpp.py demo`.
 
 ## 0.1.0 — Initial release candidate
 
