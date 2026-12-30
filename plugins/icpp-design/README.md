@@ -6,6 +6,8 @@ Review drawing releases, scope interfaces, specification evidence and model info
 
 For a local example, open [revision-check](skills/revision-check/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
+Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+
 | Skill | Use it to |
 |---|---|
 | [buildability-review](skills/buildability-review/SKILL.md) | Review a design package for construction access, sequence and interface risks. |

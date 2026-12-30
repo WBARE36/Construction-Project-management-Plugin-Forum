@@ -6,6 +6,8 @@ Track commissioning, operator readiness, warranty, closeout and asset records.
 
 For a local example, open [handover-gaps](skills/handover-gaps/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
+Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+
 | Skill | Use it to |
 |---|---|
 | [punch-review](skills/punch-review/SKILL.md) | Convert a walkdown or labelled photo set into a reviewable punch list. |
