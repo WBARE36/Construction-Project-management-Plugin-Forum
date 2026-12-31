@@ -1,0 +1,31 @@
+name: Feedback
+description: Tell us what worked, what did not and what would make ICPP more useful.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying ICPP. This page is public, so please leave out client names, drawings, contracts and personal details.
+  - type: input
+    id: tried
+    attributes:
+      label: What did you try?
+      placeholder: The drawing audit in Claude Code
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked, and what did not?
+      placeholder: It found the repeated sheet number. It missed one sheet with a rotated title block.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you improve?
+  - type: input
+    id: role
+    attributes:
+      label: Your role (optional)
+      placeholder: Site engineer, quantity surveyor, planner, student

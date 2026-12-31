@@ -6,7 +6,7 @@
 
 [Project stages](#which-project-stage) / [Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](PRIVACY.md) / [MIT](LICENSE)
 
-[**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md)
+[**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md) · [Fork](https://github.com/WBARE36/Construction-Project-management-Plugins/fork) · [Feedback](https://github.com/WBARE36/Construction-Project-management-Plugins/issues/new?template=feedback.yml)
 
 ## Which project stage?
 
@@ -203,11 +203,21 @@ The governing law. Some places bar this kind of term by statute, others allow it
 
 </details>
 
-## Tested, with limits stated
+## Tested
 
 ![Drawing set audit on a fictional sheet](docs/site/drawing-audit.svg)
 
-The drawing audit was run on a private 70-page residential set from a real project. It read all 53 title blocks correctly and returned 26 located findings, including reused sheet numbers, unfinished notes and one door tag with two sizes. Results, method and what was not tested are in [the test report](docs/TESTING.md).
+ICPP is tested on a real 70-page construction drawing set and by 96 automated checks on Windows and Linux. [See the test report](docs/TESTING.md)
+
+## Use it, fork it, make it better
+
+ICPP is open to everyone: engineers, quantity surveyors, planners, contractors, researchers and students.
+
+- **Use it** on your next review. [Start here](START-HERE.md)
+- **Fork it** and shape it around your own projects. [Create your fork](https://github.com/WBARE36/Construction-Project-management-Plugins/fork)
+- **Tell me what you think.** Honest, constructive feedback makes the next version better, including what did not work. [Give feedback](https://github.com/WBARE36/Construction-Project-management-Plugins/issues/new?template=feedback.yml)
+
+If ICPP helps you, a star helps other construction teams find it.
 
 ## Private by design
 
