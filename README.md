@@ -27,8 +27,6 @@
 | **OpenCode** | [ICPP-Studio.zip](docs/ICPP-Studio.zip) | Extract it and run `opencode` in that folder, then type `/icpp all demo`. |
 | **No AI tool** | [ICPP-Studio.zip](docs/ICPP-Studio.zip) | Extract it and double-click `Run-ICPP.cmd` (Windows) or `Run-ICPP.command` (macOS). Needs Python 3.10 or later. |
 
-The Claude directory lists an instructions edition of each plugin ([directory](directory/)): the same 84 workflows, standards gate and report rules without code, because the directory accepts scripts only from verified organizations. For the Python checks, use the downloads above.
-
 On GitHub, select the ZIP and choose **Download raw file**. A ZIP from the green **Code** button is the source code, not the plugin. Full details are in the [installation guide](docs/install.md).
 
 ## What can I ask?
