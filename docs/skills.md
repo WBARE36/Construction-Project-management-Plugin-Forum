@@ -15,7 +15,7 @@
 | icpp-lead | [scope-boundary](../plugins/icpp-lead/skills/scope-boundary/SKILL.md) | Clarify scope, interfaces and exclusions before an offer or change. |
 | icpp-lead | [authority-check](../plugins/icpp-lead/skills/authority-check/SKILL.md) | Review whether a consequential instruction is ready for human sign-off. |
 | icpp-lead | [project-kickoff](../plugins/icpp-lead/skills/project-kickoff/SKILL.md) | Set up a construction project with clear management duties and reporting routines. |
-| icpp-lead | [team-assessment](../plugins/icpp-lead/skills/team-assessment/SKILL.md) | Assess construction team skills against practical evidence and plan mentoring. |
+| icpp-lead | [team-assessment](../plugins/icpp-lead/skills/team-assessment/SKILL.md) | Plan your own skills development, or a team's training needs without rating named people. |
 | icpp-lead | [investment-gate](../plugins/icpp-lead/skills/investment-gate/SKILL.md) | Frame an investment decision before authorising a construction phase. |
 | icpp-lead | [neighbour-impact](../plugins/icpp-lead/skills/neighbour-impact/SKILL.md) | Manage community impacts, environmental commitments and project complaints. |
 | icpp-design | [buildability-review](../plugins/icpp-design/skills/buildability-review/SKILL.md) | Review a design package for construction access, sequence and interface risks. |

@@ -52,7 +52,7 @@
 <text x="40" y="493.5" font-size="12">1.13  Project execution plan</text>
 <line x1="24" y1="516" x2="34" y2="516"/>
 <rect class="b" x="34" y="505" width="206" height="22"/>
-<text x="40" y="520.5" font-size="12">1.14  Competency assessment</text>
+<text x="40" y="520.5" font-size="12">1.14  Competency self-assessment</text>
 <line x1="24" y1="543" x2="34" y2="543"/>
 <rect class="b" x="34" y="532" width="206" height="22"/>
 <text x="40" y="547.5" font-size="12">1.15  Stage-gate business case</text>

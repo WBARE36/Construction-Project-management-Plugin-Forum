@@ -15,7 +15,7 @@
 | icpp-lead | scope-boundary | Clarify scope, interfaces and exclusions before an offer or change. |
 | icpp-lead | authority-check | Review whether a consequential instruction is ready for human sign-off. |
 | icpp-lead | project-kickoff | Set up a construction project with clear management duties and reporting routines. |
-| icpp-lead | team-assessment | Assess construction team skills against practical evidence and plan mentoring. |
+| icpp-lead | team-assessment | Plan your own skills development, or a team's training needs without rating named people. |
 | icpp-lead | investment-gate | Frame an investment decision before authorising a construction phase. |
 | icpp-lead | neighbour-impact | Manage community impacts, environmental commitments and project complaints. |
 | icpp-design | buildability-review | Review a design package for construction access, sequence and interface risks. |

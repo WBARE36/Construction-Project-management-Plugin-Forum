@@ -23,7 +23,7 @@ For a local example, open [decision-review](skills/decision-review/SKILL.md). Th
 | [scope-boundary](skills/scope-boundary/SKILL.md) | Clarify scope, interfaces and exclusions before an offer or change. |
 | [authority-check](skills/authority-check/SKILL.md) | Review whether a consequential instruction is ready for human sign-off. |
 | [project-kickoff](skills/project-kickoff/SKILL.md) | Set up a construction project with clear management duties and reporting routines. |
-| [team-assessment](skills/team-assessment/SKILL.md) | Assess construction team skills against practical evidence and plan mentoring. |
+| [team-assessment](skills/team-assessment/SKILL.md) | Plan your own skills development, or a team's training needs without rating named people. |
 | [investment-gate](skills/investment-gate/SKILL.md) | Frame an investment decision before authorising a construction phase. |
 | [neighbour-impact](skills/neighbour-impact/SKILL.md) | Manage community impacts, environmental commitments and project complaints. |
 
