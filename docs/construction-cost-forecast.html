@@ -45,7 +45,7 @@
 <body class="guide">
 <header><div class="wrap">
 <nav aria-label="Main"><a href="index.html" class="brand"><img src="site/icon.png" alt="">ICPP</a>
-<a href="index.html#guides">Examples</a><a href="index.html#plugins">Plugins</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">GitHub</a></nav>
+<a href="index.html#guides">Examples</a><a href="index.html#plugins">Plugins</a><a href="https://github.com/WBARE36/construction-project-management-plugins">GitHub</a></nav>
 <div class="guide-head"><div class="tag">Commercial review &nbsp;/&nbsp; Worked example</div>
 <h1>Compare a construction cost forecast with budget</h1><p>The approved budget is SAR 500,000. The forecast is SAR 515,000. If the pending mechanical change is added in full, the separate scenario rises to SAR 523,000.</p></div></div></header>
 <main class="wrap">
@@ -58,9 +58,9 @@
 </tbody></table></div>
 <h2>How should a pending change appear?</h2><p>The mechanical package includes SAR 8,000 of pending exposure outside remaining cost. Show it as an additional scenario. Before presenting SAR 523,000 to the owner, ask the quantity surveyor to verify that the remaining cost does not already include that change.</p><p>Try setting the pending amount to zero in a copy. The variance should stay at SAR 15,000, and both scenarios should now show SAR 515,000. This comparison does not authorise a payment or change.</p>
 <h2>Reproduce the result</h2>
-<p>Use Python 3.10 or newer. From the root of the <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">ICPP repository</a>, run this command to review only the commercial register.</p>
+<p>Use Python 3.10 or newer. From the root of the <a href="https://github.com/WBARE36/construction-project-management-plugins">ICPP repository</a>, run this command to review only the commercial register.</p>
 <pre><code>python icpp.py report examples/cedar-quay --only commercial --as-of 2026-06-15</code></pre>
-<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/examples/cedar-quay/costs.csv">Inspect costs.csv</a><a href="demo.html">See the full report</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/main/plugins/icpp-commercial">Explore the plugin</a></div></section>
+<div class="actions"><a href="https://github.com/WBARE36/construction-project-management-plugins/blob/main/examples/cedar-quay/costs.csv">Inspect costs.csv</a><a href="demo.html">See the full report</a><a href="https://github.com/WBARE36/construction-project-management-plugins/tree/main/plugins/icpp-commercial">Explore the plugin</a></div></section>
 <section><h2>Related examples</h2><div class="guide-links"><a href="construction-rfi-review.html"><span>Field operations</span><strong>Review overdue RFIs and missing closure evidence</strong></a><a href="critical-path-scheduling.html"><span>Project controls</span><strong>Calculate the critical path and total float</strong></a></div></section>
 </main><footer><div class="wrap row"><a href="index.html">ICPP</a><a href="index.html#collaborate">Discuss a custom plugin with Wahid Billah</a></div></footer>
 </body></html>

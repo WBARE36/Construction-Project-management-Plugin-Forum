@@ -1,0 +1,85 @@
+skill,label,term,definition,why
+route-work,WBS request routing,Work Breakdown Structure (WBS) routing,Placing a request in the project WBS so the right discipline and workflow handle it.,Mixed requests get lost between disciplines. Routing them first gives one owner and one evidence set.
+bid-screen,Bid/no-bid decision,Bid/No-Bid (Go/No-Go) decision,A structured decision on whether a tender is worth pursuing before estimating effort is spent.,Estimating is expensive. A disciplined go/no-go protects margin and team capacity.
+value-options,Value engineering study,Value Engineering (VE) study,Comparing alternatives that keep the required function and performance at lower whole-life cost.,VE proposals often trade away performance by accident. A fixed requirement keeps the comparison honest.
+owner-brief,Owner's project requirements,Owner's Project Requirements (OPR),The owner's written goals and measurable acceptance criteria that design and commissioning are tested against.,Without an OPR there is nothing objective to design to or commission against.
+meeting-decisions,Minutes and decision log,Meeting minutes and decision log,A record of what was decided and who owns each open action after a project meeting.,Decisions that live only in memory become disputes. A log makes them traceable.
+project-story,Project case study,Project case study,A public account of the project built only from approved evidence.,Marketing claims must be supportable. Evidence-based case studies protect reputation.
+proposal-review,Proposal compliance review,Technical proposal compliance review,Checking a proposal answers every client requirement with documented capability.,Non-compliant proposals are rejected regardless of price.
+decision-review,Owner decision log review,Owner decision log review,Prioritising overdue owner decisions by their effect on work fronts.,Late owner decisions are a leading cause of delay and claims.
+shift-handoff,Shift handover report,Shift handover report,A handover that lets the next person continue work without loss of status or risk information.,Information lost at shift change causes rework and safety incidents.
+practice-improvement,Lessons learned to SOP,Lessons learned to Standard Operating Procedure (SOP),Turning a recurring lesson into a tested team procedure.,Lessons only help when they change how the next job is done.
+scope-boundary,Scope and interface matrix,Scope definition and interface matrix,Defining inclusions exclusions and interfaces between packages before an offer or change.,Most commercial disputes start at undefined scope boundaries.
+authority-check,Delegation of authority check,Delegation of Authority (DoA) check,Confirming a consequential instruction has the evidence and the authorised signatory it needs.,Instructions issued without authority are invalid or costly to reverse.
+project-kickoff,Project execution plan,Project kickoff and Project Execution Plan (PEP),Setting roles reporting routines and controls at project start.,A weak start embeds confusion for the whole project.
+team-assessment,Competency assessment,Competency assessment and training needs analysis,Assessing staff against task-based evidence and planning mentoring.,Competence gaps show up later as quality and safety failures.
+investment-gate,Stage-gate business case,Stage-gate investment decision,Framing the business case before authorising the next project phase.,Gates stop poor investments before cost becomes sunk.
+neighbour-impact,Stakeholder impact management,Stakeholder and community impact management,Tracking complaints environmental commitments and community impacts.,Community issues can stop work and damage permits.
+buildability-review,Constructability review,Constructability review,Reviewing a design for access sequence and interface risk before issue.,Problems found on paper cost a fraction of problems found on site.
+spec-outline,Outline specification,Outline specification,A first specification structure drawn from owner requirements and design evidence.,An early outline aligns design and cost before details are fixed.
+access-review,Accessibility code review,Accessibility code review,Preparing code and accessibility questions for the design team.,Accessibility failures cause rejected permits and costly rework.
+design-workshop,Design review workshop,Design review workshop,A multidisciplinary review focused on open decisions.,Workshops close coordination gaps faster than long email chains.
+exterior-view,Exterior visualisation,Architectural visualisation (exterior),Preparing an exterior view from approved geometry and materials.,Clients approve what they can see. Views must match the real design.
+interior-options,Interior design options,Interior design options study,Exploring interior alternatives inside fixed room constraints.,Options are only useful when they respect approved constraints.
+visual-review,Visualisation review,Visualisation review,Checking renders against the design before client presentation.,Misleading renders create expectations the project cannot meet.
+structural-query,Structural coordination query,Structural coordination query (load path review),Raising a query about an apparent load path discontinuity.,Unresolved structural questions are life-safety risks.
+services-clash,MEP clash coordination,MEP clash detection and coordination,Triaging mechanical electrical and plumbing conflicts by system and location.,Clashes found in the model avoid ceiling demolition later.
+revision-check,Drawing revision control,Drawing revision control,Comparing site drawings with the authorised issue register.,Building to a superseded drawing is one of the most common sources of rework.
+model-inventory,BIM asset inventory,BIM model asset inventory (IFC),Extracting an auditable asset list from IFC model data.,Asset data drives handover and facility management.
+sheet-index,Drawing register,Drawing register and sheet index,Indexing a multi-sheet drawing set with revision traceability.,A reliable register is the base of document control.
+spec-index,Specification index,Specification index (project manual breakdown),Splitting the project manual into sections with source pages kept.,Teams need fast access to the exact governing clause.
+schedule-extract,Schedule extraction,Door room and finish schedule extraction,Pulling door room finish or equipment schedules from drawings.,Schedules feed procurement and quantity takeoff.
+tag-reconcile,Tag reconciliation,Tag and quantity reconciliation,Matching tags across plans schedules and takeoffs.,Mismatched tags lead to wrong orders and missing items.
+code-sources,Code compliance research,Code compliance research (authority having jurisdiction),Identifying the governing code edition and local amendments for a question.,Compliance depends on the exact edition the authority enforces.
+package-review,IFC package review,Issued for Construction (IFC) package review,A completeness check before a construction package is issued.,Incomplete packages generate RFIs and delay.
+site-evidence,Site investigation review,Site investigation review (geotechnical and survey),Auditing ground and survey evidence before design assumptions are fixed.,Ground conditions drive foundation cost and risk.
+rate-review,Unit rate analysis,Unit rate analysis (rate build-up),Rebuilding unit rates from labour plant material and overheads.,Implausible rates hide risk and distort comparisons.
+quantity-review,QTO verification,Quantity Take-Off (QTO) verification,Independently checking a takeoff before it is priced.,Quantity errors flow straight into the contract sum.
+change-price,Change order pricing,Variation and change order pricing,Preparing the build-up and narrative for a proposed change.,Well-supported changes are agreed faster and disputed less.
+contract-matrix,Contract obligations matrix,Contract obligations matrix,Listing duties time bars and risks from an executed contract.,Missed obligations and time bars lose entitlement.
+event-notice,Contractual notice,Contractual notice (claim or compensation event),Drafting a fact-based notice for authorised contractual review.,Late or vague notices can remove the right to time and money.
+cost-forecast,EAC cost forecast,Estimate at Completion (EAC) cost forecast,Reconciling forecast final cost to the approved budget by package.,An honest EAC is the main early warning of overrun.
+payment-review,Payment application review,Interim payment application review,Checking a payment application against measured progress and prior certificates.,Overpayment and underpayment both create risk.
+trade-gaps,Scope gap analysis,Scope gap analysis (trade package levelling),Comparing subcontract scopes to find unpriced interfaces.,Gaps between trades become extras later.
+supplier-review,Supplier prequalification,Supplier prequalification,Screening suppliers against stated criteria.,Weak suppliers cause delays and quality failures.
+job-cost-audit,Job cost report audit,Job cost report audit,Auditing a job cost ledger with reproducible calculations.,Coding errors hide true cost and margin.
+cash-bridge,Cash flow reconciliation,Cash flow forecast and reconciliation,Reconciling exposure invoicing certificates and cash timing.,Projects fail from cash shortfall even when profitable.
+bid-tab,Bid tabulation and levelling,Bid tabulation and bid levelling,Placing competing bids on a like-for-like basis.,Unlevelled bids hide exclusions and lead to wrong awards.
+award-review,Tender evaluation,Tender evaluation and award recommendation,Evaluating a tender against the issued criteria.,Awards must be defensible and match the published criteria.
+subcontract-brief,Subcontract scope brief,Subcontract scope brief,A drafting brief prepared after a documented award.,Clear briefs produce subcontracts that match the agreed scope.
+supply-tracker,Procurement schedule,Procurement schedule (long-lead tracking),Working back from installation to order review and delivery dates.,Late long-lead items are a common driver of critical delay.
+sequence-options,Construction sequencing study,Construction sequencing study,Comparing feasible sequences against a target date.,Sequence choice decides cost duration and safety.
+production-test,Productivity analysis,Productivity and crew loading analysis,Testing a productivity assumption and the crew plan it needs.,Unrealistic productivity makes every downstream date wrong.
+owner-programme,Schedule variance narrative,Schedule narrative and variance report,Explaining schedule movement between two programme versions.,Owners need the reasons behind date changes not only the dates.
+make-ready,Lookahead planning,Lookahead planning and constraint analysis (make-ready),Testing near-term work for readiness and removing constraints before work starts.,Work released with open constraints stops on site. A clean lookahead protects reliable flow.
+delay-chronology,Delay analysis chronology,Delay analysis and time impact chronology,Building a dated chronology and testing claimed schedule impact.,Time claims succeed or fail on the quality of the chronology.
+weekly-review,Weekly progress report,Weekly progress report,A weekly report from field records and commitments.,Regular reporting keeps issues visible while they are still cheap.
+risk-review,Risk register update,Risk register update (qualitative risk analysis),Updating risks and opportunities from current evidence.,A stale register gives false comfort.
+critical-path,CPM and float analysis,Critical Path Method (CPM) and float analysis,Calculating the critical path and float of the remaining work.,The critical path shows which delays move the finish date.
+monthly-review,Monthly owner report,Monthly progress report (owner report),Combining programme cost risk and assurance for the owner.,The monthly report is the owner's main control view.
+report-export,Project controls reporting pack,Project controls reporting pack,A controlled pack in the requested formats.,Consistent packs make reports comparable month to month.
+daily-log,Daily site report,Daily site report (site diary),A factual daily record of work resources weather and events.,The diary is primary evidence in claims and disputes.
+rfi-draft,Request for information,Request for Information (RFI),A formal question when documents conflict or lack a detail.,Clear RFIs get faster answers and protect entitlement.
+inspection-plan,Inspection and test plan,Inspection and Test Plan (ITP),The planned inspections tests and hold points for each work step.,The ITP is the backbone of quality assurance on site.
+submittal-extract,Submittal register,Submittal register development,Finding every submittal the specification requires.,Missed submittals delay approvals and procurement.
+submittal-review,Shop drawing review,Submittal and shop drawing review,Reviewing a product or shop drawing against requirements.,Approving a wrong submittal builds the error in.
+task-risk-review,Job hazard analysis,Job Hazard Analysis (JHA),Breaking a task into steps to identify hazards and controls.,A JHA prevents incidents before work starts.
+crew-brief,Toolbox talk,Toolbox talk,A short safety briefing after an observation or near miss.,Fast feedback prevents a near miss becoming an injury.
+method-review,Method statement review,Method statement review,Checking a contractor method for missing prerequisites and interfaces.,A weak method statement is a safety and quality risk.
+safety-observations,Safety observation close-out,Safety inspection and observation close-out,Turning observations into actions with verification.,Observations without close-out evidence repeat.
+quality-portfolio,Quality records audit,Quality records audit (traceability),Checking lot traceability testing gaps and repeat issues.,Untraceable materials cannot be accepted at handover.
+mobilisation-review,Mobilisation readiness,Mobilization readiness review,Checking evidence before a work front opens.,Opening a front early wastes crews and creates hazards.
+field-queue,Open items log,Open items log (RFI NCR and inspection tracking),Sorting overdue RFIs inspections NCRs and submittals for a site meeting.,Open items drive the site meeting agenda.
+defect-cause,NCR root cause analysis,Non-Conformance Report (NCR) and root cause analysis,Investigating a nonconformance and checking corrective action evidence.,Fixing the cause stops the defect recurring.
+submittal-dates,Submittal schedule,Submittal schedule,A submission calendar from required-on-site dates and review periods.,Late submittals push procurement onto the critical path.
+rfi-answer-check,RFI close-out review,RFI response review and close-out,Checking an RFI answer before closing it or briefing the crew.,Incomplete answers cause rework.
+resubmission-check,Resubmittal review,Submittal resubmittal review,Comparing a revised submittal with earlier comments.,Repeated comments waste review cycles.
+setting-out-review,Setting-out verification,Setting out and survey verification,Checking setting-out records before survey release.,Setting-out errors are among the costliest to correct.
+punch-review,Punch list,Punch list (snagging),Turning a walkdown into a reviewable list of defects.,A clear punch list speeds completion and acceptance.
+handover-gaps,Turnover documentation review,Turnover documentation gap analysis (O&M),Finding missing handover evidence and O&M content by system.,Missing O&M records delay acceptance and payment.
+warranty-triage,Warranty claim management,Warranty claim management (defects liability period),Responding to a defect report after handover.,Fast triage limits damage and cost in the defects period.
+lessons-review,Lessons learned review,Lessons learned and post-occupancy evaluation,Reviewing the project and whether benefits were measured.,Benefits not measured cannot be proven.
+release-audit,Records archive audit,Project records archive and final transmittal audit,Auditing a final transmittal or archive before release.,The archive is the owner's legal and technical record.
+commissioning-review,Commissioning readiness,Commissioning readiness review,Checking readiness and tracing tests to owner requirements.,Commissioning proves the building works as intended.
+operations-transfer,Operational readiness,Operational readiness and transition (ORAT),Preparing facilities staff to run the asset.,A building is only complete when it can be operated.
+final-account,Final account reconciliation,Final account reconciliation,Reconciling the final account and release obligations.,Closing the account releases retention and ends exposure.

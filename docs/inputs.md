@@ -12,19 +12,19 @@ Use a contemporaneous snapshot. The review date is the start of the remaining sc
 
 ## Decisions
 
-`decisions.csv` — `id,decision,owner,due,affected,status,evidence`
+`decisions.csv`: `id,decision,owner,due,affected,status,evidence`
 
 Use `open` or `decided`. Decisions made require evidence. Open items are late after the due date. The queue excludes decided items and sorts open items by due date.
 
 ## Drawings
 
-`drawings.csv` — `id,area,authorised,held,purpose,owner`
+`drawings.csv`: `id,area,authorised,held,purpose,owner`
 
 Supply one row per copy checked. Include the zone in the ID if needed. A missing revision, a case-sensitive mismatch or a purpose other than `construction` creates an exception. Other permitted purposes are `review` and `withdrawn`. Check revision authority and matching transmittals separately.
 
 ## Costs
 
-`costs.csv` — `id,package,owner,currency,budget,changes,incurred,remaining,pending`
+`costs.csv`: `id,package,owner,currency,budget,changes,incurred,remaining,pending`
 
 Use a single three-letter uppercase currency per file. Enter plain decimal values with at most 16 integer digits and two decimal places. No currency signs, thousands separators, exponents or empty amounts. Confirm currency precision and tax treatment before use. Original and approved budgets and remaining work must be nonnegative. Credits and omissions may be signed.
 
@@ -39,7 +39,7 @@ Never add the full order book to a remaining cost that already includes those or
 
 ## Activities
 
-`activities.csv` — `id,task,owner,days,after`
+`activities.csv`: `id,task,owner,days,after`
 
 Include remaining work only. Use zero to 99,999 whole calendar days, zero for a milestone. In `after`, separate exact predecessor IDs with spaces. Leave it empty for an activity ready at the start. Duplicate links, missing activities and cycles are errors.
 
@@ -49,13 +49,13 @@ This check handles finish-to-start dependencies with zero lag. It omits working 
 
 ## Field
 
-`field.csv` — `id,subject,owner,due,status,evidence`
+`field.csv`: `id,subject,owner,due,status,evidence`
 
 Use `open` or `closed`. Late, due today and closed without evidence each trigger a review. Other items are shown for context. Escalate urgent concerns through site procedures irrespective of these dates.
 
 ## Handover
 
-`handover.csv` — `id,system,document,owner,status,evidence`
+`handover.csv`: `id,system,document,owner,status,evidence`
 
 Use one row per required record. Allowed statuses are `missing`, `submitted`, `returned` and `accepted`. Only accepted entries with a reference count toward completeness. System names group exactly. An omitted requirement is invisible to the check. Validate the denominator against the contract first.
 

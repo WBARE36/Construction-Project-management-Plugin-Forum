@@ -24,3 +24,13 @@ The Field plugin reads [field.csv](../examples/cedar-quay/field.csv) at the requ
 Edit a skill in its own directory. Keep the [catalogue](workflows.csv), [human directory](skills.md), [record associations](../templates/records.csv) and relevant plugin README in sync. Each plugin must work after extraction without imports from a sibling folder.
 
 The website mirrors the current demo, diagram, cover and versioned plugin ZIPs. Use the [release checklist](releases.md) after changing source. Never store private inputs under docs. The site publishes that entire tree.
+
+## Studio
+
+The combined plugin is assembled by [studio_bundle.py](../tools/studio_bundle.py). Its skills and register scripts come from the same six directories. The root launcher handles selected files. [Intake](../studio/intake.py) maps complete CSV or Excel layouts and keeps the source location. [Project review](../studio/project.py) records facts, issues and direct relationships within a single run. [Retrieval](../studio/retrieve.py) ranks matching evidence without sending it to a service.
+
+The workbook writer populates a packaged Excel template. The PDF writer places boxes on a rendered review copy. The original documents stay unchanged. [Verification](../verify.py) checks source keys, outputs and file hashes before delivery. [Studio guidance](studio.md) covers limitations, supported inputs and guided work.
+
+## Common outputs
+
+The [report contract](../OUTPUT.md) and the shared Python module in studio/standard.py define the evidence ratings. All six register runners can write the same Excel format with the --xlsx option. After a change to the template, scoring rules or reference data, run python tools/sync_reporting.py before refreshing the site and building Studio. The test suite extracts all six archives and compares the shared report files.

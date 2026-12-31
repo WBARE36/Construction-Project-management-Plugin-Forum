@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1452 686" width="1452" height="686" role="img" aria-label="ICPP workflow breakdown structure">
+<style>text{font-family:"Times New Roman",Times,serif;fill:#000}.b{fill:#fff;stroke:#000;stroke-width:1}.h{font-weight:700}line,path{stroke:#000;stroke-width:1;fill:none}</style>
+<rect width="1452" height="686" fill="#fff"/>
+<rect class="b" x="556.0" y="20" width="340" height="44"/>
+<text class="h" x="726.0" y="40" text-anchor="middle" font-size="17">0  ICPP construction project management</text>
+<text x="726.0" y="57" text-anchor="middle" font-size="13">84 workflows in 6 plugins</text>
+<line x1="726.0" y1="64" x2="726.0" y2="86"/>
+<line x1="126.0" y1="86" x2="1326.0" y2="86"/>
+<line x1="126.0" y1="86" x2="126.0" y2="100"/>
+<rect class="b" x="12" y="100" width="228" height="42"/>
+<text class="h" x="126.0" y="118" text-anchor="middle" font-size="14">1  Construction Project</text>
+<text class="h" x="126.0" y="134" text-anchor="middle" font-size="14">Management</text>
+<line x1="24" y1="142" x2="24" y2="570"/>
+<line x1="24" y1="165" x2="34" y2="165"/>
+<rect class="b" x="34" y="154" width="206" height="22"/>
+<text x="40" y="169.5" font-size="12">1.1  WBS request routing</text>
+<line x1="24" y1="192" x2="34" y2="192"/>
+<rect class="b" x="34" y="181" width="206" height="22"/>
+<text x="40" y="196.5" font-size="12">1.2  Bid/no-bid decision</text>
+<line x1="24" y1="219" x2="34" y2="219"/>
+<rect class="b" x="34" y="208" width="206" height="22"/>
+<text x="40" y="223.5" font-size="12">1.3  Value engineering study</text>
+<line x1="24" y1="246" x2="34" y2="246"/>
+<rect class="b" x="34" y="235" width="206" height="22"/>
+<text x="40" y="250.5" font-size="12">1.4  Owner&#x27;s project requirements</text>
+<line x1="24" y1="273" x2="34" y2="273"/>
+<rect class="b" x="34" y="262" width="206" height="22"/>
+<text x="40" y="277.5" font-size="12">1.5  Minutes and decision log</text>
+<line x1="24" y1="300" x2="34" y2="300"/>
+<rect class="b" x="34" y="289" width="206" height="22"/>
+<text x="40" y="304.5" font-size="12">1.6  Project case study</text>
+<line x1="24" y1="327" x2="34" y2="327"/>
+<rect class="b" x="34" y="316" width="206" height="22"/>
+<text x="40" y="331.5" font-size="12">1.7  Proposal compliance review</text>
+<line x1="24" y1="354" x2="34" y2="354"/>
+<rect class="b" x="34" y="343" width="206" height="22"/>
+<text x="40" y="358.5" font-size="12">1.8  Owner decision log review</text>
+<line x1="24" y1="381" x2="34" y2="381"/>
+<rect class="b" x="34" y="370" width="206" height="22"/>
+<text x="40" y="385.5" font-size="12">1.9  Shift handover report</text>
+<line x1="24" y1="408" x2="34" y2="408"/>
+<rect class="b" x="34" y="397" width="206" height="22"/>
+<text x="40" y="412.5" font-size="12">1.10  Lessons learned to SOP</text>
+<line x1="24" y1="435" x2="34" y2="435"/>
+<rect class="b" x="34" y="424" width="206" height="22"/>
+<text x="40" y="439.5" font-size="12">1.11  Scope and interface matrix</text>
+<line x1="24" y1="462" x2="34" y2="462"/>
+<rect class="b" x="34" y="451" width="206" height="22"/>
+<text x="40" y="466.5" font-size="12">1.12  Delegation of authority check</text>
+<line x1="24" y1="489" x2="34" y2="489"/>
+<rect class="b" x="34" y="478" width="206" height="22"/>
+<text x="40" y="493.5" font-size="12">1.13  Project execution plan</text>
+<line x1="24" y1="516" x2="34" y2="516"/>
+<rect class="b" x="34" y="505" width="206" height="22"/>
+<text x="40" y="520.5" font-size="12">1.14  Competency assessment</text>
+<line x1="24" y1="543" x2="34" y2="543"/>
+<rect class="b" x="34" y="532" width="206" height="22"/>
+<text x="40" y="547.5" font-size="12">1.15  Stage-gate business case</text>
+<line x1="24" y1="570" x2="34" y2="570"/>
+<rect class="b" x="34" y="559" width="206" height="22"/>
+<text x="40" y="574.5" font-size="12">1.16  Stakeholder impact management</text>
+<line x1="366.0" y1="86" x2="366.0" y2="100"/>
+<rect class="b" x="252" y="100" width="228" height="42"/>
+<text class="h" x="366.0" y="118" text-anchor="middle" font-size="14">2  Drawing, Spec and BIM</text>
+<text class="h" x="366.0" y="134" text-anchor="middle" font-size="14">Review</text>
+<line x1="264" y1="142" x2="264" y2="624"/>
+<line x1="264" y1="165" x2="274" y2="165"/>
+<rect class="b" x="274" y="154" width="206" height="22"/>
+<text x="280" y="169.5" font-size="12">2.1  Constructability review</text>
+<line x1="264" y1="192" x2="274" y2="192"/>
+<rect class="b" x="274" y="181" width="206" height="22"/>
+<text x="280" y="196.5" font-size="12">2.2  Outline specification</text>
+<line x1="264" y1="219" x2="274" y2="219"/>
+<rect class="b" x="274" y="208" width="206" height="22"/>
+<text x="280" y="223.5" font-size="12">2.3  Accessibility code review</text>
+<line x1="264" y1="246" x2="274" y2="246"/>
+<rect class="b" x="274" y="235" width="206" height="22"/>
+<text x="280" y="250.5" font-size="12">2.4  Design review workshop</text>
+<line x1="264" y1="273" x2="274" y2="273"/>
+<rect class="b" x="274" y="262" width="206" height="22"/>
+<text x="280" y="277.5" font-size="12">2.5  Exterior visualisation</text>
+<line x1="264" y1="300" x2="274" y2="300"/>
+<rect class="b" x="274" y="289" width="206" height="22"/>
+<text x="280" y="304.5" font-size="12">2.6  Interior design options</text>
+<line x1="264" y1="327" x2="274" y2="327"/>
+<rect class="b" x="274" y="316" width="206" height="22"/>
+<text x="280" y="331.5" font-size="12">2.7  Visualisation review</text>
+<line x1="264" y1="354" x2="274" y2="354"/>
+<rect class="b" x="274" y="343" width="206" height="22"/>
+<text x="280" y="358.5" font-size="12">2.8  Structural coordination query</text>
+<line x1="264" y1="381" x2="274" y2="381"/>
+<rect class="b" x="274" y="370" width="206" height="22"/>
+<text x="280" y="385.5" font-size="12">2.9  MEP clash coordination</text>
+<line x1="264" y1="408" x2="274" y2="408"/>
+<rect class="b" x="274" y="397" width="206" height="22"/>
+<text x="280" y="412.5" font-size="12">2.10  Drawing revision control</text>
+<line x1="264" y1="435" x2="274" y2="435"/>
+<rect class="b" x="274" y="424" width="206" height="22"/>
+<text x="280" y="439.5" font-size="12">2.11  BIM asset inventory</text>
+<line x1="264" y1="462" x2="274" y2="462"/>
+<rect class="b" x="274" y="451" width="206" height="22"/>
+<text x="280" y="466.5" font-size="12">2.12  Drawing register</text>
+<line x1="264" y1="489" x2="274" y2="489"/>
+<rect class="b" x="274" y="478" width="206" height="22"/>
+<text x="280" y="493.5" font-size="12">2.13  Specification index</text>
+<line x1="264" y1="516" x2="274" y2="516"/>
+<rect class="b" x="274" y="505" width="206" height="22"/>
+<text x="280" y="520.5" font-size="12">2.14  Schedule extraction</text>
+<line x1="264" y1="543" x2="274" y2="543"/>
+<rect class="b" x="274" y="532" width="206" height="22"/>
+<text x="280" y="547.5" font-size="12">2.15  Code compliance research</text>
+<line x1="264" y1="570" x2="274" y2="570"/>
+<rect class="b" x="274" y="559" width="206" height="22"/>
+<text x="280" y="574.5" font-size="12">2.16  IFC package review</text>
+<line x1="264" y1="597" x2="274" y2="597"/>
+<rect class="b" x="274" y="586" width="206" height="22"/>
+<text x="280" y="601.5" font-size="12">2.17  Tag reconciliation</text>
+<line x1="264" y1="624" x2="274" y2="624"/>
+<rect class="b" x="274" y="613" width="206" height="22"/>
+<text x="280" y="628.5" font-size="12">2.18  Site investigation review</text>
+<line x1="606.0" y1="86" x2="606.0" y2="100"/>
+<rect class="b" x="492" y="100" width="228" height="42"/>
+<text class="h" x="606.0" y="118" text-anchor="middle" font-size="14">3  Cost Control and Quantity</text>
+<text class="h" x="606.0" y="134" text-anchor="middle" font-size="14">Surveying</text>
+<line x1="504" y1="142" x2="504" y2="543"/>
+<line x1="504" y1="165" x2="514" y2="165"/>
+<rect class="b" x="514" y="154" width="206" height="22"/>
+<text x="520" y="169.5" font-size="12">3.1  Unit rate analysis</text>
+<line x1="504" y1="192" x2="514" y2="192"/>
+<rect class="b" x="514" y="181" width="206" height="22"/>
+<text x="520" y="196.5" font-size="12">3.2  QTO verification</text>
+<line x1="504" y1="219" x2="514" y2="219"/>
+<rect class="b" x="514" y="208" width="206" height="22"/>
+<text x="520" y="223.5" font-size="12">3.3  Change order pricing</text>
+<line x1="504" y1="246" x2="514" y2="246"/>
+<rect class="b" x="514" y="235" width="206" height="22"/>
+<text x="520" y="250.5" font-size="12">3.4  Contract obligations matrix</text>
+<line x1="504" y1="273" x2="514" y2="273"/>
+<rect class="b" x="514" y="262" width="206" height="22"/>
+<text x="520" y="277.5" font-size="12">3.5  Contractual notice</text>
+<line x1="504" y1="300" x2="514" y2="300"/>
+<rect class="b" x="514" y="289" width="206" height="22"/>
+<text x="520" y="304.5" font-size="12">3.6  EAC cost forecast</text>
+<line x1="504" y1="327" x2="514" y2="327"/>
+<rect class="b" x="514" y="316" width="206" height="22"/>
+<text x="520" y="331.5" font-size="12">3.7  Payment application review</text>
+<line x1="504" y1="354" x2="514" y2="354"/>
+<rect class="b" x="514" y="343" width="206" height="22"/>
+<text x="520" y="358.5" font-size="12">3.8  Scope gap analysis</text>
+<line x1="504" y1="381" x2="514" y2="381"/>
+<rect class="b" x="514" y="370" width="206" height="22"/>
+<text x="520" y="385.5" font-size="12">3.9  Supplier prequalification</text>
+<line x1="504" y1="408" x2="514" y2="408"/>
+<rect class="b" x="514" y="397" width="206" height="22"/>
+<text x="520" y="412.5" font-size="12">3.10  Job cost report audit</text>
+<line x1="504" y1="435" x2="514" y2="435"/>
+<rect class="b" x="514" y="424" width="206" height="22"/>
+<text x="520" y="439.5" font-size="12">3.11  Cash flow reconciliation</text>
+<line x1="504" y1="462" x2="514" y2="462"/>
+<rect class="b" x="514" y="451" width="206" height="22"/>
+<text x="520" y="466.5" font-size="12">3.12  Bid tabulation and levelling</text>
+<line x1="504" y1="489" x2="514" y2="489"/>
+<rect class="b" x="514" y="478" width="206" height="22"/>
+<text x="520" y="493.5" font-size="12">3.13  Tender evaluation</text>
+<line x1="504" y1="516" x2="514" y2="516"/>
+<rect class="b" x="514" y="505" width="206" height="22"/>
+<text x="520" y="520.5" font-size="12">3.14  Subcontract scope brief</text>
+<line x1="504" y1="543" x2="514" y2="543"/>
+<rect class="b" x="514" y="532" width="206" height="22"/>
+<text x="520" y="547.5" font-size="12">3.15  Procurement schedule</text>
+<line x1="846.0" y1="86" x2="846.0" y2="100"/>
+<rect class="b" x="732" y="100" width="228" height="42"/>
+<text class="h" x="846.0" y="118" text-anchor="middle" font-size="14">4  Scheduling and Critical</text>
+<text class="h" x="846.0" y="134" text-anchor="middle" font-size="14">Path</text>
+<line x1="744" y1="142" x2="744" y2="408"/>
+<line x1="744" y1="165" x2="754" y2="165"/>
+<rect class="b" x="754" y="154" width="206" height="22"/>
+<text x="760" y="169.5" font-size="12">4.1  Construction sequencing study</text>
+<line x1="744" y1="192" x2="754" y2="192"/>
+<rect class="b" x="754" y="181" width="206" height="22"/>
+<text x="760" y="196.5" font-size="12">4.2  Productivity analysis</text>
+<line x1="744" y1="219" x2="754" y2="219"/>
+<rect class="b" x="754" y="208" width="206" height="22"/>
+<text x="760" y="223.5" font-size="12">4.3  Schedule variance narrative</text>
+<line x1="744" y1="246" x2="754" y2="246"/>
+<rect class="b" x="754" y="235" width="206" height="22"/>
+<text x="760" y="250.5" font-size="12">4.4  Lookahead planning</text>
+<line x1="744" y1="273" x2="754" y2="273"/>
+<rect class="b" x="754" y="262" width="206" height="22"/>
+<text x="760" y="277.5" font-size="12">4.5  Delay analysis chronology</text>
+<line x1="744" y1="300" x2="754" y2="300"/>
+<rect class="b" x="754" y="289" width="206" height="22"/>
+<text x="760" y="304.5" font-size="12">4.6  Weekly progress report</text>
+<line x1="744" y1="327" x2="754" y2="327"/>
+<rect class="b" x="754" y="316" width="206" height="22"/>
+<text x="760" y="331.5" font-size="12">4.7  Risk register update</text>
+<line x1="744" y1="354" x2="754" y2="354"/>
+<rect class="b" x="754" y="343" width="206" height="22"/>
+<text x="760" y="358.5" font-size="12">4.8  CPM and float analysis</text>
+<line x1="744" y1="381" x2="754" y2="381"/>
+<rect class="b" x="754" y="370" width="206" height="22"/>
+<text x="760" y="385.5" font-size="12">4.9  Monthly owner report</text>
+<line x1="744" y1="408" x2="754" y2="408"/>
+<rect class="b" x="754" y="397" width="206" height="22"/>
+<text x="760" y="412.5" font-size="12">4.10  Project controls reporting pack</text>
+<line x1="1086.0" y1="86" x2="1086.0" y2="100"/>
+<rect class="b" x="972" y="100" width="228" height="42"/>
+<text class="h" x="1086.0" y="118" text-anchor="middle" font-size="14">5  Site Management, RFIs,</text>
+<text class="h" x="1086.0" y="134" text-anchor="middle" font-size="14">Quality and Safety</text>
+<line x1="984" y1="142" x2="984" y2="597"/>
+<line x1="984" y1="165" x2="994" y2="165"/>
+<rect class="b" x="994" y="154" width="206" height="22"/>
+<text x="1000" y="169.5" font-size="12">5.1  Daily site report</text>
+<line x1="984" y1="192" x2="994" y2="192"/>
+<rect class="b" x="994" y="181" width="206" height="22"/>
+<text x="1000" y="196.5" font-size="12">5.2  Request for information</text>
+<line x1="984" y1="219" x2="994" y2="219"/>
+<rect class="b" x="994" y="208" width="206" height="22"/>
+<text x="1000" y="223.5" font-size="12">5.3  Inspection and test plan</text>
+<line x1="984" y1="246" x2="994" y2="246"/>
+<rect class="b" x="994" y="235" width="206" height="22"/>
+<text x="1000" y="250.5" font-size="12">5.4  Submittal register</text>
+<line x1="984" y1="273" x2="994" y2="273"/>
+<rect class="b" x="994" y="262" width="206" height="22"/>
+<text x="1000" y="277.5" font-size="12">5.5  Shop drawing review</text>
+<line x1="984" y1="300" x2="994" y2="300"/>
+<rect class="b" x="994" y="289" width="206" height="22"/>
+<text x="1000" y="304.5" font-size="12">5.6  Job hazard analysis</text>
+<line x1="984" y1="327" x2="994" y2="327"/>
+<rect class="b" x="994" y="316" width="206" height="22"/>
+<text x="1000" y="331.5" font-size="12">5.7  Toolbox talk</text>
+<line x1="984" y1="354" x2="994" y2="354"/>
+<rect class="b" x="994" y="343" width="206" height="22"/>
+<text x="1000" y="358.5" font-size="12">5.8  Method statement review</text>
+<line x1="984" y1="381" x2="994" y2="381"/>
+<rect class="b" x="994" y="370" width="206" height="22"/>
+<text x="1000" y="385.5" font-size="12">5.9  Safety observation close-out</text>
+<line x1="984" y1="408" x2="994" y2="408"/>
+<rect class="b" x="994" y="397" width="206" height="22"/>
+<text x="1000" y="412.5" font-size="12">5.10  Quality records audit</text>
+<line x1="984" y1="435" x2="994" y2="435"/>
+<rect class="b" x="994" y="424" width="206" height="22"/>
+<text x="1000" y="439.5" font-size="12">5.11  Mobilisation readiness</text>
+<line x1="984" y1="462" x2="994" y2="462"/>
+<rect class="b" x="994" y="451" width="206" height="22"/>
+<text x="1000" y="466.5" font-size="12">5.12  Open items log</text>
+<line x1="984" y1="489" x2="994" y2="489"/>
+<rect class="b" x="994" y="478" width="206" height="22"/>
+<text x="1000" y="493.5" font-size="12">5.13  NCR root cause analysis</text>
+<line x1="984" y1="516" x2="994" y2="516"/>
+<rect class="b" x="994" y="505" width="206" height="22"/>
+<text x="1000" y="520.5" font-size="12">5.14  Submittal schedule</text>
+<line x1="984" y1="543" x2="994" y2="543"/>
+<rect class="b" x="994" y="532" width="206" height="22"/>
+<text x="1000" y="547.5" font-size="12">5.15  RFI close-out review</text>
+<line x1="984" y1="570" x2="994" y2="570"/>
+<rect class="b" x="994" y="559" width="206" height="22"/>
+<text x="1000" y="574.5" font-size="12">5.16  Resubmittal review</text>
+<line x1="984" y1="597" x2="994" y2="597"/>
+<rect class="b" x="994" y="586" width="206" height="22"/>
+<text x="1000" y="601.5" font-size="12">5.17  Setting-out verification</text>
+<line x1="1326.0" y1="86" x2="1326.0" y2="100"/>
+<rect class="b" x="1212" y="100" width="228" height="42"/>
+<text class="h" x="1326.0" y="118" text-anchor="middle" font-size="14">6  Handover and Closeout</text>
+<line x1="1224" y1="142" x2="1224" y2="354"/>
+<line x1="1224" y1="165" x2="1234" y2="165"/>
+<rect class="b" x="1234" y="154" width="206" height="22"/>
+<text x="1240" y="169.5" font-size="12">6.1  Punch list</text>
+<line x1="1224" y1="192" x2="1234" y2="192"/>
+<rect class="b" x="1234" y="181" width="206" height="22"/>
+<text x="1240" y="196.5" font-size="12">6.2  Turnover documentation review</text>
+<line x1="1224" y1="219" x2="1234" y2="219"/>
+<rect class="b" x="1234" y="208" width="206" height="22"/>
+<text x="1240" y="223.5" font-size="12">6.3  Warranty claim management</text>
+<line x1="1224" y1="246" x2="1234" y2="246"/>
+<rect class="b" x="1234" y="235" width="206" height="22"/>
+<text x="1240" y="250.5" font-size="12">6.4  Lessons learned review</text>
+<line x1="1224" y1="273" x2="1234" y2="273"/>
+<rect class="b" x="1234" y="262" width="206" height="22"/>
+<text x="1240" y="277.5" font-size="12">6.5  Records archive audit</text>
+<line x1="1224" y1="300" x2="1234" y2="300"/>
+<rect class="b" x="1234" y="289" width="206" height="22"/>
+<text x="1240" y="304.5" font-size="12">6.6  Commissioning readiness</text>
+<line x1="1224" y1="327" x2="1234" y2="327"/>
+<rect class="b" x="1234" y="316" width="206" height="22"/>
+<text x="1240" y="331.5" font-size="12">6.7  Operational readiness</text>
+<line x1="1224" y1="354" x2="1234" y2="354"/>
+<rect class="b" x="1234" y="343" width="206" height="22"/>
+<text x="1240" y="358.5" font-size="12">6.8  Final account reconciliation</text>
+<text x="12" y="664" font-size="14"><tspan font-weight="700">Figure 1.</tspan> ICPP workflow breakdown structure. Numbers follow plugin order; see docs/WORKFLOWS.md for descriptions and project stages.</text>
+</svg>

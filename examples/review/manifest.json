@@ -1,0 +1,13 @@
+{
+  "run": "b5344fc2916a2bac",
+  "software": "org.wbare36.icpp.studio",
+  "maintainer": "Wahid Billah",
+  "outputs": {
+    "Explore.html": "60ffbc863719fc8bc9d3c6d3ee4e9aec74d1b104213a2070de62d009bc13ac7b",
+    "ICPP-Brief.md": "a5af8167225f95752ad8dfe97b2869deba7d1eb8be0980f6d06a73b34a25731e",
+    "ICPP-Markups.pdf": "36990d810d18dddeb894e147478c219772f445bfd644d3a0f2e4e1d78e975e53",
+    "ICPP-Review.xlsx": "67794e96640d5267225ffce76c3d1f0b3e6c471b28f059fbaad8150d51c57062",
+    "brief.json": "e1d5bdc13b0451f6d33029a6bc1672ed945ff25fa86802403a39bd20ac32f781",
+    "review.json": "838a8751c12d72474f95b31668fcefdb8237d36fad0bbfe6d6a99f4ea751abf3"
+  }
+}

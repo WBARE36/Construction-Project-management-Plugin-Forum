@@ -1,12 +1,12 @@
-# ICPP · Field operations
+# Construction Site Management: RFIs, Quality and Safety
 
-Triage field records and prepare RFIs, quality checks, site reports and safety review questions.
+Construction site management: RFIs, submittals, daily logs, inspections, defects and safety reviews. Every workflow confirms the governing standards first ([STANDARDS.md](STANDARDS.md)) and covers every CSI MasterFormat division ([TRADES.md](TRADES.md)).
 
 > Which site actions are late or missing closure evidence?
 
-For a local example, open [field-queue](skills/field-queue/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
+For one-word requests, Excel reports and marked drawings, open the full ICPP Studio checkout. This individual plugin provides guided instructions and one register check.
 
-Every review requires Python 3.10 or later. For guided work, the host runs `evidence.py` on each approved source. CSV and text use the standard library. See [file support](TOOLS.md) for drawings, photos, spreadsheets and Word documents.
+For a local example, open [field-queue](skills/field-queue/SKILL.md). The script uses Python’s standard library. The remaining skills guide an agent through an evidence review. Use approved or fictional inputs and have the responsible professional verify the result.
 
 | Skill | Use it to |
 |---|---|
@@ -32,6 +32,14 @@ Every review requires Python 3.10 or later. For guided work, the host runs `evid
 
 ## Work with Wahid Billah
 
-This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for RFI triage and closure evidence, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Field%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml). Use a fictional example.
+This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for RFI triage and closure evidence, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Field%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/construction-project-management-plugins/issues/new?template=collaboration.yml). Use a fictional example.
 
-[Collaboration options](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
+[Collaboration options](https://github.com/WBARE36/construction-project-management-plugins/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
+
+## Consistent Excel format
+
+Use the [reporting rules](OUTPUT.md). Each finding includes a confidence score and reason, its source and any assumptions. The register check can write a workbook directly.
+
+```sh
+python skills/field-queue/scripts/check.py skills/field-queue/examples/field.csv --as-of 2026-06-15 --xlsx ICPP-Review.xlsx
+```

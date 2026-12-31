@@ -19,7 +19,7 @@ def chart(report):
         f'viewBox="0 0 1100 {height}" role="img">',
         '<title>Remaining work and total float</title>',
         '<rect width="100%" height="100%" rx="14" fill="#122630"/>',
-        '<g font-family="Arial, sans-serif" font-size="16" fill="#f2f4ef">',
+        '<g font-family="Times New Roman, Times, serif" font-size="16" fill="#f2f4ef">',
         '<text x="32" y="43" font-weight="bold" font-size="22">Remaining work</text>',
         f'<text x="32" y="74" fill="#acc4cb">{start} to {escape(review["finish_boundary"])}</text>',
         '<rect x="684" y="30" width="15" height="15" rx="2" fill="#ff7848"/>',

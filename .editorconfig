@@ -10,9 +10,3 @@ indent_size = 4
 
 [*.{json,yml,yaml,css}]
 indent_size = 2
-
-[*.csv]
-trim_trailing_whitespace = false
-
-[*.{cmd,bat}]
-end_of_line = crlf

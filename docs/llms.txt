@@ -1,20 +1,13 @@
 # Intelligent Construction Project Plugins (ICPP)
 
-> Six general-purpose construction project management plugins by Wahid Billah. The MIT-licensed project contains 84 guided workflows. Six register checks run locally with Python. The example uses fictional records.
+> General-purpose construction project management tools by Wahid Billah. Studio combines six plugin families and 84 skills for draft project reviews.
 
-## Learn and install
+- [Project site](https://icpp.wahidbillah-edu.chatgpt.site/)
+- [Source and licensing](https://github.com/WBARE36/construction-project-management-plugins)
+- [How to install](https://github.com/WBARE36/construction-project-management-plugins/blob/main/docs/install.md)
+- [Skill catalogue](https://icpp.wahidbillah-edu.chatgpt.site/workflows.csv)
+- [RFI example](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html)
+- [Schedule example](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html)
+- [Cost example](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
 
-- [Project and downloads](https://icpp.wahidbillah-edu.chatgpt.site/): scope, examples and the latest public packages.
-- [Source repository](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum): plugin manifests, Python code and tests.
-- [First review](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/START-HERE.md): start with four field records.
-- [Workflow catalogue](https://icpp.wahidbillah-edu.chatgpt.site/workflows.csv): find a task by name and related record.
-- [Sources](https://icpp.wahidbillah-edu.chatgpt.site/sources.csv): background reading and access notes.
-- [Custom integrations](https://icpp.wahidbillah-edu.chatgpt.site/#collaborate): contact the maintainer.
-
-## Worked examples
-
-- [RFI tracking](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html)
-- [Critical path scheduling](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html)
-- [Construction cost forecasting](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
-
-All results are drafts requiring professional review. A reference or example cannot establish a fact about a specific project.
+The examples are fictional. Safety, technical approval, payment and contractual decisions require authorised review. The separate quantity takeoff plugin and full project scheduling framework are awaiting publication.

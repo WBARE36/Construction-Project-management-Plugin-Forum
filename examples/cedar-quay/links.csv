@@ -1,0 +1,6 @@
+start,relation,end,basis
+M-204,referenced by,RFI-17,Training register for Corridor C
+RFI-17,requires decision,DEC-04,Training coordination log
+RFI-17,relates to,A20,Training work package assignment
+A20,charged to,C-20,Training cost breakdown
+A40,requires evidence,HO-02,Training commissioning matrix

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "icpp-handover",
-  "version": "0.2.1",
-  "description": "Track commissioning, operator readiness, warranty, closeout and asset records.",
+  "version": "0.3.0",
+  "description": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account.",
   "author": {
     "name": "Wahid Billah",
     "url": "https://github.com/WBARE36",
@@ -16,14 +16,18 @@
     "handover",
     "commissioning",
     "closeout",
-    "construction-project-management"
+    "construction-project-management",
+    "csi-masterformat",
+    "cost-estimating",
+    "standards-based",
+    "ai-in-construction"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "ICPP · Handover",
+        "displayName": "Construction Handover and Closeout",
         "shortDescription": "Turnover and closeout",
-        "longDescription": "Track commissioning, operator readiness, warranty, closeout and asset records. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
+        "longDescription": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account. Asks for the governing standards first. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
         "developerName": "Wahid Billah",
         "category": "Productivity",
         "defaultPrompt": [
@@ -36,5 +40,5 @@
     }
   },
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
+  "repository": "https://github.com/WBARE36/construction-project-management-plugins"
 }

@@ -1,7 +1,8 @@
 {
   "name": "icpp-handover",
-  "version": "0.2.1",
-  "description": "Track commissioning, operator readiness, warranty, closeout and asset records.",
+  "displayName": "Construction Handover and Closeout",
+  "version": "0.3.0",
+  "description": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account.",
   "author": {
     "name": "Wahid Billah",
     "url": "https://github.com/WBARE36",
@@ -15,9 +16,13 @@
     "handover",
     "commissioning",
     "closeout",
-    "construction-project-management"
+    "construction-project-management",
+    "csi-masterformat",
+    "cost-estimating",
+    "standards-based",
+    "ai-in-construction"
   ],
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
-  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+  "repository": "https://github.com/WBARE36/construction-project-management-plugins",
+  "supportUrl": "https://github.com/WBARE36/construction-project-management-plugins/blob/main/COLLABORATE.md"
 }

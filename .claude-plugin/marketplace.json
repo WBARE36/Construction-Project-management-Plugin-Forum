@@ -8,32 +8,32 @@
     {
       "name": "icpp-lead",
       "source": "./plugins/icpp-lead",
-      "description": "Turn owner questions, project briefs and team reviews into traceable decisions."
+      "description": "Construction project management: decision logs, owner briefs, project kickoff, bid screening, scope and team reviews."
     },
     {
       "name": "icpp-design",
       "source": "./plugins/icpp-design",
-      "description": "Review drawing releases, scope interfaces, specification evidence and model information."
+      "description": "Construction design review: drawing revisions, specifications, BIM models, services clashes, code sources and buildability checks."
     },
     {
       "name": "icpp-commercial",
       "source": "./plugins/icpp-commercial",
-      "description": "Reconcile budgets, bids, notices, payment records and change exposure."
+      "description": "Construction cost control: estimates, BOQ and rate reviews, bid tabs, payment applications, change orders and forecasts."
     },
     {
       "name": "icpp-controls",
       "source": "./plugins/icpp-controls",
-      "description": "Review remaining schedule logic, production constraints, risks and reporting inputs."
+      "description": "Construction scheduling: critical path (CPM), float, lookahead, delay chronology, risk review and progress reports."
     },
     {
       "name": "icpp-field",
       "source": "./plugins/icpp-field",
-      "description": "Triage field records and prepare RFIs, quality checks, site reports and safety review questions."
+      "description": "Construction site management: RFIs, submittals, daily logs, inspections, defects and safety reviews."
     },
     {
       "name": "icpp-handover",
       "source": "./plugins/icpp-handover",
-      "description": "Track commissioning, operator readiness, warranty, closeout and asset records."
+      "description": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account."
     }
   ],
   "metadata": {

@@ -1,5 +1,5 @@
 * {box-sizing: border-box}
-body {margin:0;background:#f4f5f2;color:#132832;font:16px/1.5 Arial,sans-serif}
+body {margin:0;background:#f4f5f2;color:#132832;font:16px/1.5 "Times New Roman",Times,Georgia,serif}
 header {background:#11232e;color:#fff;padding:42px 0 80px;border-top:6px solid #ff6b37}
 header div,main {width:min(92%,1100px);margin:auto}
 h1 {font-size:clamp(34px,6vw,56px);letter-spacing:-.05em;margin:6px 0 0;line-height:1.22}
@@ -24,7 +24,7 @@ thead {background:#edf2f1;color:#45616a;font-size:12px}
 th:first-child {width:98px}
 th:nth-child(2) {width:15%}
 th:last-child {width:21%}
-span {color:#466269;background:#edf3f1;padding:5px 9px;border-radius:4px;font:bold 12px Arial}
+span {color:#466269;background:#edf3f1;padding:5px 9px;border-radius:4px;font:bold 12px "Times New Roman",Times,Georgia,serif}
 .flag span {color:#863213;background:#ffe5d7}
 footer {margin:25px 0 45px;color:#48606a;font-size:14px}
 @media(max-width:760px) {

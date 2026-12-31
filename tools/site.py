@@ -19,7 +19,7 @@ MIRRORS = {
     "site/cover.png": "assets/cover.png",
     "site/social.png": "assets/social.png",
     "site/sequence.svg": "examples/sequence.svg",
-    "site/icon.png": "plugins/icpp-lead/assets/icon.png",
+    "site/icon.png": "assets/logo.png",
     "site/LICENSE.txt": "LICENSE",
     "demo.html": "examples/report.html",
 }

@@ -145,3 +145,58 @@ class DistributionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StandardsAndMapTests(unittest.TestCase):
+    def test_every_skill_has_standards_gate(self):
+        skills = list((ROOT / "plugins").glob("*/skills/*/SKILL.md"))
+        self.assertEqual(len(skills), 84)
+        for path in skills:
+            text = path.read_text(encoding="utf-8")
+            self.assertIn("## Standards", text, path)
+            self.assertIn("STANDARDS.md", text, path)
+            self.assertLess(text.index("## Standards"), text.index("## Required report"), path)
+
+    def test_trades_cover_every_division_and_real_workflows(self):
+        import re as _re
+        text = (ROOT / "TRADES.md").read_text(encoding="utf-8")
+        found = _re.findall(r"^\| (\d\d) ", text, _re.M)
+        expected = ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14",
+                    "21", "22", "23", "25", "26", "27", "28", "31", "32", "33", "34", "35",
+                    "40", "41", "42", "43", "44", "45", "46", "48"]
+        self.assertEqual(found, expected)
+        names = {p.parent.name for p in (ROOT / "plugins").glob("*/skills/*/SKILL.md")}
+        for line in text.splitlines():
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if len(cells) == 6 and _re.match(r"\d\d ", cells[0]):
+                for name in cells[5].split(","):
+                    self.assertIn(name.strip(), names, line)
+
+    def test_workflow_map_is_current_and_complete(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import workflow_map
+        stages, items = workflow_map.build()
+        self.assertEqual(len({i["skill"] for i in items}), 84)
+        self.assertTrue(all(i["stages"] for i in items))
+        self.assertEqual((ROOT / "docs/WORKFLOWS.md").read_text(encoding="utf-8"), workflow_map.markdown(stages, items))
+        self.assertEqual((ROOT / "docs/site/workflow-breakdown.svg").read_text(encoding="utf-8"), workflow_map.figure(items))
+        self.assertEqual((ROOT / "docs/workflows.html").read_text(encoding="utf-8"), workflow_map.page(stages, items))
+        for item in items:
+            self.assertIn(f"`{item['skill']}`", (ROOT / "docs/WORKFLOWS.md").read_text(encoding="utf-8"))
+
+
+class WordingTests(unittest.TestCase):
+    def test_every_workflow_has_a_practice_term(self):
+        terms = load_csv("docs/terms.csv")
+        skills = {r["skill"] for r in load_csv("docs/workflows.csv")}
+        self.assertEqual({r["skill"] for r in terms}, skills)
+        for row in terms:
+            for key in ("label", "term", "definition", "why"):
+                self.assertTrue(row[key].strip(), (row["skill"], key))
+            self.assertLessEqual(len(row["label"]), 32, row["skill"])
+
+    def test_no_em_dashes_in_published_text(self):
+        suffixes = {".md", ".html", ".svg", ".csv", ".json", ".py", ".txt", ".toml", ".cff", ".yml", ".css", ".js"}
+        for path in ROOT.rglob("*"):
+            if path.is_file() and path.suffix in suffixes and ".git" not in path.parts:
+                self.assertNotIn("\u2014", path.read_text(encoding="utf-8", errors="ignore"), path)

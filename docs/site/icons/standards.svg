@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+<title id="t">Standards gate</title>
+<rect x="1" y="1" width="62" height="62" rx="14" fill="#f1f5f3" stroke="#dbe4e2" stroke-width="2"/>
+<g fill="none" stroke="#123141" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 10l18 7v12c0 12-8 20-18 25-10-5-18-13-18-25V17z"/><path d="M24 32l6 6 11-12" stroke="#00665e"/>
+</g>
+</svg>

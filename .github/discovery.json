@@ -1,7 +1,7 @@
 {
   "owner": "WBARE36",
-  "name": "Construction-Project-management-Plugin-Forum",
-  "description": "Intelligent Construction Project Plugins (ICPP) offers six general-purpose AI plugins and 84 skills for construction project management. Wahid Billah has developed a quantity takeoff plugin and a full project scheduling framework. Both are awaiting publication. Contact Wahid Billah (@WBARE36) for a custom plugin.",
+  "name": "construction-project-management-plugins",
+  "description": "ICPP offers 6 general-purpose construction project management AI plugins and 84 skills. Start with one word for an Excel review and marked drawings. Basic AI chat experience is enough for guided use after setup. Quantity takeoff and the full scheduling framework are upcoming. Contact Wahid Billah for custom plugins.",
   "topics": [
     "construction-project-management",
     "construction-management",
@@ -20,7 +20,9 @@
     "icpp",
     "construction-technology",
     "document-control",
-    "project-scheduling"
+    "csi-masterformat",
+    "opencode",
+    "gemini-cli"
   ],
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/"
 }

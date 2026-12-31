@@ -1,0 +1,19 @@
+plugin,skill,description,records
+icpp-design,buildability-review,"Review a design package for construction access, sequence and interface risks.",D03.04 D04.11 D07.10
+icpp-design,spec-outline,Draft a specification outline from approved owner requirements and design evidence.,D03.02 D04.03 D04.12
+icpp-design,access-review,Prepare accessibility and code review questions for a design team.,D03.09 D04.09
+icpp-design,design-workshop,Plan a multidisciplinary design review focused on unresolved decisions.,D04.01 D04.02 D04.04 D04.09
+icpp-design,exterior-view,Prepare or render a realistic exterior view based on approved geometry and materials.,D03.13 D04.03
+icpp-design,interior-options,Explore interior design alternatives while keeping the approved room constraints fixed.,D03.01 D04.09
+icpp-design,visual-review,Review architectural visualisations before client presentation.,D04.09 D04.12
+icpp-design,structural-query,Prepare a structural coordination query about apparent load path discontinuities.,D03.05 D04.03 D04.10
+icpp-design,services-clash,"Triage mechanical, electrical and plumbing conflicts by system and location.",D04.06 D04.10 D08.07
+icpp-design,revision-check,Compare drawings held on site with the authorised issue register.,D04.07 D04.08 D04.12 D04.13
+icpp-design,model-inventory,Extract or plan an auditable IFC asset inventory using supplied model data.,D04.05 D04.06 D11.09
+icpp-design,sheet-index,Index or split a multi-sheet drawing PDF with revision traceability.,D04.08 D04.13
+icpp-design,spec-index,Index a project manual and separate sections while retaining source pages.,D04.12 D08.08
+icpp-design,schedule-extract,"Extract door, room, finish or equipment schedules from drawing sheets.",D04.08 D05.04
+icpp-design,code-sources,Identify authoritative code sources and local amendments for a specific project question.,D03.09 D03.10
+icpp-design,package-review,Perform a project engineer’s completeness review before a construction package is issued.,D03.02 D04.09 D04.12
+icpp-design,tag-reconcile,"Reconcile tags between plans, schedules and quantity takeoffs.",D05.04 D04.08
+icpp-design,site-evidence,Audit site investigation evidence before committing to design assumptions.,D03.03 D03.04 D03.05 D03.06 D03.07 D03.08 D03.12
