@@ -31,9 +31,9 @@ For a local example, open [revision-check](skills/revision-check/SKILL.md). The 
 
 ## Work with Wahid Billah
 
-This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for drawing control and design coordination, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Design%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml). Use a fictional example.
+This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for drawing control and design coordination, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Design%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugins/issues/new?template=collaboration.yml). Use a fictional example.
 
-[Collaboration options](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
+[Collaboration options](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
 
 ## Consistent Excel format
 

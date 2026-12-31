@@ -12,7 +12,7 @@
 | First setup | The desktop launcher asks before it downloads open-source Python packages from the Python Package Index. After that it works offline. |
 | Your AI host | If you use ICPP in Claude, ChatGPT, Gemini or another host, that provider processes what you share under its own terms and your account settings. ICPP does not control this. |
 
-An automated test scans every shipped script for network code. A second test runs the full demo with network access blocked. See [the tests](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/tests/test_privacy.py).
+An automated test scans every shipped script for network code. A second test runs the full demo with network access blocked. See [the tests](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/tests/test_privacy.py).
 
 ## Before you share a project file
 
@@ -37,4 +37,4 @@ An automated test scans every shipped script for network code. A second test run
 
 AI systems make mistakes. Check the cited source before you act on a result.
 
-Questions: [email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Privacy). Report a security concern through [the security policy](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/SECURITY.md).
+Questions: [email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Privacy). Report a security concern through [the security policy](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/SECURITY.md).

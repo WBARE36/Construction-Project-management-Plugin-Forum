@@ -2,12 +2,12 @@
 
 > General-purpose construction project management tools by Wahid Billah. Studio combines six plugin families and 84 skills for draft project reviews.
 
-- [Project site](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum)
-- [Source and licensing](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum)
-- [How to install](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/install.md)
-- [Skill catalogue](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/workflows.csv)
-- [RFI example](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/construction-rfi-review.html)
-- [Schedule example](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/critical-path-scheduling.html)
-- [Cost example](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/construction-cost-forecast.html)
+- [Project site](https://github.com/WBARE36/Construction-Project-management-Plugins)
+- [Source and licensing](https://github.com/WBARE36/Construction-Project-management-Plugins)
+- [How to install](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/install.md)
+- [Skill catalogue](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/workflows.csv)
+- [RFI example](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/construction-rfi-review.html)
+- [Schedule example](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/critical-path-scheduling.html)
+- [Cost example](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/construction-cost-forecast.html)
 
 The examples are fictional. Safety, technical approval, payment and contractual decisions require authorised review. The separate quantity takeoff plugin and full project scheduling framework are awaiting publication.

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If ICPP supports your research, please cite the version you used."
 title: "Intelligent Construction Project Plugins (ICPP)"
 type: software
-repository-code: "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
-url: "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
+repository-code: "https://github.com/WBARE36/Construction-Project-management-Plugins"
+url: "https://github.com/WBARE36/Construction-Project-management-Plugins"
 authors:
   - family-names: "Billah"
     given-names: "Wahid"

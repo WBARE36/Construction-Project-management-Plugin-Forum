@@ -14,18 +14,18 @@ Start with the fictional Cedar Quay Clinic. No sign-in or installation is needed
 If you use **Codex CLI**, paste the following into a terminal, one line at a time.
 
 ```sh
-codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+codex plugin marketplace add WBARE36/Construction-Project-management-Plugins
 codex plugin add icpp-field@icpp
 ```
 
 If you use **Claude Code**, enter these commands in your Claude Code session.
 
 ```text
-/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+/plugin marketplace add WBARE36/Construction-Project-management-Plugins
 /plugin install icpp-field@icpp
 ```
 
-Start a fresh session. Give the host access to [field.csv](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/examples/cedar-quay/field.csv). Copy this request.
+Start a fresh session. Give the host access to [field.csv](https://github.com/WBARE36/Construction-Project-management-Plugins/raw/refs/heads/main/examples/cedar-quay/field.csv). Copy this request.
 
 > Use Field to review field.csv on 15 June 2026. Show late replies and any item closed without evidence. Include the record ID, source row, owner and what to ask next.
 
@@ -33,7 +33,7 @@ Verify that you get **RFI-17** and **NCR-03**. If a tool cannot run, ask which i
 
 ## Run the example on your own computer
 
-With Python 3.10 or later installed, [download the project ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/archive/refs/heads/main.zip), unzip it and open the folder containing `icpp.py`. Open a terminal there and run the command for your system.
+With Python 3.10 or later installed, [download the project ZIP](https://github.com/WBARE36/Construction-Project-management-Plugins/archive/refs/heads/main.zip), unzip it and open the folder containing `icpp.py`. Open a terminal there and run the command for your system.
 
 | System | Command |
 | --- | --- |

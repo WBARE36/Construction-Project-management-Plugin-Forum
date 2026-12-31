@@ -33,7 +33,7 @@
     ],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
-    "websiteURL": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md",
+    "websiteURL": "https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md",
     "capabilities": [
       "Finds missing handover and O&M evidence by system",
       "Builds punch lists and commissioning readiness reviews",
@@ -46,6 +46,6 @@
     "brandColor": "#9a6700",
     "brandColorDark": "#ffcb2b"
   },
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum#six-plugins-84-workflows",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins"
 }

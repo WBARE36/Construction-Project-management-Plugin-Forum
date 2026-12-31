@@ -35,7 +35,7 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "websiteURL": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md",
+        "websiteURL": "https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md",
         "capabilities": [
           "Calculates the critical path and float of the remaining work",
           "Builds lookahead plans and delay chronologies",
@@ -50,6 +50,6 @@
       }
     }
   },
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum#six-plugins-84-workflows",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins"
 }

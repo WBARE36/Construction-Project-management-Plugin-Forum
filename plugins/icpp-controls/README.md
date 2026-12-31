@@ -21,13 +21,13 @@ For a local example, open [critical-path](skills/critical-path/SKILL.md). The sc
 | [monthly-review](skills/monthly-review/SKILL.md) | Compile an owner’s monthly review across programme, costs, risk and assurance. |
 | [report-export](skills/report-export/SKILL.md) | Prepare a controlled reporting pack in requested document or spreadsheet formats. |
 
-[See the critical path example](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/critical-path-scheduling.html)
+[See the critical path example](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/docs/critical-path-scheduling.html)
 
 ## Work with Wahid Billah
 
-This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for programme updates and critical path reporting, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Controls%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml). Use a fictional example.
+This general-purpose plugin can be tailored to your team. To discuss a custom plugin, paid pilot or workshop for programme updates and critical path reporting, [email Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20Controls%20plugin) or [discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugins/issues/new?template=collaboration.yml). Use a fictional example.
 
-[Collaboration options](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
+[Collaboration options](https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [License](LICENSE) · [Notice](NOTICE.md)
 
 ## Consistent Excel format
 

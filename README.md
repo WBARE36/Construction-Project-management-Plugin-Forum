@@ -31,7 +31,7 @@ The [preconstruction guide](docs/PRECONSTRUCTION.md) covers contract terms, noti
 ## Start in three steps
 
 1. **See an example.** Open [the sample review](examples/report.md). Check **RFI-17** against [the original log](examples/cedar-quay/field.csv). No installation required.
-2. **Run all six together.** [Download ICPP Studio](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/ICPP-Studio.zip) and extract it. Open `START-HERE.html` for the offline walkthrough. To create a new report, use the launcher below.
+2. **Run all six together.** [Download ICPP Studio](https://github.com/WBARE36/Construction-Project-management-Plugins/raw/refs/heads/main/docs/ICPP-Studio.zip) and extract it. Open `START-HERE.html` for the offline walkthrough. To create a new report, use the launcher below.
 3. **Try one project.** Put approved copies in a separate folder. Choose a review date, tell your agent which standards apply. Try `rfi`, `cost` or `all`. Check **Gaps** and **Run** before acting.
 
 ## Download for your platform
@@ -41,7 +41,7 @@ The [preconstruction guide](docs/PRECONSTRUCTION.md) covers contract terms, noti
 | Run locally without an AI account | [Studio](docs/ICPP-Studio.zip) | Extract it. Use `Run-ICPP.cmd` on Windows or `Run-ICPP.command` on macOS. On Linux, use `python3 start.py`. Press Enter for the demo. |
 | Use one plugin with Codex CLI | [Install a single plugin](docs/install.md#install-from-github) | Use the two terminal commands below. |
 | Use all workflows with Codex | [Studio](docs/ICPP-Studio.zip) | Run `Install-Codex.cmd` or `Install-Codex.command` from the extracted Studio folder. |
-| Use Claude Code | [Marketplace instructions](docs/install.md#install-from-github) | In a Claude Code session enter `/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum` then `/plugin install icpp-field@icpp`. |
+| Use Claude Code | [Marketplace instructions](docs/install.md#install-from-github) | In a Claude Code session enter `/plugin marketplace add WBARE36/Construction-Project-management-Plugins` then `/plugin install icpp-field@icpp`. |
 | Use the Claude app | [Claude package](docs/ICPP-Claude-Plugin.zip) | Open **Plugins**, choose **Add**, then **Upload plugin** and select the ZIP. |
 | Use ChatGPT | [ChatGPT package](docs/ICPP-ChatGPT-Plugin.zip) | Developers can upload the ZIP on the OpenAI Platform **Plugins** page. |
 | Use Gemini CLI or OpenCode | [Studio](docs/ICPP-Studio.zip) | Extract it, open that folder in the tool and type `/icpp safety demo`. |
@@ -49,7 +49,7 @@ The [preconstruction guide](docs/PRECONSTRUCTION.md) covers contract terms, noti
 **Codex CLI** · Example for the Field plugin
 
 ```sh
-codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+codex plugin marketplace add WBARE36/Construction-Project-management-Plugins
 codex plugin add icpp-field@icpp
 ```
 

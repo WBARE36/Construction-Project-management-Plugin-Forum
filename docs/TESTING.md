@@ -58,4 +58,4 @@ python -B -m unittest discover -s tests -v
 
 - Live answer quality and workflow selection by each AI model. Results depend on the host and model. Use the [review prompts](evaluation.md) in your own host.
 - Scanned drawing sets, other languages and title blocks in unusual positions.
-- Independent use by a project team. [Tell us what you find](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues).
+- Independent use by a project team. [Tell us what you find](https://github.com/WBARE36/Construction-Project-management-Plugins/issues).

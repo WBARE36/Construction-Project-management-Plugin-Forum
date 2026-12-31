@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wbare36.github.io/Construction-Project-management-Plugin-Forum/sitemap.xml
+Sitemap: https://wbare36.github.io/Construction-Project-management-Plugins/sitemap.xml
