@@ -36,16 +36,23 @@ def build(host, target=None):
     return target
 
 
+def size(data):
+    """Width and height of a PNG or SVG, using the standard library only."""
+    import struct
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return struct.unpack(">II", data[16:24])
+    box = re.search(rb'viewBox="\s*[\d.]+\s+[\d.]+\s+([\d.]+)\s+([\d.]+)', data[:2000])
+    return (float(box[1]), float(box[2])) if box else (0, 0)
+
+
 def icon_ok(z, ref):
-    from PIL import Image
-    from io import BytesIO
     name = ref.removeprefix("./")
     if name not in z.namelist():
         return f"missing icon {ref}"
     data = z.read(name)
     if len(data) > 5 * 1024 * 1024:
         return f"icon over 5 MiB {ref}"
-    w, h = Image.open(BytesIO(data)).size
+    w, h = size(data)
     if w != h or w < 48 or w > 4096:
         return f"icon must be square, 48 to 4096 px: {ref}"
     return None
