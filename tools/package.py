@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {
     "plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
-    "assets/icon.png", "evidence.py", "LICENSE", "README.md", "NOTICE.md", "OUTPUT.md", "STANDARDS.md", "TRADES.md",
+    "assets/icon.png", "assets/icon-dark.png", "evidence.py", "search.py", "LICENSE", "README.md", "NOTICE.md", "OUTPUT.md", "STANDARDS.md", "TRADES.md",
     "reporting/standard.py", "reporting/workbook.py", "reporting/report.xlsx",
     "reporting/standalone.py", "reporting/__init__.py", "reporting/workflows.csv", "reporting/guidance.csv",
 }

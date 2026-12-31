@@ -19,7 +19,7 @@ Observation log, existing actions, escalation status, open controls and evidence
 
 Do not infer compliance from a photograph or delay urgent reporting to finish the log. Keep the result in draft for the responsible person. Never issue or approve it.
 
-Run Python for every workflow. In Studio, use the combined Python review in AGENTS.md. In a standalone plugin, run `python ../../evidence.py "input-file"` from this skill folder for each authorised input and run the applicable register check. Use pdfplumber for drawings, Python parsers for records and Pillow with SciPy computer vision for images. For document search use local retrieval and check linked records in the original sources.
+Run Python for every workflow. In Studio, use the combined Python review in AGENTS.md. In a standalone plugin, run `python ../../evidence.py "input-file"` from this skill folder for each authorised input and run the applicable register check. Use pdfplumber for drawings, Python parsers for records and Pillow with SciPy computer vision for images. For document search run `python ../../search.py "question" "input-file"` for cited passages (Studio uses its combined retrieval) and check linked records in the original sources.
 
 Record Python, the libraries used and any missing tool or evidence. Block unsupported conclusions. Never substitute a model-only answer. Return draft Excel rows with source locations and mark verified positions on copies.
 

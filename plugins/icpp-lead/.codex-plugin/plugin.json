@@ -23,7 +23,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Construction Project Management",
+    "displayName": "ICPP Project Management",
     "shortDescription": "Decision and scope review",
     "longDescription": "Construction project management: decision logs, owner briefs, project kickoff, bid screening, scope and team reviews. Asks for the governing standards first. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
     "developerName": "Wahid Billah",
@@ -33,7 +33,18 @@
     ],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
-    "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate"
+    "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate",
+    "capabilities": [
+      "Ranks overdue owner decisions by their effect on the schedule",
+      "Drafts project execution plans, decision logs and scope matrices",
+      "Screens bids and value engineering options",
+      "Asks for the governing codes and standards before every review",
+      "Runs local Python checks and returns an evidence-scored Excel report"
+    ],
+    "logoDark": "./assets/icon-dark.png",
+    "composerIconDark": "./assets/icon-dark.png",
+    "brandColor": "#9a6700",
+    "brandColorDark": "#ffcb2b"
   },
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
   "repository": "https://github.com/WBARE36/construction-project-management-plugins"

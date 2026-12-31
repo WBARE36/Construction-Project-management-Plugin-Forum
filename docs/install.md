@@ -6,9 +6,10 @@ Download [ICPP-Studio.zip](ICPP-Studio.zip). Extract it to a clean, permanent fo
 
 | Host | Setup | First request |
 | --- | --- | --- |
+| ChatGPT | Once ICPP is listed, add it from the plugin directory. Developers can upload [ICPP-ChatGPT-Plugin.zip](ICPP-ChatGPT-Plugin.zip) on the OpenAI Platform Plugins page. | `Run the full Cedar Quay demo.` |
 | Codex CLI | Run the included Install-Codex launcher, then start a fresh session. | `Use ICPP Studio. All demo.` |
 | Claude Code | In a terminal, run `claude --plugin-dir .` from the extracted Studio folder. | `/icpp-studio:route-work safety demo` |
-| Claude app with custom plugins | Use the host's custom plugin upload if available. Select the original Studio ZIP. If the host only accepts individual skills, use Claude Code or the desktop launcher. | `Use ICPP Studio for the full clinic demo.` |
+| Claude app | Open Plugins, choose Add, then Upload plugin, and select [ICPP-Claude-Plugin.zip](ICPP-Claude-Plugin.zip). | `Use ICPP Studio for the full clinic demo.` |
 | Google Gemini CLI | Launch `gemini` in the extracted Studio folder or source project. Review the trust prompt. | `/icpp safety demo` |
 | OpenCode | Launch `opencode` in the extracted folder or source checkout. The command selects the coordinator. | `/icpp all demo` |
 | No agent | Run the local Run-ICPP launcher and press Enter for the sample. | `all` |

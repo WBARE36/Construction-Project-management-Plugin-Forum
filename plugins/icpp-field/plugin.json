@@ -25,7 +25,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Construction Site Management: RFIs, Quality and Safety",
+        "displayName": "ICPP Site, RFIs and Safety",
         "shortDescription": "Site queries and quality",
         "longDescription": "Construction site management: RFIs, submittals, daily logs, inspections, defects and safety reviews. Asks for the governing standards first. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
         "developerName": "Wahid Billah",
@@ -35,7 +35,18 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate"
+        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate",
+        "capabilities": [
+          "Tracks late RFIs, open NCRs and inspections for site meetings",
+          "Drafts RFIs, inspection and test plans, JHAs and toolbox talks",
+          "Reviews submittals and method statements",
+          "Asks for the governing codes and standards before every review",
+          "Runs local Python checks and returns an evidence-scored Excel report"
+        ],
+        "logoDark": "./assets/icon-dark.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "brandColor": "#9a6700",
+        "brandColorDark": "#ffcb2b"
       }
     }
   },

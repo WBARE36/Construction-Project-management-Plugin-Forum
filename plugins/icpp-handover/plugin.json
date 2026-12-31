@@ -25,7 +25,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Construction Handover and Closeout",
+        "displayName": "ICPP Handover and Closeout",
         "shortDescription": "Turnover and closeout",
         "longDescription": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account. Asks for the governing standards first. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
         "developerName": "Wahid Billah",
@@ -35,7 +35,18 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate"
+        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate",
+        "capabilities": [
+          "Finds missing handover and O&M evidence by system",
+          "Builds punch lists and commissioning readiness reviews",
+          "Reconciles the final account",
+          "Asks for the governing codes and standards before every review",
+          "Runs local Python checks and returns an evidence-scored Excel report"
+        ],
+        "logoDark": "./assets/icon-dark.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "brandColor": "#9a6700",
+        "brandColorDark": "#ffcb2b"
       }
     }
   },

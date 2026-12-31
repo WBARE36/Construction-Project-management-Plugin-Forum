@@ -25,7 +25,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Construction Scheduling and Critical Path",
+        "displayName": "ICPP Scheduling and CPM",
         "shortDescription": "Planning and progress",
         "longDescription": "Construction scheduling: critical path (CPM), float, lookahead, delay chronology, risk review and progress reports. Asks for the governing standards first. Contact Wahid Billah for a version of this general-purpose plugin tailored to your team’s workflows or reports.",
         "developerName": "Wahid Billah",
@@ -35,7 +35,18 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate"
+        "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate",
+        "capabilities": [
+          "Calculates the critical path and float of the remaining work",
+          "Builds lookahead plans and delay chronologies",
+          "Writes weekly and monthly progress reports",
+          "Asks for the governing codes and standards before every review",
+          "Runs local Python checks and returns an evidence-scored Excel report"
+        ],
+        "logoDark": "./assets/icon-dark.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "brandColor": "#9a6700",
+        "brandColorDark": "#ffcb2b"
       }
     }
   },

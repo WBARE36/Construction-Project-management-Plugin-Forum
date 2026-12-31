@@ -25,6 +25,7 @@ def sync():
         out=folder/"reporting"
         out.mkdir(exist_ok=True)
         copyfile(ROOT/"tools/evidence.py",folder/"evidence.py")
+        copyfile(ROOT/"tools/search.py",folder/"search.py")
         copyfile(ROOT/"OUTPUT.md",folder/"OUTPUT.md")
         for name in ("STANDARDS.md","TRADES.md"):
             copyfile(ROOT/name,folder/name)

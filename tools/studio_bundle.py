@@ -29,6 +29,7 @@ def build_studio(dest):
             blobs[key] = blobs[key].replace(b"\r\n",b"\n").replace(b"\n",b"\r\n")
 
     add("tools/evidence.py","evidence.py")
+    add("tools/search.py","search.py")
     for path in ("LICENSE","OUTPUT.md","STANDARDS.md","TRADES.md","NOTICE.md","AGENTS.md","CLAUDE.md","GEMINI.md",
                  "start.py","review.py","brief.py","icpp.py","verify.py","requirements.txt",
                  "Install-Codex.cmd","Install-Codex.command","Run-ICPP.cmd","Run-ICPP.command","studio/report.xlsx","studio/view.html","assets/report.css",
@@ -45,6 +46,7 @@ def build_studio(dest):
         add("examples/cedar-quay/"+name)
     lead = ROOT/"plugins/icpp-lead"
     add("assets/logo.png","assets/icon.png")
+    add("assets/logo-dark.png","assets/icon-dark.png")
     for folder in sorted((ROOT/"plugins").glob("icpp-*")):
         for pattern in PATTERNS:
             for f in folder.glob(pattern):
@@ -74,7 +76,7 @@ Do the file preparation, execution and validation yourself. Return the artifacts
             import re
             blobs[path]=re.sub(rb"plugins/icpp-\w+/skills",b"skills",blobs[path])
     quick=(ROOT/"docs/install.md").read_text("utf-8").split("## Individual plugins")[0]
-    quick=quick.replace("[ICPP-Studio.zip](ICPP-Studio.zip)", "ICPP-Studio.zip").replace("(studio.md)", "(docs/studio.md)")
+    quick=quick.replace("[ICPP-Studio.zip](ICPP-Studio.zip)", "ICPP-Studio.zip").replace("[ICPP-ChatGPT-Plugin.zip](ICPP-ChatGPT-Plugin.zip)", "ICPP-ChatGPT-Plugin.zip").replace("[ICPP-Claude-Plugin.zip](ICPP-Claude-Plugin.zip)", "ICPP-Claude-Plugin.zip").replace("(studio.md)", "(docs/studio.md)")
     blobs["README.md"]=quick.encode()+blobs["docs/studio.md"]
     desc="Construction project management in one plugin: 84 standards-based workflows for safety, drawings, RFIs, cost, schedule and handover. Attach records, confirm your codes and standards, get draft Excel and marked copies."
     for name in ("plugin.json",".codex-plugin/plugin.json",".claude-plugin/plugin.json"):
@@ -84,7 +86,14 @@ Do the file preparation, execution and validation yourself. Return the artifacts
         if ui:
             ui.update(displayName="ICPP Studio",shortDescription="Construction project review",
                       longDescription=desc+" General-purpose plugin by Wahid Billah. Contact the maintainer for custom workflows.",
-                      defaultPrompt=["Run the full Cedar Quay demo.","Safety","Check my drawing revisions."])
+                      defaultPrompt=["Run the full Cedar Quay demo.","Safety","Check my drawing revisions."],
+                      capabilities=["Runs 84 construction project management workflows from one install",
+                                    "Asks for the governing codes and standards before every review",
+                                    "Reads CSV, Excel, Word, PDF and image records with local Python",
+                                    "Ranks open items by their impact on the critical path",
+                                    "Returns an evidence-scored Excel report and marked PDF copies"],
+                      logoDark="./assets/icon-dark.png",composerIconDark="./assets/icon-dark.png",
+                      brandColor="#9a6700",brandColorDark="#ffcb2b")
         blobs[name]=encode(obj)
     blobs["gemini-extension.json"]=encode({"name":"icpp-studio","version":obj["version"],"contextFileName":"GEMINI.md"})
     blobs["commands/icpp.toml"]=blobs[".gemini/commands/icpp.toml"]
