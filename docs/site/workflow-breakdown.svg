@@ -7,285 +7,285 @@
 <line x1="726.0" y1="64" x2="726.0" y2="86"/>
 <line x1="126.0" y1="86" x2="1326.0" y2="86"/>
 <line x1="126.0" y1="86" x2="126.0" y2="100"/>
-<rect class="b" x="12" y="100" width="228" height="42"/>
+<rect class="b" x="12" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.010;0.022;0.080;0.110;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.010;0.022;0.080;0.110;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="126.0" y="118" text-anchor="middle" font-size="14">1  Construction Project</text>
 <text class="h" x="126.0" y="134" text-anchor="middle" font-size="14">Management</text>
 <line x1="24" y1="142" x2="24" y2="570"/>
 <line x1="24" y1="165" x2="34" y2="165"/>
-<rect class="b" x="34" y="154" width="206" height="22"/>
+<rect class="b" x="34" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.017;0.029;0.087;0.117;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.017;0.029;0.087;0.117;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="169.5" font-size="12">1.1  WBS request routing</text>
 <line x1="24" y1="192" x2="34" y2="192"/>
-<rect class="b" x="34" y="181" width="206" height="22"/>
+<rect class="b" x="34" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.024;0.036;0.094;0.124;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.024;0.036;0.094;0.124;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="196.5" font-size="12">1.2  Bid/no-bid decision</text>
 <line x1="24" y1="219" x2="34" y2="219"/>
-<rect class="b" x="34" y="208" width="206" height="22"/>
+<rect class="b" x="34" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.031;0.043;0.101;0.131;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.031;0.043;0.101;0.131;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="223.5" font-size="12">1.3  Value engineering study</text>
 <line x1="24" y1="246" x2="34" y2="246"/>
-<rect class="b" x="34" y="235" width="206" height="22"/>
+<rect class="b" x="34" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.038;0.050;0.108;0.138;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.038;0.050;0.108;0.138;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="250.5" font-size="12">1.4  Owner&#x27;s project requirements</text>
 <line x1="24" y1="273" x2="34" y2="273"/>
-<rect class="b" x="34" y="262" width="206" height="22"/>
+<rect class="b" x="34" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.046;0.058;0.116;0.146;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.046;0.058;0.116;0.146;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="277.5" font-size="12">1.5  Minutes and decision log</text>
 <line x1="24" y1="300" x2="34" y2="300"/>
-<rect class="b" x="34" y="289" width="206" height="22"/>
+<rect class="b" x="34" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.053;0.065;0.123;0.153;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.053;0.065;0.123;0.153;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="304.5" font-size="12">1.6  Project case study</text>
 <line x1="24" y1="327" x2="34" y2="327"/>
-<rect class="b" x="34" y="316" width="206" height="22"/>
+<rect class="b" x="34" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.060;0.072;0.130;0.160;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.060;0.072;0.130;0.160;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="331.5" font-size="12">1.7  Proposal compliance review</text>
 <line x1="24" y1="354" x2="34" y2="354"/>
-<rect class="b" x="34" y="343" width="206" height="22"/>
+<rect class="b" x="34" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.067;0.079;0.137;0.167;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.067;0.079;0.137;0.167;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="358.5" font-size="12">1.8  Owner decision log review</text>
 <line x1="24" y1="381" x2="34" y2="381"/>
-<rect class="b" x="34" y="370" width="206" height="22"/>
+<rect class="b" x="34" y="370" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.074;0.086;0.144;0.174;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.074;0.086;0.144;0.174;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="385.5" font-size="12">1.9  Shift handover report</text>
 <line x1="24" y1="408" x2="34" y2="408"/>
-<rect class="b" x="34" y="397" width="206" height="22"/>
+<rect class="b" x="34" y="397" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.081;0.093;0.151;0.181;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.081;0.093;0.151;0.181;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="412.5" font-size="12">1.10  Lessons learned to SOP</text>
 <line x1="24" y1="435" x2="34" y2="435"/>
-<rect class="b" x="34" y="424" width="206" height="22"/>
+<rect class="b" x="34" y="424" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.088;0.100;0.158;0.188;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.088;0.100;0.158;0.188;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="439.5" font-size="12">1.11  Scope and interface matrix</text>
 <line x1="24" y1="462" x2="34" y2="462"/>
-<rect class="b" x="34" y="451" width="206" height="22"/>
+<rect class="b" x="34" y="451" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.095;0.107;0.165;0.195;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.095;0.107;0.165;0.195;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="466.5" font-size="12">1.12  Delegation of authority check</text>
 <line x1="24" y1="489" x2="34" y2="489"/>
-<rect class="b" x="34" y="478" width="206" height="22"/>
+<rect class="b" x="34" y="478" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.102;0.114;0.172;0.202;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.102;0.114;0.172;0.202;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="493.5" font-size="12">1.13  Project execution plan</text>
 <line x1="24" y1="516" x2="34" y2="516"/>
-<rect class="b" x="34" y="505" width="206" height="22"/>
+<rect class="b" x="34" y="505" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.109;0.121;0.179;0.209;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.109;0.121;0.179;0.209;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="520.5" font-size="12">1.14  Competency self-assessment</text>
 <line x1="24" y1="543" x2="34" y2="543"/>
-<rect class="b" x="34" y="532" width="206" height="22"/>
+<rect class="b" x="34" y="532" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.117;0.129;0.187;0.217;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.117;0.129;0.187;0.217;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="547.5" font-size="12">1.15  Stage-gate business case</text>
 <line x1="24" y1="570" x2="34" y2="570"/>
-<rect class="b" x="34" y="559" width="206" height="22"/>
+<rect class="b" x="34" y="559" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.124;0.136;0.194;0.224;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.124;0.136;0.194;0.224;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="40" y="574.5" font-size="12">1.16  Stakeholder impact management</text>
 <line x1="366.0" y1="86" x2="366.0" y2="100"/>
-<rect class="b" x="252" y="100" width="228" height="42"/>
+<rect class="b" x="252" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.166;0.178;0.236;0.266;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.166;0.178;0.236;0.266;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="366.0" y="118" text-anchor="middle" font-size="14">2  Drawing, Spec and BIM</text>
 <text class="h" x="366.0" y="134" text-anchor="middle" font-size="14">Review</text>
 <line x1="264" y1="142" x2="264" y2="624"/>
 <line x1="264" y1="165" x2="274" y2="165"/>
-<rect class="b" x="274" y="154" width="206" height="22"/>
+<rect class="b" x="274" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.173;0.185;0.243;0.273;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.173;0.185;0.243;0.273;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="169.5" font-size="12">2.1  Constructability review</text>
 <line x1="264" y1="192" x2="274" y2="192"/>
-<rect class="b" x="274" y="181" width="206" height="22"/>
+<rect class="b" x="274" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.180;0.192;0.250;0.280;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.180;0.192;0.250;0.280;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="196.5" font-size="12">2.2  Outline specification</text>
 <line x1="264" y1="219" x2="274" y2="219"/>
-<rect class="b" x="274" y="208" width="206" height="22"/>
+<rect class="b" x="274" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.188;0.200;0.258;0.288;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.188;0.200;0.258;0.288;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="223.5" font-size="12">2.3  Accessibility code review</text>
 <line x1="264" y1="246" x2="274" y2="246"/>
-<rect class="b" x="274" y="235" width="206" height="22"/>
+<rect class="b" x="274" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.195;0.207;0.265;0.295;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.195;0.207;0.265;0.295;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="250.5" font-size="12">2.4  Design review workshop</text>
 <line x1="264" y1="273" x2="274" y2="273"/>
-<rect class="b" x="274" y="262" width="206" height="22"/>
+<rect class="b" x="274" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.202;0.214;0.272;0.302;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.202;0.214;0.272;0.302;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="277.5" font-size="12">2.5  Exterior visualisation</text>
 <line x1="264" y1="300" x2="274" y2="300"/>
-<rect class="b" x="274" y="289" width="206" height="22"/>
+<rect class="b" x="274" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.209;0.221;0.279;0.309;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.209;0.221;0.279;0.309;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="304.5" font-size="12">2.6  Interior design options</text>
 <line x1="264" y1="327" x2="274" y2="327"/>
-<rect class="b" x="274" y="316" width="206" height="22"/>
+<rect class="b" x="274" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.216;0.228;0.286;0.316;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.216;0.228;0.286;0.316;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="331.5" font-size="12">2.7  Visualisation review</text>
 <line x1="264" y1="354" x2="274" y2="354"/>
-<rect class="b" x="274" y="343" width="206" height="22"/>
+<rect class="b" x="274" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.223;0.235;0.293;0.323;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.223;0.235;0.293;0.323;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="358.5" font-size="12">2.8  Structural coordination query</text>
 <line x1="264" y1="381" x2="274" y2="381"/>
-<rect class="b" x="274" y="370" width="206" height="22"/>
+<rect class="b" x="274" y="370" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.230;0.242;0.300;0.330;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.230;0.242;0.300;0.330;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="385.5" font-size="12">2.9  MEP clash coordination</text>
 <line x1="264" y1="408" x2="274" y2="408"/>
-<rect class="b" x="274" y="397" width="206" height="22"/>
+<rect class="b" x="274" y="397" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.237;0.249;0.307;0.337;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.237;0.249;0.307;0.337;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="412.5" font-size="12">2.10  Drawing revision control</text>
 <line x1="264" y1="435" x2="274" y2="435"/>
-<rect class="b" x="274" y="424" width="206" height="22"/>
+<rect class="b" x="274" y="424" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.244;0.256;0.314;0.344;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.244;0.256;0.314;0.344;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="439.5" font-size="12">2.11  BIM asset inventory</text>
 <line x1="264" y1="462" x2="274" y2="462"/>
-<rect class="b" x="274" y="451" width="206" height="22"/>
+<rect class="b" x="274" y="451" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.251;0.263;0.321;0.351;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.251;0.263;0.321;0.351;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="466.5" font-size="12">2.12  Drawing register</text>
 <line x1="264" y1="489" x2="274" y2="489"/>
-<rect class="b" x="274" y="478" width="206" height="22"/>
+<rect class="b" x="274" y="478" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.259;0.271;0.329;0.359;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.259;0.271;0.329;0.359;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="493.5" font-size="12">2.13  Specification index</text>
 <line x1="264" y1="516" x2="274" y2="516"/>
-<rect class="b" x="274" y="505" width="206" height="22"/>
+<rect class="b" x="274" y="505" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.266;0.278;0.336;0.366;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.266;0.278;0.336;0.366;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="520.5" font-size="12">2.14  Schedule extraction</text>
 <line x1="264" y1="543" x2="274" y2="543"/>
-<rect class="b" x="274" y="532" width="206" height="22"/>
+<rect class="b" x="274" y="532" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.273;0.285;0.343;0.373;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.273;0.285;0.343;0.373;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="547.5" font-size="12">2.15  Code compliance research</text>
 <line x1="264" y1="570" x2="274" y2="570"/>
-<rect class="b" x="274" y="559" width="206" height="22"/>
+<rect class="b" x="274" y="559" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.280;0.292;0.350;0.380;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.280;0.292;0.350;0.380;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="574.5" font-size="12">2.16  IFC package review</text>
 <line x1="264" y1="597" x2="274" y2="597"/>
-<rect class="b" x="274" y="586" width="206" height="22"/>
+<rect class="b" x="274" y="586" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.287;0.299;0.357;0.387;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.287;0.299;0.357;0.387;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="601.5" font-size="12">2.17  Tag reconciliation</text>
 <line x1="264" y1="624" x2="274" y2="624"/>
-<rect class="b" x="274" y="613" width="206" height="22"/>
+<rect class="b" x="274" y="613" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.294;0.306;0.364;0.394;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.294;0.306;0.364;0.394;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="280" y="628.5" font-size="12">2.18  Site investigation review</text>
 <line x1="606.0" y1="86" x2="606.0" y2="100"/>
-<rect class="b" x="492" y="100" width="228" height="42"/>
+<rect class="b" x="492" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.323;0.335;0.393;0.422;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.323;0.335;0.393;0.422;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="606.0" y="118" text-anchor="middle" font-size="14">3  Cost Control and Quantity</text>
 <text class="h" x="606.0" y="134" text-anchor="middle" font-size="14">Surveying</text>
 <line x1="504" y1="142" x2="504" y2="543"/>
 <line x1="504" y1="165" x2="514" y2="165"/>
-<rect class="b" x="514" y="154" width="206" height="22"/>
+<rect class="b" x="514" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.330;0.342;0.400;0.430;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.330;0.342;0.400;0.430;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="169.5" font-size="12">3.1  Unit rate analysis</text>
 <line x1="504" y1="192" x2="514" y2="192"/>
-<rect class="b" x="514" y="181" width="206" height="22"/>
+<rect class="b" x="514" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.337;0.349;0.407;0.437;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.337;0.349;0.407;0.437;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="196.5" font-size="12">3.2  QTO verification</text>
 <line x1="504" y1="219" x2="514" y2="219"/>
-<rect class="b" x="514" y="208" width="206" height="22"/>
+<rect class="b" x="514" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.344;0.356;0.414;0.444;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.344;0.356;0.414;0.444;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="223.5" font-size="12">3.3  Change order pricing</text>
 <line x1="504" y1="246" x2="514" y2="246"/>
-<rect class="b" x="514" y="235" width="206" height="22"/>
+<rect class="b" x="514" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.351;0.363;0.421;0.451;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.351;0.363;0.421;0.451;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="250.5" font-size="12">3.4  Contract obligations matrix</text>
 <line x1="504" y1="273" x2="514" y2="273"/>
-<rect class="b" x="514" y="262" width="206" height="22"/>
+<rect class="b" x="514" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.358;0.370;0.428;0.458;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.358;0.370;0.428;0.458;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="277.5" font-size="12">3.5  Contractual notice</text>
 <line x1="504" y1="300" x2="514" y2="300"/>
-<rect class="b" x="514" y="289" width="206" height="22"/>
+<rect class="b" x="514" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.365;0.377;0.435;0.465;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.365;0.377;0.435;0.465;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="304.5" font-size="12">3.6  EAC cost forecast</text>
 <line x1="504" y1="327" x2="514" y2="327"/>
-<rect class="b" x="514" y="316" width="206" height="22"/>
+<rect class="b" x="514" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.372;0.384;0.442;0.472;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.372;0.384;0.442;0.472;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="331.5" font-size="12">3.7  Payment application review</text>
 <line x1="504" y1="354" x2="514" y2="354"/>
-<rect class="b" x="514" y="343" width="206" height="22"/>
+<rect class="b" x="514" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.379;0.391;0.449;0.479;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.379;0.391;0.449;0.479;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="358.5" font-size="12">3.8  Scope gap analysis</text>
 <line x1="504" y1="381" x2="514" y2="381"/>
-<rect class="b" x="514" y="370" width="206" height="22"/>
+<rect class="b" x="514" y="370" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.386;0.398;0.456;0.486;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.386;0.398;0.456;0.486;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="385.5" font-size="12">3.9  Supplier prequalification</text>
 <line x1="504" y1="408" x2="514" y2="408"/>
-<rect class="b" x="514" y="397" width="206" height="22"/>
+<rect class="b" x="514" y="397" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.394;0.406;0.464;0.494;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.394;0.406;0.464;0.494;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="412.5" font-size="12">3.10  Job cost report audit</text>
 <line x1="504" y1="435" x2="514" y2="435"/>
-<rect class="b" x="514" y="424" width="206" height="22"/>
+<rect class="b" x="514" y="424" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.401;0.413;0.471;0.501;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.401;0.413;0.471;0.501;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="439.5" font-size="12">3.11  Cash flow reconciliation</text>
 <line x1="504" y1="462" x2="514" y2="462"/>
-<rect class="b" x="514" y="451" width="206" height="22"/>
+<rect class="b" x="514" y="451" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.408;0.420;0.478;0.508;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.408;0.420;0.478;0.508;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="466.5" font-size="12">3.12  Bid tabulation and levelling</text>
 <line x1="504" y1="489" x2="514" y2="489"/>
-<rect class="b" x="514" y="478" width="206" height="22"/>
+<rect class="b" x="514" y="478" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.415;0.427;0.485;0.515;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.415;0.427;0.485;0.515;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="493.5" font-size="12">3.13  Tender evaluation</text>
 <line x1="504" y1="516" x2="514" y2="516"/>
-<rect class="b" x="514" y="505" width="206" height="22"/>
+<rect class="b" x="514" y="505" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.422;0.434;0.492;0.522;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.422;0.434;0.492;0.522;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="520.5" font-size="12">3.14  Subcontract scope brief</text>
 <line x1="504" y1="543" x2="514" y2="543"/>
-<rect class="b" x="514" y="532" width="206" height="22"/>
+<rect class="b" x="514" y="532" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.429;0.441;0.499;0.529;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.429;0.441;0.499;0.529;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="520" y="547.5" font-size="12">3.15  Procurement schedule</text>
 <line x1="846.0" y1="86" x2="846.0" y2="100"/>
-<rect class="b" x="732" y="100" width="228" height="42"/>
+<rect class="b" x="732" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.479;0.491;0.549;0.579;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.479;0.491;0.549;0.579;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="846.0" y="118" text-anchor="middle" font-size="14">4  Scheduling and Critical</text>
 <text class="h" x="846.0" y="134" text-anchor="middle" font-size="14">Path</text>
 <line x1="744" y1="142" x2="744" y2="408"/>
 <line x1="744" y1="165" x2="754" y2="165"/>
-<rect class="b" x="754" y="154" width="206" height="22"/>
+<rect class="b" x="754" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.486;0.498;0.556;0.586;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.486;0.498;0.556;0.586;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="169.5" font-size="12">4.1  Construction sequencing study</text>
 <line x1="744" y1="192" x2="754" y2="192"/>
-<rect class="b" x="754" y="181" width="206" height="22"/>
+<rect class="b" x="754" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.493;0.505;0.563;0.593;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.493;0.505;0.563;0.593;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="196.5" font-size="12">4.2  Productivity analysis</text>
 <line x1="744" y1="219" x2="754" y2="219"/>
-<rect class="b" x="754" y="208" width="206" height="22"/>
+<rect class="b" x="754" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.500;0.512;0.570;0.600;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.500;0.512;0.570;0.600;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="223.5" font-size="12">4.3  Schedule variance narrative</text>
 <line x1="744" y1="246" x2="754" y2="246"/>
-<rect class="b" x="754" y="235" width="206" height="22"/>
+<rect class="b" x="754" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.507;0.519;0.577;0.607;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.507;0.519;0.577;0.607;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="250.5" font-size="12">4.4  Lookahead planning</text>
 <line x1="744" y1="273" x2="754" y2="273"/>
-<rect class="b" x="754" y="262" width="206" height="22"/>
+<rect class="b" x="754" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.514;0.526;0.584;0.614;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.514;0.526;0.584;0.614;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="277.5" font-size="12">4.5  Delay analysis chronology</text>
 <line x1="744" y1="300" x2="754" y2="300"/>
-<rect class="b" x="754" y="289" width="206" height="22"/>
+<rect class="b" x="754" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.521;0.533;0.591;0.621;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.521;0.533;0.591;0.621;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="304.5" font-size="12">4.6  Weekly progress report</text>
 <line x1="744" y1="327" x2="754" y2="327"/>
-<rect class="b" x="754" y="316" width="206" height="22"/>
+<rect class="b" x="754" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.528;0.540;0.598;0.628;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.528;0.540;0.598;0.628;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="331.5" font-size="12">4.7  Risk register update</text>
 <line x1="744" y1="354" x2="754" y2="354"/>
-<rect class="b" x="754" y="343" width="206" height="22"/>
+<rect class="b" x="754" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.536;0.548;0.606;0.636;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.536;0.548;0.606;0.636;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="358.5" font-size="12">4.8  CPM and float analysis</text>
 <line x1="744" y1="381" x2="754" y2="381"/>
-<rect class="b" x="754" y="370" width="206" height="22"/>
+<rect class="b" x="754" y="370" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.543;0.555;0.613;0.643;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.543;0.555;0.613;0.643;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="385.5" font-size="12">4.9  Monthly owner report</text>
 <line x1="744" y1="408" x2="754" y2="408"/>
-<rect class="b" x="754" y="397" width="206" height="22"/>
+<rect class="b" x="754" y="397" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.550;0.562;0.620;0.650;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.550;0.562;0.620;0.650;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="760" y="412.5" font-size="12">4.10  Project controls reporting pack</text>
 <line x1="1086.0" y1="86" x2="1086.0" y2="100"/>
-<rect class="b" x="972" y="100" width="228" height="42"/>
+<rect class="b" x="972" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.635;0.647;0.705;0.735;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.635;0.647;0.705;0.735;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="1086.0" y="118" text-anchor="middle" font-size="14">5  Site Management, RFIs,</text>
 <text class="h" x="1086.0" y="134" text-anchor="middle" font-size="14">Quality and Safety</text>
 <line x1="984" y1="142" x2="984" y2="597"/>
 <line x1="984" y1="165" x2="994" y2="165"/>
-<rect class="b" x="994" y="154" width="206" height="22"/>
+<rect class="b" x="994" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.642;0.654;0.712;0.742;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.642;0.654;0.712;0.742;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="169.5" font-size="12">5.1  Daily site report</text>
 <line x1="984" y1="192" x2="994" y2="192"/>
-<rect class="b" x="994" y="181" width="206" height="22"/>
+<rect class="b" x="994" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.649;0.661;0.719;0.749;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.649;0.661;0.719;0.749;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="196.5" font-size="12">5.2  Request for information</text>
 <line x1="984" y1="219" x2="994" y2="219"/>
-<rect class="b" x="994" y="208" width="206" height="22"/>
+<rect class="b" x="994" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.656;0.668;0.726;0.756;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.656;0.668;0.726;0.756;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="223.5" font-size="12">5.3  Inspection and test plan</text>
 <line x1="984" y1="246" x2="994" y2="246"/>
-<rect class="b" x="994" y="235" width="206" height="22"/>
+<rect class="b" x="994" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.663;0.675;0.733;0.763;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.663;0.675;0.733;0.763;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="250.5" font-size="12">5.4  Submittal register</text>
 <line x1="984" y1="273" x2="994" y2="273"/>
-<rect class="b" x="994" y="262" width="206" height="22"/>
+<rect class="b" x="994" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.671;0.683;0.741;0.771;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.671;0.683;0.741;0.771;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="277.5" font-size="12">5.5  Shop drawing review</text>
 <line x1="984" y1="300" x2="994" y2="300"/>
-<rect class="b" x="994" y="289" width="206" height="22"/>
+<rect class="b" x="994" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.678;0.690;0.748;0.778;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.678;0.690;0.748;0.778;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="304.5" font-size="12">5.6  Job hazard analysis</text>
 <line x1="984" y1="327" x2="994" y2="327"/>
-<rect class="b" x="994" y="316" width="206" height="22"/>
+<rect class="b" x="994" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.685;0.697;0.755;0.785;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.685;0.697;0.755;0.785;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="331.5" font-size="12">5.7  Toolbox talk</text>
 <line x1="984" y1="354" x2="994" y2="354"/>
-<rect class="b" x="994" y="343" width="206" height="22"/>
+<rect class="b" x="994" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.692;0.704;0.762;0.792;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.692;0.704;0.762;0.792;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="358.5" font-size="12">5.8  Method statement review</text>
 <line x1="984" y1="381" x2="994" y2="381"/>
-<rect class="b" x="994" y="370" width="206" height="22"/>
+<rect class="b" x="994" y="370" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.699;0.711;0.769;0.799;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.699;0.711;0.769;0.799;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="385.5" font-size="12">5.9  Safety observation close-out</text>
 <line x1="984" y1="408" x2="994" y2="408"/>
-<rect class="b" x="994" y="397" width="206" height="22"/>
+<rect class="b" x="994" y="397" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.706;0.718;0.776;0.806;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.706;0.718;0.776;0.806;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="412.5" font-size="12">5.10  Quality records audit</text>
 <line x1="984" y1="435" x2="994" y2="435"/>
-<rect class="b" x="994" y="424" width="206" height="22"/>
+<rect class="b" x="994" y="424" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.713;0.725;0.783;0.813;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.713;0.725;0.783;0.813;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="439.5" font-size="12">5.11  Mobilisation readiness</text>
 <line x1="984" y1="462" x2="994" y2="462"/>
-<rect class="b" x="994" y="451" width="206" height="22"/>
+<rect class="b" x="994" y="451" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.720;0.732;0.790;0.820;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.720;0.732;0.790;0.820;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="466.5" font-size="12">5.12  Open items log</text>
 <line x1="984" y1="489" x2="994" y2="489"/>
-<rect class="b" x="994" y="478" width="206" height="22"/>
+<rect class="b" x="994" y="478" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.727;0.739;0.797;0.827;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.727;0.739;0.797;0.827;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="493.5" font-size="12">5.13  NCR root cause analysis</text>
 <line x1="984" y1="516" x2="994" y2="516"/>
-<rect class="b" x="994" y="505" width="206" height="22"/>
+<rect class="b" x="994" y="505" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.734;0.746;0.804;0.834;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.734;0.746;0.804;0.834;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="520.5" font-size="12">5.14  Submittal schedule</text>
 <line x1="984" y1="543" x2="994" y2="543"/>
-<rect class="b" x="994" y="532" width="206" height="22"/>
+<rect class="b" x="994" y="532" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.742;0.754;0.812;0.842;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.742;0.754;0.812;0.842;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="547.5" font-size="12">5.15  RFI close-out review</text>
 <line x1="984" y1="570" x2="994" y2="570"/>
-<rect class="b" x="994" y="559" width="206" height="22"/>
+<rect class="b" x="994" y="559" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.749;0.761;0.819;0.849;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.749;0.761;0.819;0.849;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="574.5" font-size="12">5.16  Resubmittal review</text>
 <line x1="984" y1="597" x2="994" y2="597"/>
-<rect class="b" x="994" y="586" width="206" height="22"/>
+<rect class="b" x="994" y="586" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.756;0.768;0.826;0.856;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.756;0.768;0.826;0.856;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1000" y="601.5" font-size="12">5.17  Setting-out verification</text>
 <line x1="1326.0" y1="86" x2="1326.0" y2="100"/>
-<rect class="b" x="1212" y="100" width="228" height="42"/>
+<rect class="b" x="1212" y="100" width="228" height="42"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.791;0.803;0.861;0.891;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;4;4;1;1" keyTimes="0;0.791;0.803;0.861;0.891;1" dur="18s" repeatCount="indefinite"/></rect>
 <text class="h" x="1326.0" y="118" text-anchor="middle" font-size="14">6  Handover and Closeout</text>
 <line x1="1224" y1="142" x2="1224" y2="354"/>
 <line x1="1224" y1="165" x2="1234" y2="165"/>
-<rect class="b" x="1234" y="154" width="206" height="22"/>
+<rect class="b" x="1234" y="154" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.798;0.810;0.868;0.898;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.798;0.810;0.868;0.898;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="169.5" font-size="12">6.1  Punch list</text>
 <line x1="1224" y1="192" x2="1234" y2="192"/>
-<rect class="b" x="1234" y="181" width="206" height="22"/>
+<rect class="b" x="1234" y="181" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.805;0.817;0.875;0.905;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.805;0.817;0.875;0.905;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="196.5" font-size="12">6.2  Turnover documentation review</text>
 <line x1="1224" y1="219" x2="1234" y2="219"/>
-<rect class="b" x="1234" y="208" width="206" height="22"/>
+<rect class="b" x="1234" y="208" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.813;0.825;0.883;0.913;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.813;0.825;0.883;0.913;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="223.5" font-size="12">6.3  Warranty claim management</text>
 <line x1="1224" y1="246" x2="1234" y2="246"/>
-<rect class="b" x="1234" y="235" width="206" height="22"/>
+<rect class="b" x="1234" y="235" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.820;0.832;0.890;0.920;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.820;0.832;0.890;0.920;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="250.5" font-size="12">6.4  Lessons learned review</text>
 <line x1="1224" y1="273" x2="1234" y2="273"/>
-<rect class="b" x="1234" y="262" width="206" height="22"/>
+<rect class="b" x="1234" y="262" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.827;0.839;0.897;0.927;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.827;0.839;0.897;0.927;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="277.5" font-size="12">6.5  Records archive audit</text>
 <line x1="1224" y1="300" x2="1234" y2="300"/>
-<rect class="b" x="1234" y="289" width="206" height="22"/>
+<rect class="b" x="1234" y="289" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.834;0.846;0.904;0.934;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.834;0.846;0.904;0.934;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="304.5" font-size="12">6.6  Commissioning readiness</text>
 <line x1="1224" y1="327" x2="1234" y2="327"/>
-<rect class="b" x="1234" y="316" width="206" height="22"/>
+<rect class="b" x="1234" y="316" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.841;0.853;0.911;0.941;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.841;0.853;0.911;0.941;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="331.5" font-size="12">6.7  Operational readiness</text>
 <line x1="1224" y1="354" x2="1234" y2="354"/>
-<rect class="b" x="1234" y="343" width="206" height="22"/>
+<rect class="b" x="1234" y="343" width="206" height="22"><animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="0;0.848;0.860;0.918;0.948;1" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1;1;1;1;1;1" keyTimes="0;0.848;0.860;0.918;0.948;1" dur="18s" repeatCount="indefinite"/></rect>
 <text x="1240" y="358.5" font-size="12">6.8  Final account reconciliation</text>
 <text x="12" y="664" font-size="14"><tspan font-weight="700">Figure 1.</tspan> ICPP workflow breakdown structure. Numbers follow plugin order; see docs/WORKFLOWS.md for descriptions and project stages.</text>
 </svg>

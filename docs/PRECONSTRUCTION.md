@@ -4,11 +4,7 @@ Use this guide from the first feasibility question to the day the site team take
 
 **Start here:** attach your files and type `preconstruction`. Try it with the [fictional subcontract](../examples/precon/Subcontract-draft.txt).
 
-```mermaid
-%%{init: {'theme': 'neutral'}}%%
-flowchart LR
-  A["Need and<br/>feasibility"] --> B["Site, codes<br/>and permits"] --> C["Design and<br/>drawing set"] --> D["Scope, quantity<br/>and estimate"] --> E["Tender and<br/>levelling"] --> F["Contract and<br/>award"] --> G["Ready<br/>for site"]
-```
+![Preconstruction in seven steps](site/preconstruction.svg)
 
 ## 1. Need and feasibility
 
@@ -28,6 +24,8 @@ flowchart LR
 | Can everyone use the building? | [access-review](../plugins/icpp-design/skills/access-review/SKILL.md) | The adopted accessibility standard |
 
 ## 3. Design and drawing set
+
+![Drawing set audit on a fictional sheet](site/drawing-audit.svg)
 
 | Decide | Workflow | Deep reference |
 | --- | --- | --- |

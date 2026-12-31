@@ -12,11 +12,7 @@
 
 **From the first idea to final account, with the deepest support in preconstruction.** 55 of the 84 workflows serve the stages before site work starts. Many workflows serve more than one stage.
 
-```mermaid
-%%{init: {'theme': 'neutral'}}%%
-flowchart LR
-  A["Preconstruction<br/>55 workflows"] --> B["Construction<br/>42 workflows"] --> C["Handover and closeout<br/>12 workflows"]
-```
+![ICPP across the project: 55 preconstruction, 42 construction and 12 handover workflows](docs/site/stages.svg)
 
 | Stage | Questions ICPP helps you answer | Type |
 | --- | --- | --- |
@@ -148,6 +144,8 @@ Each row in the report has a source ID, an evidence score from 0 to 3, its basis
 
 ICPP treats the project as a network of linked records: drawings, RFIs, decisions, activities, cost codes and handover items. Every review also writes `ICPP-Brief.md`, which ranks open items by how far their effect travels and whether it reaches the critical path.
 
+![A late decision traced through an RFI and three activities to the finish date](docs/site/impact-chain.svg)
+
 | Method | What it tells you |
 | --- | --- |
 | Graph reachability | Everything a late item affects, with the evidence for each link. In the example, decision **DEC-04** holds up **RFI-17**, then activity **A20**, the critical path to **A50**, and cost code **C-20**. |
@@ -206,6 +204,8 @@ The governing law. Some places bar this kind of term by statute, others allow it
 </details>
 
 ## Tested, with limits stated
+
+![Drawing set audit on a fictional sheet](docs/site/drawing-audit.svg)
 
 The drawing audit was run on a private 70-page residential set from a real project. It read all 53 title blocks correctly and returned 26 located findings, including reused sheet numbers, unfinished notes and one door tag with two sizes. Results, method and what was not tested are in [the test report](docs/TESTING.md).
 

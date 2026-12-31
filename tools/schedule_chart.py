@@ -47,8 +47,9 @@ def chart(report):
         elements.append(f'<text x="119" y="{y+5}">{escape(label)}</text>')
         if width:
             elements.append(f'<rect x="{x:.1f}" y="{y-11}" width="{width:.1f}" height="22" '
-                            f'rx="4" fill="{fill}"><animate attributeName="width" from="0" to="{width:.1f}" '
-                            f'begin="{0.3 + offset * 0.25:.2f}s" dur="0.8s" fill="freeze"/></rect>')
+                            f'rx="4" fill="{fill}"><animate attributeName="width" values="0;0;{width:.1f};{width:.1f};0" '
+                            f'keyTimes="0;{0.02 + 0.5 * offset / duration:.3f};{0.02 + 0.5 * (offset + max(end - offset, 1)) / duration:.3f};0.95;1" '
+                            'dur="9s" repeatCount="indefinite"/></rect>')
         else:
             elements.append(f'<path d="M{x:.1f} {y-8}l8 8 -8 8 -8 -8Z" fill="{fill}"/>')
         if row["float_days"]:
@@ -56,6 +57,11 @@ def chart(report):
             elements.append(f'<path d="M{x+width:.1f} {y} H{right:.1f}" stroke="{fill}" '
                             'stroke-width="2" stroke-dasharray="5 4"/>')
         elements.append('</g>')
+    bottom = height - 30
+    elements.append(f'<path d="M362 104V{bottom}" stroke="#ffffff" stroke-width="2" opacity="0">'
+                    '<animate attributeName="opacity" values="0;0.8;0.8;0;0" keyTimes="0;0.02;0.52;0.56;1" dur="9s" repeatCount="indefinite"/>'
+                    '<animateTransform attributeName="transform" type="translate" values="0 0;0 0;682 0;682 0" '
+                    'keyTimes="0;0.02;0.52;1" dur="9s" repeatCount="indefinite"/></path>')
     return "\n".join([*elements, "</g>", "</svg>"]) + "\n"
 
 

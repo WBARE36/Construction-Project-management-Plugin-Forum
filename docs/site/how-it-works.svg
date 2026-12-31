@@ -10,24 +10,26 @@ text{font-family:"Times New Roman",Times,Georgia,serif;fill:#1c2529}
 .badge{fill:#1c2529}
 .step .card{animation:glow 12.5s infinite}
 .step .badge{animation:dot 12.5s infinite}
-.s2 .card,.s2 .badge{animation-delay:2.5s}.s3 .card,.s3 .badge{animation-delay:5s}
-.s4 .card,.s4 .badge{animation-delay:7.5s}.s5 .card,.s5 .badge{animation-delay:10s}
+.step .n{animation:num 12.5s infinite}
+.s2 .card,.s2 .badge,.s2 .n{animation-delay:2.5s}.s3 .card,.s3 .badge,.s3 .n{animation-delay:5s}
+.s4 .card,.s4 .badge,.s4 .n{animation-delay:7.5s}.s5 .card,.s5 .badge,.s5 .n{animation-delay:10s}
 @keyframes glow{0%,18%{stroke:#f2a900;stroke-width:4}22%,100%{stroke:#e6dcc0;stroke-width:2}}
+@keyframes num{0%,18%{fill:#1c2529}22%,100%{fill:#ffcb2b}}
 @keyframes dot{0%,18%{fill:#f2a900}22%,100%{fill:#1c2529}}
-@media (prefers-reduced-motion:reduce){.step .card,.step .badge{animation:none}}
+@media (prefers-reduced-motion:reduce){.step .card,.step .badge,.step .n{animation:none}}
 </style>
 <rect width="900" height="230" rx="18" fill="#fff6dc"/>
 <path d="M95 70 H805" stroke="#e6dcc0" stroke-width="4" stroke-linecap="round"/>
 <circle cx="95" cy="70" r="7" fill="#f2a900"><animate attributeName="cx" values="95;805;805" keyTimes="0;0.8;1" dur="12.5s" repeatCount="indefinite"/></circle>
 <g class="step s1"><rect class="card" x="20" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="95" cy="70" r="18"/><text class="n" x="95" y="75" text-anchor="middle">1</text>
-<text class="t" x="95" y="135" text-anchor="middle">Attach files</text><text class="s" x="95" y="160" text-anchor="middle">Drawings, registers,</text><text class="s" x="95" y="178" text-anchor="middle">photos, schedules</text></g>
+<text class="t" x="95" y="135" text-anchor="middle">Attach Files</text><text class="s" x="95" y="160" text-anchor="middle">Drawings, registers,</text><text class="s" x="95" y="178" text-anchor="middle">photos, schedules</text></g>
 <g class="step s2"><rect class="card" x="197" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="272" cy="70" r="18"/><text class="n" x="272" y="75" text-anchor="middle">2</text>
-<text class="t" x="272" y="135" text-anchor="middle">Confirm standards</text><text class="s" x="272" y="160" text-anchor="middle">Code, MasterFormat,</text><text class="s" x="272" y="178" text-anchor="middle">cost data, AACE</text></g>
+<text class="t" x="272" y="135" text-anchor="middle">Confirm Standards</text><text class="s" x="272" y="160" text-anchor="middle">Code, MasterFormat,</text><text class="s" x="272" y="178" text-anchor="middle">cost data, AACE</text></g>
 <g class="step s3"><rect class="card" x="375" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="450" cy="70" r="18"/><text class="n" x="450" y="75" text-anchor="middle">3</text>
-<text class="t" x="450" y="135" text-anchor="middle">Run checks</text><text class="s" x="450" y="160" text-anchor="middle">Python parsers and</text><text class="s" x="450" y="178" text-anchor="middle">computer vision</text></g>
+<text class="t" x="450" y="135" text-anchor="middle">Run Checks</text><text class="s" x="450" y="160" text-anchor="middle">Python parsers and</text><text class="s" x="450" y="178" text-anchor="middle">computer vision</text></g>
 <g class="step s4"><rect class="card" x="553" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="628" cy="70" r="18"/><text class="n" x="628" y="75" text-anchor="middle">4</text>
-<text class="t" x="628" y="135" text-anchor="middle">Trace evidence</text><text class="s" x="628" y="160" text-anchor="middle">Every finding cites</text><text class="s" x="628" y="178" text-anchor="middle">its source, scored 0 to 3</text></g>
+<text class="t" x="628" y="135" text-anchor="middle">Trace Evidence</text><text class="s" x="628" y="160" text-anchor="middle">Every finding cites</text><text class="s" x="628" y="178" text-anchor="middle">its source, scored 0 to 3</text></g>
 <g class="step s5"><rect class="card" x="730" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="805" cy="70" r="18"/><text class="n" x="805" y="75" text-anchor="middle">5</text>
-<text class="t" x="805" y="135" text-anchor="middle">You decide</text><text class="s" x="805" y="160" text-anchor="middle">Draft Excel and</text><text class="s" x="805" y="178" text-anchor="middle">marked PDF to review</text></g>
+<text class="t" x="805" y="135" text-anchor="middle">You Decide</text><text class="s" x="805" y="160" text-anchor="middle">Draft Excel and</text><text class="s" x="805" y="178" text-anchor="middle">marked PDF to review</text></g>
 <text x="450" y="30" text-anchor="middle" style="font-size:16px;letter-spacing:2px;fill:#4a5459">HOW ICPP WORKS</text>
 </svg>

@@ -100,6 +100,14 @@ def page(stages, items):
             .replace("<!--ICONS-->", json.dumps(icons).replace("</", "<\\/")))
 
 
+def pulse(column, step, weight):
+    """Shade each box in turn, column by column, without changing the printed figure."""
+    start = (column + min(step, 18) / 22) / 6.4 + 0.01
+    times = f"0;{start:.3f};{start + 0.012:.3f};{start + 0.07:.3f};{start + 0.1:.3f};1"
+    return (f'<animate attributeName="fill" values="#fff;#fff;#cfcfcf;#cfcfcf;#fff;#fff" keyTimes="{times}" dur="18s" repeatCount="indefinite"/>'
+            f'<animate attributeName="stroke-width" values="1;1;{weight};{weight};1;1" keyTimes="{times}" dur="18s" repeatCount="indefinite"/>')
+
+
 def figure(items):
     """Plain black-and-white breakdown structure in an academic figure style."""
     col, gap, top, row = 228, 12, 150, 27
@@ -118,7 +126,7 @@ def figure(items):
     for n, (plugin, (key, title)) in enumerate(PLUGINS.items(), 1):
         x = gap + (n - 1) * (col + gap)
         mid = x + col / 2
-        out += [f'<line x1="{mid}" y1="86" x2="{mid}" y2="100"/>', f'<rect class="b" x="{x}" y="100" width="{col}" height="42"/>']
+        out += [f'<line x1="{mid}" y1="86" x2="{mid}" y2="100"/>', f'<rect class="b" x="{x}" y="100" width="{col}" height="42">{pulse(n - 1, 0, "4")}</rect>']
         words, lines, line = title.split(), [], ""
         for w in words:
             if len(line + " " + w) > 27:
@@ -134,7 +142,7 @@ def figure(items):
         for m, i in enumerate(mine, 1):
             y = y0 + (m - 1) * row
             out += [f'<line x1="{x+12}" y1="{y+11}" x2="{x+22}" y2="{y+11}"/>',
-                    f'<rect class="b" x="{x+22}" y="{y}" width="{col-22}" height="22"/>',
+                    f'<rect class="b" x="{x+22}" y="{y}" width="{col-22}" height="22">{pulse(n - 1, m, "1")}</rect>',
                     f'<text x="{x+28}" y="{y+15.5}" font-size="12">{n}.{m}  {e(i["label"])}</text>']
     out.append(f'<text x="{gap}" y="{height-22}" font-size="14"><tspan font-weight="700">Figure 1.</tspan> ICPP workflow breakdown structure. Numbers follow plugin order; see docs/WORKFLOWS.md for descriptions and project stages.</text>')
     out.append("</svg>")
