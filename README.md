@@ -124,7 +124,7 @@ I’ve developed a **quantity takeoff plugin** and a **full project scheduling f
 
 ## About the author
 
-**Wahid Billah** is a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. He studies how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of daily work with AI models on real construction records, and every answer it gives shows its evidence.
+I'm **Wahid Billah**, a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of daily work with AI models on real construction records, and every answer it gives shows its evidence.
 
 I build custom plugins, run paid pilots, connect reporting systems and lead team workshops. [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [GitHub](https://github.com/WBARE36)
 
