@@ -86,16 +86,16 @@ def build():
         manifest = json.loads((plugin / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
         manifest["icon"] = ".claude-plugin/icon.png"
         (dest / ".claude-plugin").mkdir(parents=True)
-        (dest / ".claude-plugin/plugin.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        (dest / ".claude-plugin/plugin.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         shutil.copyfile(plugin / "assets/icon.png", dest / ".claude-plugin/icon.png")
         for name in ("LICENSE", "NOTICE.md", "STANDARDS.md", "TRADES.md"):
             shutil.copyfile(ROOT / name if name in ("STANDARDS.md", "TRADES.md") else plugin / name, dest / name)
-        (dest / "OUTPUT.md").write_text(OUTPUT, encoding="utf-8")
-        (dest / "README.md").write_text(readme(plugin, manifest), encoding="utf-8")
+        (dest / "OUTPUT.md").write_text(OUTPUT, encoding="utf-8", newline="\n")
+        (dest / "README.md").write_text(readme(plugin, manifest), encoding="utf-8", newline="\n")
         for skill in sorted((plugin / "skills").glob("*/SKILL.md")):
             target = dest / "skills" / skill.parent.name
             target.mkdir(parents=True)
-            (target / "SKILL.md").write_text(skill_text(skill.read_text(encoding="utf-8")), encoding="utf-8")
+            (target / "SKILL.md").write_text(skill_text(skill.read_text(encoding="utf-8")), encoding="utf-8", newline="\n")
             for ref in skill.parent.glob("references/*.md"):
                 (target / "references").mkdir(exist_ok=True)
                 shutil.copyfile(ref, target / "references" / ref.name)
