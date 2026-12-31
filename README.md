@@ -1,4 +1,4 @@
-![Intelligent Construction Project Plugins (ICPP): 84 standards-based workflows for construction project management](assets/cover.svg)
+![Intelligent Construction Project Plugins (ICPP): 85 standards-based workflows for construction project management](assets/cover.svg)
 
 # Intelligent Construction Project Plugins (ICPP)
 
@@ -6,15 +6,15 @@
 
 Review a construction project from the records you already have. Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
 
-[Project stages](#which-project-stage) / [Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](PRIVACY.md) / [MIT](LICENSE)
+[Project stages](#which-project-stage) / [Six plugins](#six-plugins-85-workflows) / [85 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](PRIVACY.md) / [MIT](LICENSE)
 
 [**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md) · [Fork](https://github.com/WBARE36/Construction-Project-management-Plugins/fork) · [Feedback](https://github.com/WBARE36/Construction-Project-management-Plugins/issues/new?template=feedback.yml)
 
 ## Which project stage?
 
-**From the first idea to final account, with the deepest support in Pre-Construction.** 55 of the 84 workflows serve the stages before site work starts. Many workflows serve more than one stage.
+**From the first idea to final account, with the deepest support in Pre-Construction.** 56 of the 85 workflows serve the stages before site work starts. Many workflows serve more than one stage.
 
-![ICPP across the project: 55 pre-construction, 42 construction and 12 handover workflows](docs/site/stages.svg)
+![ICPP across the project: 56 pre-construction, 43 construction and 12 handover workflows](docs/site/stages.svg)
 
 | Stage | Questions ICPP helps you answer | Type |
 | --- | --- | --- |
@@ -76,7 +76,8 @@ Start a new session and try [the four-row example](START-HERE.md). For ZIP links
 | `pre-construction` | Bid decision, contract, drawing set, rates and risk workflows together |
 | `rfi` | Late questions, missing closure evidence, existing requests |
 | `cost` | Budget, forecast, variance and pending changes |
-| `schedule` | Primavera P6 (XER): WBS by name, driving chain, logic, calendars, status and changes between two versions. Or a simple activity list with critical path and float |
+| `schedule` | Primavera P6 (XER): DCMA 14 points, WBS by name, driving chain, logic, calendars, status and changes between two versions. Or a simple activity list with critical path and float |
+| `schedule health` | DCMA 14 points and a scored review rubric for a Primavera P6 file, in one workbook that updates as you answer |
 | `rates` | Unit rates you supply: crew, output, labour hours, cost and price must agree. Adds labour hours and crew days when you give quantities |
 | `handover` | Missing records and acceptance evidence |
 | `M-204` | One record, its sources and everything linked to it |
@@ -86,7 +87,7 @@ Start a new session and try [the four-row example](START-HERE.md). For ZIP links
 
 ![One wall seen six ways: drawing, specification, WBS part, activity, cost item and BOQ line](docs/site/meaning.svg)
 
-A WBS part, an activity and a cost item can all be called "Block Wall". Mixing them gives a confident wrong answer. Each of the 84 workflows starts by saying what it means, and the AI reads the [glossary](GLOSSARY.md) before it touches your data. Reports show the name of each WBS part, not only its code.
+A WBS part, an activity and a cost item can all be called "Block Wall". Mixing them gives a confident wrong answer. Each of the 85 workflows starts by saying what it means, and the AI reads the [glossary](GLOSSARY.md) before it touches your data. Reports show the name of each WBS part, not only its code.
 
 ## Standards first
 
@@ -94,7 +95,7 @@ A WBS part, an activity and a cost item can all be called "Block Wall". Mixing t
 
 Before any review, ICPP asks which standards bind your project, records the answers and cites them in every finding: building code and edition, **CSI MasterFormat** or Uniformat, measurement method, cost data such as **RSMeans** or local rates, **AACE** estimate class and schedule method, contract form (FIDIC, NEC and others), testing standards and safety regime. Read the [standards gate](STANDARDS.md). The [trade coverage](TRADES.md) lists every MasterFormat division, from masonry to HVAC to process equipment, with what to check and which workflow to use.
 
-## Six plugins, 84 workflows
+## Six plugins, 85 workflows
 
 Select a plugin to see its workflows. Every workflow is named with the practice term used on real construction projects. [WORKFLOWS.md](docs/WORKFLOWS.md) explains each one: what it is, why a project needs it and what ICPP does.
 
@@ -126,9 +127,9 @@ Unit rate analysis, QTO verification, Change order pricing, Contract obligations
 </details>
 
 <details>
-<summary><img src="docs/site/icons/controls.svg" width="44" align="middle" alt=""> <b>Scheduling and Critical Path</b> (10). Time, planning and reporting.</summary>
+<summary><img src="docs/site/icons/controls.svg" width="44" align="middle" alt=""> <b>Scheduling and Critical Path</b> (11). Time, planning and reporting.</summary>
 
-Construction sequencing study, Productivity analysis, Schedule variance narrative, Lookahead planning, Delay analysis chronology, Weekly progress report, Risk register update, CPM and float analysis, Monthly owner report, Project controls reporting pack.
+Construction sequencing study, Productivity analysis, Schedule variance narrative, Lookahead planning, Delay analysis chronology, Weekly progress report, Risk register update, CPM and float analysis, DCMA 14-point health check, Monthly owner report, Project controls reporting pack.
 
 [Open the plugin](plugins/icpp-controls/)
 
@@ -152,9 +153,9 @@ Punch list, Turnover documentation review, Warranty claim management, Lessons le
 
 </details>
 
-<img src="docs/site/icons/studio.svg" width="44" align="middle" alt=""> **[ICPP Studio](docs/ICPP-Studio.zip)** (84). All six plugins in one install.
+<img src="docs/site/icons/studio.svg" width="44" align="middle" alt=""> **[ICPP Studio](docs/ICPP-Studio.zip)** (85). All six plugins in one install.
 
-![ICPP workflow breakdown structure: 84 workflows in 6 plugins](docs/site/workflow-breakdown.svg)
+![ICPP workflow breakdown structure: 85 workflows in 6 plugins](docs/site/workflow-breakdown.svg)
 
 The [workflow breakdown](docs/WORKFLOWS.md) adds project stages for every practice. To search by project stage, download [the interactive map](docs/workflows.html) and open it locally.
 

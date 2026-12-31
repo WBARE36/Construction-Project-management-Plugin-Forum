@@ -190,15 +190,36 @@ def load(path):
                 deadline=max((d for d in (moment(p.get("plan_end_date")) for p in projects) if d), default=None))
 
 
-def chain(plan):
-    """Trace the links that set the latest forecast finish, using the dates stored in the file."""
+def completion(plan):
+    """Return the latest activity. When several share the date, take the one that most other work leads to."""
     work = [t for t in plan["tasks"].values() if t["status"] != "Completed" and t["kind"] not in ("Level of effort", "WBS summary") and t["finish"]]
     if not work:
+        return None
+    incoming = defaultdict(set)
+    for link in plan["links"]:
+        incoming[link["after"]].add(link["before"])
+
+    def reach(task):
+        seen, queue = set(), [task["key"]]
+        while queue:
+            for prior in incoming[queue.pop()] - seen:
+                seen.add(prior)
+                queue.append(prior)
+        return len(seen)
+
+    latest = max(t["finish"] for t in work)
+    ends = [t for t in work if t["finish"] == latest]
+    return max(ends, key=lambda t: (reach(t), "milestone" in t["kind"], t["key"]))
+
+
+def chain(plan):
+    """Trace the links that set the latest forecast finish, using the dates stored in the file."""
+    here = completion(plan)
+    if not here:
         return []
     incoming = defaultdict(list)
     for link in plan["links"]:
         incoming[link["after"]].append(link)
-    here = max(work, key=lambda t: (t["finish"], "milestone" in t["kind"], t["key"]))
     path, seen = [], set()
     while here and here["key"] not in seen:
         seen.add(here["key"])

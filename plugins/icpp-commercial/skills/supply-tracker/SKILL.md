@@ -20,6 +20,16 @@ Use the supplied project evidence. Relevant records include Procurement plan, Lo
 3. Compare required order date to actual commitment.
 4. Distinguish supplier promise from verified dispatch.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 6.3 Does each purchase lead to the work that installs it?
+- 6.4 Are lead times supported by supplier information?
+- 6.5 Are manufacture and delivery shown with their own durations?
+- 6.6 Are long-lead items identified and tracked?
+- 6.9 Do approvals and deliveries arrive before the site needs them?
+
 ## Deliverable
 
 Package, latest dates, float, evidence date, receipt status, owner and recovery options.

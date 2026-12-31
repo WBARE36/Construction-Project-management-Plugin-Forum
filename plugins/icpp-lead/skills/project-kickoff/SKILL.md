@@ -19,6 +19,15 @@ Use the supplied project evidence. Relevant records include Project management p
 2. Map workstreams to named roles and deputies.
 3. Agree one source for current information, cut-off dates and decision escalation.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 1.5 Can the required reports be produced from the WBS as it stands?
+- 7.5 Do calendars match real shifts and working days?
+- 7.6 Are holidays, shutdowns and seasonal limits entered?
+- 8.6 Is the rule for measuring progress written and agreed?
+
 ## Deliverable
 
 Kickoff agenda, responsibility matrix, management plan outline and first ten working days of actions.

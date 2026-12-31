@@ -1,6 +1,6 @@
 # ICPP workflow breakdown
 
-All 84 workflows, named with the terms construction and project management teams use on real projects. Each entry says what the practice is, why a project needs it and what ICPP does. Generated from `docs/terms.csv` and `docs/workflows.csv` by `tools/workflow_map.py`. Download the [interactive map](workflows.html) and open it in a browser to search and filter.
+All 85 workflows, named with the terms construction and project management teams use on real projects. Each entry says what the practice is, why a project needs it and what ICPP does. Generated from `docs/terms.csv` and `docs/workflows.csv` by `tools/workflow_map.py`. Download the [interactive map](workflows.html) and open it in a browser to search and filter.
 
 ![ICPP workflow breakdown structure](site/workflow-breakdown.svg)
 
@@ -135,7 +135,7 @@ flowchart LR
 | **Subcontract scope brief** | A drafting brief prepared after a documented award. | Clear briefs produce subcontracts that match the agreed scope. | Prepare a subcontract drafting brief after a documented award decision. | 06 | `subcontract-brief` |
 | **Procurement schedule (long-lead tracking)** | Working back from installation to order review and delivery dates. | Late long-lead items are a common driver of critical delay. | Work backwards from installation to procurement, review and delivery deadlines. | 06, 08 | `supply-tracker` |
 
-## Scheduling and Critical Path (10)
+## Scheduling and Critical Path (11)
 
 ```mermaid
 %%{init: {'theme': 'neutral'}}%%
@@ -149,8 +149,9 @@ flowchart LR
   controls --> controls5["Weekly progress report"]
   controls --> controls6["Risk register update"]
   controls --> controls7["CPM and float analysis"]
-  controls --> controls8["Monthly owner report"]
-  controls --> controls9["Project controls reporting pack"]
+  controls --> controls8["DCMA 14-point health check"]
+  controls --> controls9["Monthly owner report"]
+  controls --> controls10["Project controls reporting pack"]
 ```
 
 | Practice | What it is | Why it matters | What ICPP does | Stages | Skill ID |
@@ -163,6 +164,7 @@ flowchart LR
 | **Weekly progress report** | A weekly report from field records and commitments. | Regular reporting keeps issues visible while they are still cheap. | Prepare a weekly construction report from field records and commitments. | 08, 10 | `weekly-review` |
 | **Risk register update (qualitative risk analysis)** | Updating risks and opportunities from current evidence. | A stale register gives false comfort. | Update a project risk and opportunity register using current evidence. | 01, 02, 05 | `risk-review` |
 | **Critical Path Method (CPM) and float analysis** | Calculating the critical path and float of the remaining work. | The critical path shows which delays move the finish date. | Compute a remaining-work critical path and float for a simple finish-to-start network. | 05, 10 | `critical-path` |
+| **DCMA 14-point schedule assessment** | Fourteen measured checks and a scored rubric for schedule quality. | A weak schedule gives a confident wrong finish date. | Check a Primavera P6 schedule against the DCMA 14 points and score its quality with a review rubric. | 05, 10 | `schedule-health` |
 | **Monthly progress report (owner report)** | Combining programme cost risk and assurance for the owner. | The monthly report is the owner's main control view. | Compile an owner’s monthly review across programme, costs, risk and assurance. | 05, 10 | `monthly-review` |
 | **Project controls reporting pack** | A controlled pack in the requested formats. | Consistent packs make reports comparable month to month. | Prepare a controlled reporting pack in requested document or spreadsheet formats. | 04, 10, 12 | `report-export` |
 
@@ -246,11 +248,11 @@ flowchart LR
 | 02 Governance and project setup | Competency self-assessment; Contract obligations matrix; Delegation of authority check; Lessons learned to SOP; Minutes and decision log; Owner decision log review; Project execution plan; Risk register update; Shift handover report; WBS request routing |
 | 03 Site, requirements and approvals | Accessibility code review; Code compliance research; Constructability review; Exterior visualisation; IFC package review; Interior design options; Outline specification; Owner's project requirements; Setting-out verification; Site investigation review; Stakeholder impact management; Structural coordination query; Value engineering study |
 | 04 Design and information management | Accessibility code review; BIM asset inventory; Constructability review; Design review workshop; Drawing register; Drawing revision control; Exterior visualisation; IFC package review; Interior design options; MEP clash coordination; Outline specification; Project controls reporting pack; Records archive audit; Schedule extraction; Specification index; Structural coordination query; Tag reconciliation; Visualisation review |
-| 05 Scope, programme and budget | CPM and float analysis; Cash flow reconciliation; Construction sequencing study; EAC cost forecast; Job cost report audit; Monthly owner report; Productivity analysis; QTO verification; Risk register update; Schedule extraction; Schedule variance narrative; Scope and interface matrix; Tag reconciliation; Unit rate analysis; Value engineering study |
+| 05 Scope, programme and budget | CPM and float analysis; Cash flow reconciliation; Construction sequencing study; DCMA 14-point health check; EAC cost forecast; Job cost report audit; Monthly owner report; Productivity analysis; QTO verification; Risk register update; Schedule extraction; Schedule variance narrative; Scope and interface matrix; Tag reconciliation; Unit rate analysis; Value engineering study |
 | 06 Tendering and procurement | Bid tabulation and levelling; Bid/no-bid decision; Contract obligations matrix; Procurement schedule; Proposal compliance review; Scope and interface matrix; Scope gap analysis; Subcontract scope brief; Submittal schedule; Supplier prequalification; Tender evaluation |
 | 07 Mobilisation, safety and environment | Competency self-assessment; Constructability review; Job hazard analysis; Method statement review; Mobilisation readiness; Safety observation close-out; Stakeholder impact management; Supplier prequalification; Toolbox talk |
 | 08 Field delivery and coordination | Construction sequencing study; Daily site report; Lookahead planning; MEP clash coordination; Method statement review; Minutes and decision log; Open items log; Procurement schedule; Productivity analysis; RFI close-out review; Request for information; Resubmittal review; Safety observation close-out; Setting-out verification; Shift handover report; Shop drawing review; Specification index; Submittal register; Submittal schedule; Toolbox talk; Weekly progress report |
 | 09 Quality assurance and testing | Inspection and test plan; NCR root cause analysis; Open items log; Punch list; Quality records audit; Resubmittal review; Setting-out verification; Shop drawing review; Submittal register |
-| 10 Reporting, payment and changes | CPM and float analysis; Cash flow reconciliation; Change order pricing; Contractual notice; Delay analysis chronology; EAC cost forecast; Job cost report audit; Monthly owner report; Payment application review; Productivity analysis; Project controls reporting pack; RFI close-out review; Schedule variance narrative; Weekly progress report |
+| 10 Reporting, payment and changes | CPM and float analysis; Cash flow reconciliation; Change order pricing; Contractual notice; DCMA 14-point health check; Delay analysis chronology; EAC cost forecast; Job cost report audit; Monthly owner report; Payment application review; Productivity analysis; Project controls reporting pack; RFI close-out review; Schedule variance narrative; Weekly progress report |
 | 11 Commissioning and handover | BIM asset inventory; Commissioning readiness; Operational readiness; Punch list; Records archive audit; Turnover documentation review; Warranty claim management |
 | 12 Closeout, warranty and benefits | Commissioning readiness; Final account reconciliation; Lessons learned review; Lessons learned to SOP; Project case study; Project controls reporting pack; Records archive audit; Warranty claim management |

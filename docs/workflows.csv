@@ -56,6 +56,7 @@ icpp-controls,delay-chronology,Develop a delay event chronology and test claimed
 icpp-controls,weekly-review,Prepare a weekly construction report from field records and commitments.,D08.04 D08.05 D10.01 D10.13
 icpp-controls,risk-review,Update a project risk and opportunity register using current evidence.,D01.09 D02.11 D05.12
 icpp-controls,critical-path,Compute a remaining-work critical path and float for a simple finish-to-start network.,D05.02 D05.08 D05.13 D10.02
+icpp-controls,schedule-health,Check a Primavera P6 schedule against the DCMA 14 points and score its quality with a review rubric.,D05.08 D05.13 D10.02
 icpp-controls,monthly-review,"Compile an owner’s monthly review across programme, costs, risk and assurance.",D05.13 D10.05 D10.13
 icpp-controls,report-export,Prepare a controlled reporting pack in requested document or spreadsheet formats.,D04.07 D10.13 D12.11
 icpp-field,daily-log,Turn shift notes and photo references into a factual construction diary.,D08.05 D08.06 D08.12

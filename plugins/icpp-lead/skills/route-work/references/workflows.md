@@ -59,6 +59,7 @@
 | icpp-controls | weekly-review | Prepare a weekly construction report from field records and commitments. |
 | icpp-controls | risk-review | Update a project risk and opportunity register using current evidence. |
 | icpp-controls | critical-path | Compute a remaining-work critical path and float for a simple finish-to-start network. |
+| icpp-controls | schedule-health | Check a Primavera P6 schedule against the DCMA 14 points and score its quality with a review rubric. |
 | icpp-controls | monthly-review | Compile an owner’s monthly review across programme, costs, risk and assurance. |
 | icpp-controls | report-export | Prepare a controlled reporting pack in requested document or spreadsheet formats. |
 | icpp-field | daily-log | Turn shift notes and photo references into a factual construction diary. |

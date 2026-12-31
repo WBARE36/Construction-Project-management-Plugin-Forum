@@ -56,6 +56,7 @@ delay-chronology,Delay analysis chronology,Delay analysis and time impact chrono
 weekly-review,Weekly progress report,Weekly progress report,A weekly report from field records and commitments.,Regular reporting keeps issues visible while they are still cheap.
 risk-review,Risk register update,Risk register update (qualitative risk analysis),Updating risks and opportunities from current evidence.,A stale register gives false comfort.
 critical-path,CPM and float analysis,Critical Path Method (CPM) and float analysis,Calculating the critical path and float of the remaining work.,The critical path shows which delays move the finish date.
+schedule-health,DCMA 14-point health check,DCMA 14-point schedule assessment,Fourteen measured checks and a scored rubric for schedule quality.,A weak schedule gives a confident wrong finish date.
 monthly-review,Monthly owner report,Monthly progress report (owner report),Combining programme cost risk and assurance for the owner.,The monthly report is the owner's main control view.
 report-export,Project controls reporting pack,Project controls reporting pack,A controlled pack in the requested formats.,Consistent packs make reports comparable month to month.
 daily-log,Daily site report,Daily site report (site diary),A factual daily record of work resources weather and events.,The diary is primary evidence in claims and disputes.

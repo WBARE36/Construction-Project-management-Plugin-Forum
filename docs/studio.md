@@ -1,6 +1,6 @@
 # ICPP Studio
 
-**Intelligent Construction Project Plugins by Wahid Billah.** One plugin brings together six disciplines, eight roles and 84 skills. The tools are general purpose. [Contact Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) for custom templates, workflows or private deployments.
+**Intelligent Construction Project Plugins by Wahid Billah.** One plugin brings together six disciplines, eight roles and 85 skills. The tools are general purpose. [Contact Wahid](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) for custom templates, workflows or private deployments.
 
 ## Start with one word
 
@@ -17,7 +17,7 @@ The assistant selects the workflow, runs available checks and returns Excel with
 | rfi | Action register | Late replies, missing closure records and existing queries to follow up |
 | cost | Cost register | Approved amount, forecast, variance and separate pending exposure |
 | delay | Remaining activities and predecessors | Calendar-day critical path and float. A delay claim requires a separate assessment. |
-| schedule | One Primavera P6 XER file, or two versions | Quality checks, driving chain, changes and `Schedule-Activities.csv` with WBS names |
+| schedule | One Primavera P6 XER file, or two versions | DCMA 14 points, quality checks, driving chain, changes, `Schedule-Health.xlsx` with a scored rubric and `Schedule-Activities.csv` with WBS names |
 | rates | Unit rates in CSV or XLSX, supplied by you | Arithmetic, crew and price checks, labour hours and crew days |
 | handover | Deliverables and acceptance evidence | Missing references and acceptance status |
 | all | One project folder | All available checks in a single review |
@@ -26,7 +26,7 @@ The assistant selects the workflow, runs available checks and returns Excel with
 
 ## Read the pack
 
-Open **ICPP-Review.xlsx** first. The Overview links to the working sheets. In Findings, follow a blue evidence ID to the original row or page. Follow a mark ID to the page number in **ICPP-Markups.pdf**. Keep both files together. Never scale, sign or issue the rendered copy. Use a working copy for annotations.
+Open **ICPP-Review.xlsx** first. It holds only the sheets and records your request used. The Overview links to them. In Findings, follow a blue evidence ID to the original row or page. Follow a mark ID to the page number in **ICPP-Markups.pdf**. Keep both files together. Never scale, sign or issue the rendered copy. Use a working copy for annotations.
 
 The Network sheet shows the basis of each link. An activity predecessor establishes sequence. A mention in a PDF only shows that a record was named. A manually supplied link states the relationship entered. None proves delay causation. The Sources sheet records each file fingerprint. Run IDs identify the inputs, request, version and date. Keep the manifest in a trusted location if you need to detect later edits.
 

@@ -7,7 +7,7 @@ Copyright © 2026 ICPP contributors. ICPP refers to Intelligent Construction Pro
 | Material | What the project provides |
 | --- | --- |
 | Python, site source, scripts and tests | Original project code under MIT |
-| Six plugins and 84 skills | Original instructions, examples, manifests and checks under MIT. Each download includes its own license and notice. |
+| Six plugins and 85 skills | Original instructions, examples, manifests and checks under MIT. Each download includes its own license and notice. |
 | Templates, sample data, reports and diagrams | Original project material under MIT, including the fictional Cedar Quay Clinic example |
 | Source catalogue and workflow mapping | MIT applies to the original selection, organisation and commentary. Names, links and external references identify their sources. |
 | Linked standards, third-party tools and publications | The publisher’s terms apply. Downloads and paid standards are outside the project license. |

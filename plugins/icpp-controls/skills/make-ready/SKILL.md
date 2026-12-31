@@ -19,6 +19,14 @@ Use the supplied project evidence. Relevant records include Lookahead plan, Cons
 2. Give every blocker a clearance owner and date.
 3. Separate candidate work from actual trade commitments.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 3.9 Are handoffs between trades, contractors and authorities linked?
+- 5.4 Is each work front free when the next crew needs it?
+- 6.9 Do approvals and deliveries arrive before the site needs them?
+
 ## Deliverable
 
 Zone-by-week plan, constraint register, fallback work fronts and commitments requiring confirmation.

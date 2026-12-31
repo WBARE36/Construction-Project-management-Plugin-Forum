@@ -21,6 +21,13 @@ Use the supplied project evidence. Relevant records include Quantity takeoff, Bi
 
 Read [estimate basis](references/estimate-basis.md) for the basis record, sensitivity checks and common omissions.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 2.7 Do the activities describe the real scope, with nothing missing or invented?
+- 5.2 Do durations agree with quantity divided by expected output?
+
 ## Deliverable
 
 Independent check sheet with source dimensions, measured quantity, variance and open exclusions.

@@ -18,6 +18,7 @@ For a local example, open [critical-path](skills/critical-path/SKILL.md). The sc
 | [weekly-review](skills/weekly-review/SKILL.md) | Prepare a weekly construction report from field records and commitments. |
 | [risk-review](skills/risk-review/SKILL.md) | Update a project risk and opportunity register using current evidence. |
 | [critical-path](skills/critical-path/SKILL.md) | Compute a remaining-work critical path and float for a simple finish-to-start network. |
+| [schedule-health](skills/schedule-health/SKILL.md) | Check a Primavera P6 schedule against the DCMA 14 points and score its quality with a review rubric. |
 | [monthly-review](skills/monthly-review/SKILL.md) | Compile an owner’s monthly review across programme, costs, risk and assurance. |
 | [report-export](skills/report-export/SKILL.md) | Prepare a controlled reporting pack in requested document or spreadsheet formats. |
 

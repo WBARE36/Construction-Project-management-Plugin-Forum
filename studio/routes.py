@@ -28,6 +28,7 @@ ALIASES = {
     "revision-check": "design revision revisions drawing drawings sheet sheets plan plans blueprint",
     "cost-forecast": "commercial cost costs forecast budget spending exposure",
     "critical-path": "delay delays controls programme schedule scheduling float cpm critical xer primavera p6 baseline wbs",
+    "schedule-health": "dcma health rubric checklist 14-point",
     "handover-gaps": "handover closeout acceptance turnover",
     "services-clash": "clash clashes conflict",
     "quantity-review": "takeoff quantities quantity boq",

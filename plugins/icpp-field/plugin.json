@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "icpp-field",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Construction site management: RFIs, submittals, daily logs, inspections, defects and safety reviews.",
   "author": {
     "name": "Wahid Billah",
@@ -50,6 +50,6 @@
       }
     }
   },
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-85-workflows",
   "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins"
 }

@@ -24,7 +24,7 @@ Use the same column order in every Findings sheet. Preserve row IDs across views
 | Owner, Next step | Responsible role if known, otherwise Unassigned. Give one concrete follow-up. |
 | Skill, Origin, Reviewer notes | Workflow, local check or human/model origin, and a separate field for reviewer comments |
 
-The Evidence and Sources sheets locate the record and fingerprint. The Gaps sheet names each unresolved input, records score 0 and states the next action. Search, Network and Guidance provide context. Marks use a separate location score. Filter Findings by Assumption to inspect scenarios. The Run sheet states the release, limits and scoring rules.
+Build the workbook for the request. Leave out sheets, records and lists of skills that the request did not use. The Evidence and Sources sheets locate the record and fingerprint. The Gaps sheet names each unresolved input, records score 0 and states the next action. Search and Network give context. Marks use a separate location score. Filter Findings by Assumption to inspect scenarios. The Run sheet states the release, limits and scoring rules.
 
 ## Confidence in evidence
 

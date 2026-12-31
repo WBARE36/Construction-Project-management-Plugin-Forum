@@ -23,6 +23,15 @@ Use the supplied project evidence. Relevant records include Updated programme, E
 
 Read [evidence for a time claim](references/time-claim-evidence.md) for the five questions, the event file and common reasons a claim is reduced.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 3.6 Does recorded progress follow the logic?
+- 4.3 Was the longest path checked as well as total float?
+- 4.9 Is the path driven by work and not by imposed dates?
+- 7.7 Are the calculation settings recorded and suitable?
+
 ## Deliverable
 
 Chronology, affected logic, alternative explanations, evidence gaps and provisional analysis scope.

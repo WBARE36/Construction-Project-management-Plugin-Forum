@@ -1,7 +1,7 @@
 {
   "name": "icpp-handover",
   "displayName": "Construction Handover and Closeout",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account.",
   "author": {
     "name": "Wahid Billah",
@@ -22,7 +22,7 @@
     "standards-based",
     "ai-in-construction"
   ],
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-85-workflows",
   "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins",
   "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md"
 }

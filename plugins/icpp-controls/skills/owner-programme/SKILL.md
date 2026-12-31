@@ -22,6 +22,15 @@ Use the supplied project evidence. Relevant records include Schedule narrative, 
 
 Read [comparing two schedules](references/schedule-comparison.md). For two Primavera P6 files run `python ../../programme.py "earlier.xer" "later.xer"` from this skill folder.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 4.4 Does the site team accept the path as achievable?
+- 4.8 Is negative float absent, or explained with a recovery plan?
+- 7.1 Does each imposed date have a recorded reason?
+- 8.6 Is the rule for measuring progress written and agreed?
+
 ## Deliverable
 
 Plain-language summary, dated milestone bridge, changed drivers and decision requests.

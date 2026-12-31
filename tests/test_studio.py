@@ -33,7 +33,7 @@ class Routing(unittest.TestCase):
         self.assertEqual(plan("M-204",{"M-204":"design"})["checks"],["design"])
 
     def test_every_guided_skill(self):
-        self.assertEqual(len(SKILLS),84)
+        self.assertEqual(len(SKILLS),85)
         for k in SKILLS:
             r=plan(k)
             if k!="route-work":
@@ -60,7 +60,7 @@ class Routing(unittest.TestCase):
             build_studio(archive)
             with ZipFile(archive) as z:
                 names=z.namelist()
-                self.assertEqual(len([n for n in names if n.endswith("/SKILL.md")]),84)
+                self.assertEqual(len([n for n in names if n.endswith("/SKILL.md")]),85)
                 self.assertFalse(any(".." in Path(n).parts or n.startswith("/") or ".venv" in n for n in names))
                 for row in z.read("SHA256SUMS").decode().splitlines():
                     expected,name=row.split("  ",1)
@@ -111,8 +111,7 @@ class Integration(unittest.TestCase):
                 self.assertIn(m["id"],pdf.pages[m["pdf_page"]-1].extract_text())
         import openpyxl
         w=openpyxl.load_workbook(dest/"ICPP-Review.xlsx",data_only=True)
-        self.assertEqual(len(w.sheetnames),12)
-        self.assertEqual(w["Skills"].max_row,89)
+        self.assertEqual(w.sheetnames,["Overview","Findings","Marks","Network","Evidence","Sources"]+(["Gaps"] if d["gaps"] else [])+["Run"])
         expected={"Python","numpy","scipy","Pillow","pdfplumber","Tesseract","reportlab","graphlib","decimal"}
         self.assertTrue(expected <= set(d["tools"]))
         self.assertTrue(expected <= {cell.value for cell in w["Run"]["B"]})
@@ -310,13 +309,11 @@ class Integration(unittest.TestCase):
             result=json.loads(out)
             self.assertEqual(result["standard"],"ICPP-1")
             wb=openpyxl.load_workbook(dest)
-            self.assertEqual(len(wb.sheetnames),12)
+            self.assertEqual([s for s in wb.sheetnames if s!="Network"],["Overview","Findings","Evidence","Sources","Run"])
             self.assertIn("Python",result["tools"])
             self.assertIn("Python",{cell.value for cell in wb["Run"]["B"]})
             self.assertTrue((folder/"evidence.py").is_file())
             self.assertEqual(wb["Findings"]["F5"].value,"Confidence /3")
             self.assertEqual(wb["Findings"]["F6"].value,result["confidence"])
             self.assertEqual(wb["Sources"]["D6"].value,hashlib.sha256(source.read_bytes()).hexdigest())
-            self.assertGreater(wb["Guidance"].max_row,5)
-            self.assertTrue(wb["Guidance"]["H6"].hyperlink.target.startswith("http"))
             wb.close()

@@ -26,12 +26,12 @@ class HostBundleTests(unittest.TestCase):
             names = z.namelist()
             self.assertIn(".claude-plugin/plugin.json", names)
             self.assertFalse(any(n.startswith((".codex-plugin/", ".gemini/", ".opencode/")) for n in names))
-            self.assertEqual(sum(n.endswith("/SKILL.md") for n in names), 84)
+            self.assertEqual(sum(n.endswith("/SKILL.md") for n in names), 85)
         with ZipFile(ROOT / "docs/ICPP-ChatGPT-Plugin.zip") as z:
             names = z.namelist()
             self.assertIn("plugin.json", names)
             self.assertFalse(any(n.startswith((".claude-plugin/", ".gemini/", ".opencode/")) for n in names))
-            self.assertEqual(sum(n.endswith("/SKILL.md") for n in names), 84)
+            self.assertEqual(sum(n.endswith("/SKILL.md") for n in names), 85)
 
     def test_plugin_listing_fields(self):
         import json

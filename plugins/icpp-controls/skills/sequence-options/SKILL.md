@@ -22,6 +22,16 @@ Use the supplied project evidence. Relevant records include Milestone roadmap, B
 
 Read [building a baseline](references/building-a-schedule.md) for the order of work, missing activities and repeating work.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 3.7 Would the site team recognise the logic as the way they will build?
+- 5.3 Does the order of work follow the approved method?
+- 5.4 Is each work front free when the next crew needs it?
+- 5.5 Is the work sequenced by area, zone or floor?
+- 5.6 Are temporary works included where the method needs them?
+
 ## Deliverable
 
 Sequence alternatives, assumptions, critical handoffs, risks and recommended planning workshop.

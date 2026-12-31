@@ -1,6 +1,6 @@
 {
   "name": "icpp-design",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Construction design review: drawing revisions, specifications, BIM models, services clashes, code sources and buildability checks.",
   "author": {
     "name": "Wahid Billah",
@@ -46,6 +46,6 @@
     "brandColor": "#9a6700",
     "brandColorDark": "#ffcb2b"
   },
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-85-workflows",
   "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins"
 }

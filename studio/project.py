@@ -11,7 +11,7 @@ from zipfile import BadZipFile, ZipFile
 from icpp import PLUGINS, review
 from .intake import prepare
 from . import PRODUCT, VERSION, MAINTAINER
-from . import clauses, programme, rates, sheets, standard
+from . import clauses, health, programme, rates, sheets, standard
 from .routes import SKILLS, plan, tokens
 from .retrieve import search
 from .vision import IMAGE, pages
@@ -163,8 +163,9 @@ def _collect(folder, out, prompt, day, title, stage):
     rows = {}
     folded = {}
     priced = {}
+    filled = next((f for f in files if f.lower() == "schedule-health.xlsx"), None)
     for name in files:
-        if name.lower().endswith((".csv", ".xlsx")) and name not in {n for _, n in PLUGINS.values()}:
+        if name.lower().endswith((".csv", ".xlsx")) and name != filled and name not in {n for _, n in PLUGINS.values()}:
             try:
                 table = rates.read(folder / name)
                 head = next(table)
@@ -172,7 +173,7 @@ def _collect(folder, out, prompt, day, title, stage):
                     priced[name] = list(rates.rows([head, *table]))
             except (ValueError, OSError, StopIteration, KeyError, BadZipFile):
                 pass
-    selected, extras = prepare(folder, {k: v for k, v in files.items() if k not in priced}, stage, gap)
+    selected, extras = prepare(folder, {k: v for k, v in files.items() if k not in priced and k != filled}, stage, gap)
     for group in PLUGINS:
         if group not in selected:
             continue
@@ -231,6 +232,7 @@ def _collect(folder, out, prompt, day, title, stage):
         for word in sorted(set(tokens(text)) & set(folded)):
             connect("@"+eid,"mentions",folded[word],eid)
     set_pages, passages, plans = [], [], []
+    visual = route["vision"] or bool({"design", "field"} & set(route["groups"])) or not route["skills"]
     terms = {}
     contract = bool({"contract-matrix","event-notice","subcontract-brief","bid-screen","award-review"} & set(route["skills"])) or len(route["checks"]) == len(PLUGINS)
     observations = {}
@@ -284,8 +286,10 @@ def _collect(folder, out, prompt, day, title, stage):
                         marks = (sheet_marks(page, im.size, stats["reading"]) + marks)[:30]
                     if stats["low_detail"]:
                         gap(name, f"Page {pg} has low image detail. Inspect the source.")
-                    d["images"].append(dict(eid=eid, width=im.width, height=im.height, **stats))
                     marks.extend(observations.pop((name, pg), []))
+                    if not visual and not any(m["kind"] == "Observation" for m in marks):
+                        continue
+                    d["images"].append(dict(eid=eid, width=im.width, height=im.height, **stats))
                     for m in marks:
                         m.update(eid=eid, id=f"M{len(d['marks'])+1:04d}")
                         d["marks"].append(m)
@@ -344,6 +348,7 @@ def _collect(folder, out, prompt, day, title, stage):
     for schedule in plans[-1:]:
         ran.update({"critical-path", "owner-programme"})
         terms.update(programme.MEANING)
+        terms.update(health.MEANING)
         need = "The native schedule, its narrative and site records"
         def lines(items):
             return [f"{t['id']} {t['name']} | WBS {t['wbs']} | {t['status']} | {programme.stamp(t['start'])} to {programme.stamp(t['finish'])}"
@@ -360,6 +365,25 @@ def _collect(folder, out, prompt, day, title, stage):
         if len(plans) > 1:
             for issue in programme.compare(plans[0], schedule):
                 note(schedule["file"], "Change: "+issue["check"], issue, lines(issue["items"]), "controls", "owner-programme", "Planner", f"Compared with {plans[0]['file']} by activity ID.", need)
+        base = plans[0] if len(plans) > 1 and health.untouched(plans[0]) else None
+        try:
+            answers = health.read_rubric(folder / filled) if filled else None
+        except (ValueError, KeyError, OSError, BadZipFile) as error:
+            answers = None
+            gap(filled, f"The reviewer's rubric was not used. {error}")
+        points, questions, grade = health.run(schedule, base, answers)
+        ran.add("schedule-health")
+        flagged = [p for p in points if p["result"] == health.FLAG]
+        note(schedule["file"], "DCMA 14 points", dict(check="DCMA 14-point check", detail=health.summary(points), why="A flag asks the planner for an explanation. It does not reject the schedule.",
+             action="Open Schedule-Health.xlsx, explain or correct each flag, then answer the open rubric questions."),
+             [f"{p['no']} {p['check']} | {p['value']} against {p['limit']} | {p['detail']}" for p in flagged], "controls", "schedule-health", "Planner",
+             "Counted from the schedule file with the published formulas.", "The native schedule, approved baseline and contract limits")
+        if not base:
+            gap(schedule["file"], "No baseline without progress was supplied, so missed activities and the baseline execution index were not tested.")
+        health.write_xlsx(out / "Schedule-Health.xlsx", schedule, points, questions)
+        d["used"] = [p["file"] for p in (plans[0], schedule)]
+        d["extra"] = [["DCMA 14 points", f"{sum(p['result'] == health.OK for p in points)} within limit, {len(flagged)} flagged", health.summary(points) + " Open Schedule-Health.xlsx."],
+                      ["Schedule review score", "Not scored" if grade["score"] is None else f"{grade['score']:.0f}%", f"{grade['result']}. {grade['reviewed']} of {grade['questions']} questions have a level."]]
         with (out / "Schedule-Activities.csv").open("w", encoding="utf-8", newline="") as target:
             table = [programme.row(t) for t in schedule["tasks"].values()]
             writer = csv.DictWriter(target, fieldnames=list(table[0]), lineterminator="\n")

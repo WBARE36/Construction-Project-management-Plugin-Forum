@@ -19,6 +19,12 @@ Use the supplied project evidence. Relevant records include Commissioning plan, 
 2. Identify failed, partially witnessed and deferred tests.
 3. Track affected interfaces, retest status and seasonal obligations.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 5.7 Are testing and commissioning linked to the systems they prove?
+
 ## Deliverable
 
 System readiness matrix, unresolved tests, dependency list, acceptance evidence and follow-up dates.

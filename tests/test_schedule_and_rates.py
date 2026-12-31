@@ -8,8 +8,8 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 
-from icpp import ROOT
-from studio import programme, rates
+from icpp import DEMO, ROOT
+from studio import health, programme, rates
 from studio.routes import plan
 
 SAMPLES = ROOT / "examples/precon"
@@ -68,6 +68,164 @@ class ScheduleTests(unittest.TestCase):
             path.write_text("not a schedule", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "not a Primavera"):
                 programme.load(path)
+
+
+class HealthTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.old = programme.load(SAMPLES / "Schedule-baseline.xer")
+        cls.new = programme.load(SAMPLES / "Schedule-update.xer")
+        cls.points = {p["no"]: p for p in health.dcma(cls.new, cls.old)}
+
+    def change(self):
+        """Copy the baseline and edit it, so each point can be tested alone."""
+        plan = programme.load(SAMPLES / "Schedule-baseline.xer")
+        return plan, {t["id"]: t for t in plan["tasks"].values()}
+
+    def test_fourteen_points_in_order(self):
+        self.assertEqual(list(self.points), list(range(1, 15)))
+        flagged = {n for n, p in self.points.items() if p["result"] == health.FLAG}
+        self.assertEqual(flagged, {1, 6, 7, 8, 11, 13, 14})
+        self.assertEqual((self.points[13]["value"], self.points[14]["value"], self.points[11]["value"]), ("0.88", "0.00", "100.0%"))
+        self.assertEqual(self.points[10]["result"], health.SKIP)
+
+    def test_points_without_evidence_stay_untested(self):
+        points = {p["no"]: p for p in health.dcma(self.old)}
+        self.assertEqual({n for n, p in points.items() if p["result"] == health.SKIP}, {10, 11, 13, 14})
+        self.assertFalse([p for p in points.values() if p["result"] == health.FLAG])
+
+    def test_each_link_and_date_rule(self):
+        plan, _ = self.change()
+        plan["links"][3].update(lag=-8)
+        plan["links"][4].update(lag=16)
+        plan["links"][5].update(kind="SS")
+        points = {p["no"]: p for p in health.dcma(plan)}
+        self.assertEqual([points[n]["value"] for n in (2, 3, 4)], ["12.5%", "12.5%", "87.5%"])
+        self.assertEqual({points[n]["result"] for n in (2, 3, 4)}, {health.FLAG})
+        plan, tasks = self.change()
+        tasks["HR200"]["limits"] = [("CS_MSOB", datetime(2026, 4, 6))]
+        tasks["HR210"]["limits"] = [("CS_MSOA", datetime(2026, 4, 20))]
+        tasks["HR110"]["actual_start"] = datetime(2026, 5, 1)
+        points = {p["no"]: p for p in health.dcma(plan)}
+        self.assertEqual([t["id"] for t in points[5]["items"]], ["HR200"])
+        self.assertEqual([t["id"] for t in points[9]["items"]], ["HR110"])
+
+    def test_path_test_finds_blocked_delay_and_loops(self):
+        plan, tasks = self.change()
+        tasks["HR210"]["limits"] = [("CS_MANDSTART", datetime(2026, 4, 20)), ("CS_MANDFIN", datetime(2026, 5, 8))]
+        point = health.dcma(plan)[11]
+        self.assertEqual((point["result"], point["value"]), (health.FLAG, "1 of 6"))
+        plan, tasks = self.change()
+        plan["links"].append(dict(before=tasks["HR210"]["key"], after=tasks["HR100"]["key"], kind="FS", lag=0))
+        points = health.dcma(plan)
+        self.assertEqual(points[11]["value"], "Loop")
+        self.assertEqual({i["id"]: i["level"] for i in health.prefill(plan, points)}["3.5"], health.MISSED)
+
+    def test_rubric_score(self):
+        self.assertEqual(sum(health.AREAS.values()), 100)
+        items = health.blank()
+        self.assertEqual(len(items), 63)
+        self.assertIsNone(health.score(items)["score"])
+        for i in items:
+            i["level"] = health.MET
+        self.assertEqual(health.score(items)["result"], "Ready for the approver to consider")
+        items[0]["level"] = ""
+        self.assertIn("Provisional", health.score(items)["result"])
+        next(i for i in items if i["id"] == "3.5")["level"] = health.MISSED
+        self.assertIn("Return for correction. Must-meet questions not met: 3.5", health.score(items)["result"])
+        for i in items:
+            i["level"] = health.PARTLY
+        self.assertEqual((health.score(items)["score"], health.score(items)["result"]), (50.0, "Return for correction"))
+
+    def test_judgement_stays_with_the_reviewer(self):
+        items = {i["id"]: i for i in health.prefill(self.new, list(self.points.values()))}
+        for number in ("1.2", "3.7", "4.4", "5.1", "6.4", "8.6"):
+            self.assertEqual((items[number]["level"], items[number]["set_by"]), ("", "Reviewer"))
+        self.assertTrue(items["6.1"]["evidence"].startswith("To confirm."))
+
+    def test_rubric_text_agrees_everywhere(self):
+        questions = {n: q for rows in health.RUBRIC.values() for n, q, _, _ in rows}
+        folder = ROOT / "plugins/icpp-controls/skills/schedule-health/references"
+        self.assertEqual((folder / "schedule-rubric.md").read_text(encoding="utf-8"), health.guide())
+        used = 0
+        for path in (ROOT / "plugins").glob("*/skills/*/SKILL.md"):
+            text = path.read_text(encoding="utf-8")
+            if "## Schedule questions" in text:
+                for line in text.split("## Schedule questions")[1].split("\n## ")[0].splitlines():
+                    if line.startswith("- "):
+                        number, question = line[2:].split(" ", 1)
+                        self.assertEqual(questions[number], question, path)
+                        used += 1
+        self.assertGreater(used, 40)
+
+    @unittest.skipUnless(READY, "Install requirements.txt")
+    def test_workbook_round_trip(self):
+        import openpyxl
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "Schedule-Health.xlsx"
+            points, items, _ = health.run(self.new, self.old)
+            health.write_xlsx(path, self.new, points, items)
+            book = openpyxl.load_workbook(path)
+            self.assertEqual(book.sheetnames, ["Score", "DCMA 14 points", "Rubric"])
+            sheet = book["Rubric"]
+            for r in sheet.iter_rows(min_row=5):
+                if r[0].value == "1.1":
+                    r[4].value, r[7].value = health.MET, "Read with the planner"
+                if r[0].value == "2.5":
+                    r[4].value = health.MET
+                if r[1].value == "WBS":
+                    r[8].value = 30
+            book.save(path)
+            _, again, grade = health.run(self.new, self.old, health.read_rubric(path))
+            by = {i["id"]: i for i in again}
+            self.assertEqual((by["1.1"]["level"], by["1.1"]["note"], by["1.1"]["weight"]), (health.MET, "Read with the planner", 30))
+            self.assertEqual(by["2.5"]["level"], health.MISSED)
+            self.assertEqual(grade["areas"][0]["reviewed"], 1)
+            sheet["E5"].value = "Excellent"
+            book.save(path)
+            with self.assertRaisesRegex(ValueError, "Use Met"):
+                health.read_rubric(path)
+
+    @unittest.skipUnless(READY, "Install requirements.txt")
+    def test_formula_text_is_never_run(self):
+        import openpyxl
+        plan, tasks = self.change()
+        tasks["HR200"]["name"] = "=HYPERLINK(1)"
+        tasks["HR200"]["id"] = "=1+1"
+        tasks["HR200"]["duration"] = 90
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "a.xlsx"
+            points, items, _ = health.run(plan)
+            health.write_xlsx(path, plan, points, items)
+            for sheet in openpyxl.load_workbook(path).worksheets[1:]:
+                self.assertFalse([c.coordinate for r in sheet.iter_rows() for c in r if c.data_type == "f"])
+
+    @unittest.skipUnless(READY, "Install requirements.txt")
+    def test_studio_builds_the_report_for_the_task(self):
+        import openpyxl
+        from review import run
+        from verify import verify
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            project = root / "project"
+            project.mkdir()
+            for name in ("Schedule-baseline.xer", "Schedule-update.xer"):
+                shutil.copy(SAMPLES / name, project / name)
+            (project / "Site-notes.txt").write_text("The kitchen colour was discussed.", encoding="utf-8")
+            dest, d = run(project, "schedule health", "2026-04-06", "Harbour Row", root / "one")
+            self.assertIn("schedule-health", {f["skill"] for f in d["findings"]})
+            book = openpyxl.load_workbook(dest / "ICPP-Review.xlsx")
+            self.assertFalse({"Roles", "Skills", "Guidance", "Marks"} & set(book.sheetnames))
+            self.assertEqual({r[0].value for r in book["Sources"].iter_rows(min_row=6, min_col=2)}, {"Schedule-baseline.xer", "Schedule-update.xer"} | {g["file"] for g in d["gaps"]})
+            self.assertIn("Schedule review score", {c.value for c in book["Overview"]["B"]})
+            cost, d = run(DEMO, "cost", "2026-06-15", "Cedar Quay Clinic", root / "cost")
+            self.assertEqual(openpyxl.load_workbook(cost / "ICPP-Review.xlsx").sheetnames, ["Overview", "Findings", "Network", "Evidence", "Sources", "Run"])
+            self.assertFalse((cost / "ICPP-Markups.pdf").exists())
+            self.assertIn("Search", openpyxl.load_workbook(run(DEMO, "RFI-17", "2026-06-15", "Cedar Quay Clinic", root / "rfi")[0] / "ICPP-Review.xlsx").sheetnames)
+            shutil.copy(dest / "Schedule-Health.xlsx", project / "Schedule-Health.xlsx")
+            again, d = run(project, "schedule", "2026-04-06", "Harbour Row", root / "two")
+            self.assertTrue(verify(again, project))
+            self.assertFalse([g for g in d["gaps"] if "Schedule-Health" in g["file"]])
 
 
 class RateTests(unittest.TestCase):
@@ -148,7 +306,7 @@ class StudioTests(unittest.TestCase):
         self.assertFalse(any(g["file"] == "rate-review" for g in d["gaps"]))
 
     def test_plugin_copies_run_alone(self):
-        for script, sample in (("icpp-controls/programme.py", "Schedule-update.xer"), ("icpp-commercial/rates.py", "Rates-sample.csv")):
+        for script, sample in (("icpp-controls/programme.py", "Schedule-update.xer"), ("icpp-controls/health.py", "Schedule-update.xer"), ("icpp-commercial/rates.py", "Rates-sample.csv")):
             out = subprocess.check_output([sys.executable, "-B", str(ROOT / "plugins" / script), str(SAMPLES / sample)], text=True, encoding="utf-8")
             self.assertIn("meaning", json.loads(out))
 

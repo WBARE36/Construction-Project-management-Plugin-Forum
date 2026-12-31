@@ -21,6 +21,13 @@ Use the supplied project evidence. Relevant records include Quantity takeoff, Es
 
 Read [unit rate build-up](references/rate-build-up.md) and [units and production drivers](references/units-and-drivers.md). For a rate file run `python ../../rates.py "rates.csv"` from this skill folder. Use only cost data that the user may use.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 5.1 Can the planned crews and plant achieve the durations?
+- 5.2 Do durations agree with quantity divided by expected output?
+
 ## Deliverable
 
 Itemised rate build-up, variance against quoted rate, source dates and sensitivities.

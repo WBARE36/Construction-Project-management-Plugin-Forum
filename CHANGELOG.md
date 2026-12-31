@@ -1,5 +1,12 @@
 # Releases
 
+## 0.6.0
+
+- DCMA 14-point schedule health check for Primavera P6 files, with the formula and limit behind each point.
+- Schedule review rubric with 63 questions in 8 weighted areas. The score updates in Excel as a reviewer answers.
+- Matching schedule questions in the procurement, cost, submittal, commissioning and scope workflows.
+- Excel reports built for the request. Only the sheets and records in use are included.
+
 ## 0.5.0
 
 - Primavera P6 schedule review, with WBS names, driving chain, quality checks and comparison of two versions.

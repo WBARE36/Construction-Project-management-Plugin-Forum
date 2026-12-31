@@ -20,6 +20,13 @@ Use the supplied project evidence. Relevant records include Time-phased cash for
 3. Show uncertified work, unpaid certificates, retentions and forecast payments separately by expected date.
 4. Highlight gaps between billing and funding.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 8.4 Is cost assigned and reconciled to the approved budget?
+- 8.5 Do activities carry the weights used to report progress?
+
 ## Deliverable
 
 Period cash bridge with assumptions, low point and amounts awaiting confirmation.

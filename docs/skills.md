@@ -59,6 +59,7 @@
 | icpp-controls | [weekly-review](../plugins/icpp-controls/skills/weekly-review/SKILL.md) | Prepare a weekly construction report from field records and commitments. |
 | icpp-controls | [risk-review](../plugins/icpp-controls/skills/risk-review/SKILL.md) | Update a project risk and opportunity register using current evidence. |
 | icpp-controls | [critical-path](../plugins/icpp-controls/skills/critical-path/SKILL.md) | Compute a remaining-work critical path and float for a simple finish-to-start network. |
+| icpp-controls | [schedule-health](../plugins/icpp-controls/skills/schedule-health/SKILL.md) | Check a Primavera P6 schedule against the DCMA 14 points and score its quality with a review rubric. |
 | icpp-controls | [monthly-review](../plugins/icpp-controls/skills/monthly-review/SKILL.md) | Compile an owner’s monthly review across programme, costs, risk and assurance. |
 | icpp-controls | [report-export](../plugins/icpp-controls/skills/report-export/SKILL.md) | Prepare a controlled reporting pack in requested document or spreadsheet formats. |
 | icpp-field | [daily-log](../plugins/icpp-field/skills/daily-log/SKILL.md) | Turn shift notes and photo references into a factual construction diary. |

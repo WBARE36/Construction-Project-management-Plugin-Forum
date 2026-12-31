@@ -1,7 +1,7 @@
 {
   "name": "icpp-commercial",
   "displayName": "Construction Cost Control and Quantity Surveying",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Construction cost control: estimates, BOQ and rate reviews, bid tabs, payment applications, change orders and forecasts.",
   "author": {
     "name": "Wahid Billah",
@@ -22,7 +22,7 @@
     "standards-based",
     "ai-in-construction"
   ],
-  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-84-workflows",
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugins#six-plugins-85-workflows",
   "repository": "https://github.com/WBARE36/Construction-Project-management-Plugins",
   "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugins/blob/main/COLLABORATE.md"
 }

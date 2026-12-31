@@ -7,34 +7,6 @@ from textwrap import wrap
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile, ZIP_DEFLATED
 
-import csv
-
-if __package__ == "studio":
-    from .routes import SKILLS, ROLES, AUTO
-else:
-    from .standalone import catalog, ROLES, AUTO
-    SKILLS = catalog()
-
-
-def guidance(d):
-    root = Path(__file__).resolve().parent
-    def read(filename):
-        with (root/filename).open(encoding="utf-8",newline="") as f:
-            return list(csv.DictReader(f))
-    records = {key for skill in d["route"]["skills"] if skill in SKILLS
-               for key in SKILLS[skill]["records"].split()}
-    rows = []
-    if __package__ == "studio":
-        refs = {s["id"]:s for s in read("../docs/sources.csv")}
-        for doc in read("../templates/records.csv"):
-            if doc["id"] in records:
-                for k in doc["source_ids"].split():
-                    rows.append({**doc, **refs[k], "docid":doc["id"]})
-    else:
-        rows = [r for r in read("guidance.csv") if r["docid"] in records]
-    return [[r["docid"],r["record"],r["review"],r["id"],r["title"],r["access"],
-             Jump("Open reference",r["url"])] for r in rows]
-
 X = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 ET.register_namespace("x", X[1:-1])
 ET.register_namespace("r", "http://schemas.openxmlformats.org/officeDocument/2006/relationships")
@@ -56,18 +28,41 @@ def excerpt(text, n=720):
     return text if len(text) <= n else text[:n-28]+" [full text in review.json]"
 
 
+# The template order. Roles, Skills and Guidance describe ICPP itself, so no report carries them.
+TABS = ("Overview", "Findings", "Marks", "Search", "Network", "Evidence", "Sources", "Gaps", "Roles", "Skills", "Guidance", "Run")
+ALWAYS = {"Overview", "Findings", "Evidence", "Sources", "Run"}
+
+
+def relevant(d):
+    """Keep the records this request used. The full index stays in review.json."""
+    route = d["route"]
+    asked = not route["skills"] or route.get("matched") or len(route["request"].split()) > 3
+    hits = d["hits"] if asked else []
+    nodes = {r["node"] for r in d["findings"]}
+    edges = [r for r in d["edges"] if r["start"] in nodes or r["end"] in nodes]
+    used = {r["eid"] for part in (d["findings"], hits, d["marks"], edges) for r in part}
+    used.update(eid for r in d["reviews"].values() for eid in r["sources"])
+    evidence = [e for e in d["evidence"] if e["eid"] in used]
+    files = {e["file"] for e in evidence} | {g["file"] for g in d["gaps"]} | set(d.get("used", []))
+    return evidence, edges, hits, {f: sha for f, sha in d["files"].items() if f in files}
+
+
 def tables(d):
-    byid = {e["eid"]: e for e in d["evidence"]}
+    """Return the rows for each sheet. A sheet without rows for this request is left out."""
+    evidence, edges, hits, files = relevant(d)
+    byid = {e["eid"]: e for e in evidence}
+    line = {eid: i for i, eid in enumerate(byid, 6)}
+    shown = ALWAYS | {name for name, part in (("Marks", d["marks"]), ("Search", hits), ("Network", edges), ("Gaps", d["gaps"])) if part}
     def anchor(eid):
-        return Jump(eid, "Evidence!B"+str(5+int(eid[1:])))
+        return Jump(eid, "Evidence!B"+str(line[eid]))
     def jump(tab):
-        return Jump(tab, tab+"!B5")
+        return Jump(tab, tab+"!B5") if tab in shown else ""
 
     route = d["route"]
     findings = sorted(d["findings"], key=lambda r: ["Verify", "Review", "Zero float", "Info"].index(r["status"]))
     summary = [
         ["Project", d["project"], "Draft for human review as of " + d["day"], jump("Run")],
-        ["Request", route["request"], ", ".join(route["skills"]) or "Search only. Confirm a workflow for analysis.", jump("Skills")],
+        ["Request", route["request"], ", ".join(route["skills"]) or "Search only. Confirm a workflow for analysis.", jump("Findings")],
     ]
     if findings:
         n = len(findings)+5
@@ -83,14 +78,17 @@ def tables(d):
         summary.append([r["label"],r["metric"],note,anchor(r["sources"][0])])
     if d["pages"]:
         summary.append(["Visual anchors",len(d["marks"]), "Open ICPP-Markups.pdf and match each ID. A sign cannot confirm actual conditions.", jump("Marks")])
+    for name, value, text in d.get("extra", []):
+        summary.append([name, value, text, ""])
+    if hits:
+        summary.append(["Relevant passages",len(hits), "Rank reflects relevance to this request. Verify each excerpt against the source.", jump("Search")])
+    if edges:
+        summary.append(["Relationships", len(edges), "Links describe records. They cannot establish cause or entitlement.", jump("Network")])
     summary.extend([
-        ["Relevant passages",len(d["hits"]), "Rank reflects relevance to this request. Verify each excerpt against the source.", jump("Search")],
-        ["Relationships", len(d["edges"]), "Links describe records. They cannot establish cause or entitlement.", jump("Network")],
-        ["Source files", len(d["files"]), "Match each reference to the original file and its SHA-256 fingerprint.", jump("Sources")],
+        ["Source files", f"{len(files)} used of {len(d['files'])} read", "Match each reference to the original file and its SHA-256 fingerprint. Every file read is listed in the review data.", jump("Sources")],
         ["Confidence","0 to 3","0 unresolved, 1 provisional, 2 conditional or interpreted, 3 direct check. See each reason in Findings.",jump("Run")],
         ["Assumptions",sum(r["assumption"]!="None used" for r in findings),"Number of rows using an assumption. Check the consequence and required evidence.",jump("Findings")],
-        ["Reference material","Background only","Review prompts and reference links are separate from the supplied project evidence.",jump("Guidance")],
-        ["Responsibility","Human review","Confirm the source, decision authority and site conditions before taking action.",jump("Roles")],
+        ["Responsibility","Human review","Confirm the source, decision authority and site conditions before taking action.",""],
     ])
     yield summary
     yield [[r["id"],r["status"],r["node"],excerpt(r["detail"],360),r["confidence"],r["reason"],anchor(r["eid"]),
@@ -99,27 +97,23 @@ def tables(d):
            for r in findings]
     yield [[m["id"],m["pdf_page"],anchor(m["eid"]),excerpt(m["label"],250),m["note"],m["method"],
             m["score"],", ".join(f"{x*100:.2f}" for x in m["box"]),m["confidence"],m["reason"]] for m in d["marks"]]
-    yield [[anchor(r["eid"]),r["node"],r["quote"],r["why"],r["score"]] for r in d["hits"]]
+    yield [[anchor(r["eid"]),r["node"],r["quote"],r["why"],r["score"]] for r in hits]
     yield [[r["start"],r["relation"],r["end"],anchor(r["eid"]),byid[r["eid"]]["file"],byid[r["eid"]]["place"]]
-           for r in d["edges"]]
+           for r in edges]
     counts = Counter(e["file"] for e in byid.values())
-    source = {f: i for i,f in enumerate(d["files"],6)}
+    source = {f: i for i,f in enumerate(files,6)}
     yield [[e["eid"],e["node"],Jump(e["file"],"Sources!B"+str(source[e["file"]])),e["place"],excerpt(e["text"])] for e in byid.values()]
-    yield [[f, counts[f], sha] for f, sha in d["files"].items()]
-    yield [[r["file"],r["message"],r["confidence"],r["reason"],r["action"],""] for r in d["gaps"]] or [["No gaps logged","Limited to the supplied inputs and checks in this run.","","","",""]]
-    yield [[k.title(), sum(s["plugin"]=="icpp-"+k for s in SKILLS.values()) or "Shared",
-            "In scope" if k in route["roles"] else "Available",v] for k,v in ROLES.items()]
-    yield [[k,r["plugin"][5:].title(),r["description"],
-            ("Local + guided" if k in AUTO else "Guided"),r["records"]] for k,r in SKILLS.items()]
-    yield guidance(d)
+    yield [[f, counts[f], sha] for f, sha in files.items()]
+    yield [[r["file"],r["message"],r["confidence"],r["reason"],r["action"],""] for r in d["gaps"]]
+    yield from ([], [], [])
     yield [
         ["Format",d["standard"],"Confidence measures the available support for each finding. Scores are ordinal and are independent of hazard severity."],
         ["Scale","0 / 1 / 2 / 3","0 unresolved. 1 cue or assumption. 2 conditional or cited. 3 register check. Read Basis before acting."],
         ["Run ID",d["run"],"Use the same ID in the PDF. IDs starting with @ represent source passages."],
         ["Software",d["product"]+" "+d["version"],"ICPP maintained by "+d["maintainer"]+". This record carries no professional signature."],
         ["Method","Local processing","Python checks and evidence retrieval. Any model suggestions are labelled for human review."],
-        ["Search",d["model"],"Evidence search is separate from confidence. Background material is listed in Guidance."],
-        ["Evidence",len(byid),"CSV records include the header as record 1. Use the original record to confirm context."],
+        ["Search",d["model"],"Evidence search is separate from confidence."],
+        ["Evidence",f"{len(byid)} of {len(d['evidence'])} records","Records used by this request. CSV records include the header as record 1. Use the original record to confirm context."],
         ["Visual scale","Left, top, right, bottom","Percentages from the top left after image orientation. OCR scores range from 0 to 100 and refer only to text."],
         ["Safety","Unverified","Follow the site emergency plan immediately for urgent concerns. Never wait for this report."],
         ["Source checks","verify.py","Keep the original output unchanged. Enter reviewer notes in a separate working copy."],
@@ -190,11 +184,39 @@ def populate(data, records, number, run):
     return xml(root), xml(rels) if len(rels) else None
 
 
+def trim(data, gone):
+    """Remove unused sheets from the workbook index and renumber the print titles."""
+    root = ET.fromstring(data)
+    index = root.find(X+"sheets")
+    kept = [n for n in range(len(index)) if n+1 not in gone]
+    for sheet in [s for n, s in enumerate(index, 1) if n in gone]:
+        index.remove(sheet)
+    names = root.find(X+"definedNames")
+    for item in list(names):
+        place = int(item.get("localSheetId"))
+        if place in kept:
+            item.set("localSheetId", str(kept.index(place)))
+        else:
+            names.remove(item)
+    if not len(names):
+        root.remove(names)
+    return xml(root)
+
+
 def write_report(d, path):
     with ZipFile(Path(__file__).with_name("report.xlsx")) as template, ZipFile(path,"x",ZIP_DEFLATED) as out:
         sheets = list(tables(d))
+        gone = {n for n, name in enumerate(TABS, 1) if not sheets[n-1] and name not in ALWAYS}
+        paths = {f"xl/worksheets/sheet{n}.xml" for n in gone}
         for name in template.namelist():
+            if name in paths:
+                continue
             data = template.read(name)
+            if name == "xl/workbook.xml":
+                data = trim(data, gone)
+            if name in ("xl/_rels/workbook.xml.rels", "[Content_Types].xml"):
+                for path_ in paths:
+                    data = re.sub(rb'<(?:Relationship|Override)\b[^>]*"/' + re.escape(path_).encode() + rb'"[^>]*/>', b"", data)
             m = re.fullmatch(r"xl/worksheets/sheet(\d+).xml", name)
             if m:
                 number = int(m[1])

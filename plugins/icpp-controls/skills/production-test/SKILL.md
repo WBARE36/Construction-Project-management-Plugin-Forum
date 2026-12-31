@@ -21,6 +21,15 @@ Use the supplied project evidence. Relevant records include Resource histograms,
 
 Read [productivity and duration](references/productivity.md) for the four steps, output questions and limits on extra crews.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 5.1 Can the planned crews and plant achieve the durations?
+- 5.2 Do durations agree with quantity divided by expected output?
+- 8.2 Is the assigned level available and reasonable?
+- 8.3 Were the resource histograms reviewed for peaks?
+
 ## Deliverable
 
 Base and downside shifts, labour demand, constraints, evidence gaps and field validation task.

@@ -21,6 +21,15 @@ Use the supplied project evidence. Relevant records include Scope statement, Wor
 
 Read [scope and interface matrix](references/interfaces.md) for interfaces that are often missed and the five verbs to allocate.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 1.2 Does every part of the contract scope have a place in the WBS?
+- 1.4 Does each part sit under the right parent?
+- 1.6 Does the WBS match the way the work will be let and built?
+- 2.7 Do the activities describe the real scope, with nothing missing or invented?
+
 ## Deliverable
 
 Boundary matrix by trade, unresolved gaps, proposed clarification and acceptance test.

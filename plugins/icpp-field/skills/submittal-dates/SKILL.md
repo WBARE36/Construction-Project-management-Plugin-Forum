@@ -22,6 +22,15 @@ Use the supplied project evidence. Relevant records include Long-lead register, 
 
 Read [working back from the required date](references/approval-timeline.md) to calculate the latest start of each step.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 6.1 Are material submittals scheduled?
+- 6.2 Are shop drawings scheduled?
+- 6.8 Do approval steps show review, comment and resubmission time?
+- 6.9 Do approvals and deliveries arrive before the site needs them?
+
 ## Deliverable
 
 Submittal ID, required date, calculated latest submission, actual status, owner and risk to procurement.

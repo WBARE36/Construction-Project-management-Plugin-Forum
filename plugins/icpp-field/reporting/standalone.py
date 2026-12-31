@@ -1,17 +1,6 @@
 """Excel adapter for a single register check."""
-import csv
 from hashlib import sha256
-from pathlib import Path
 from .standard import CHECKS, VERSION, report_tools
-
-ROOT = Path(__file__).resolve().parent
-AUTO = set(CHECKS)
-ROLES = {role: reason for role, reason, _ in CHECKS.values()}
-
-
-def catalog():
-    with (ROOT/"workflows.csv").open(encoding="utf-8",newline="") as source:
-        return {r["skill"]: r for r in csv.DictReader(source)}
 
 
 def export(path, source, skill, day, rows, result):
@@ -24,7 +13,7 @@ def export(path, source, skill, day, rows, result):
     result["sources"] = list(byid.values())
     findings = [x["finding"] for x in result["items"]]
     data = dict(run=sha256((signature+skill+day).encode()).hexdigest()[:16],
-                product="org.wbare36.icpp",version="0.5.0",standard=VERSION,maintainer="Wahid Billah",
+                product="org.wbare36.icpp",version="0.6.0",standard=VERSION,maintainer="Wahid Billah",
                 project=source.stem,day=day,files={source.name:signature},draft=True,role=role,
                 route=dict(request=skill,skills=[skill],roles=[role]),reviews={role:result},
                 evidence=evidence,findings=findings,hits=[],pages=0,gaps=[],marks=[],edges=[],

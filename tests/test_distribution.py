@@ -62,7 +62,7 @@ class DistributionTests(unittest.TestCase):
                     self.assertEqual(alt["interface"], ui)
 
     def test_skill_files(self):
-        self.assertEqual(len(self.names), 84)
+        self.assertEqual(len(self.names), 85)
         self.assertEqual(len(self.names), len(self.skills))
         self.assertEqual(self.names, {r["skill"] for r in self.workflows})
         for file in self.skills:
@@ -150,7 +150,7 @@ if __name__ == "__main__":
 class StandardsAndMapTests(unittest.TestCase):
     def test_every_skill_has_standards_gate(self):
         skills = list((ROOT / "plugins").glob("*/skills/*/SKILL.md"))
-        self.assertEqual(len(skills), 84)
+        self.assertEqual(len(skills), 85)
         for path in skills:
             text = path.read_text(encoding="utf-8")
             self.assertIn("## Standards", text, path)
@@ -176,7 +176,7 @@ class StandardsAndMapTests(unittest.TestCase):
         sys.path.insert(0, str(ROOT / "tools"))
         import workflow_map
         stages, items = workflow_map.build()
-        self.assertEqual(len({i["skill"] for i in items}), 84)
+        self.assertEqual(len({i["skill"] for i in items}), 85)
         self.assertTrue(all(i["stages"] for i in items))
         self.assertEqual((ROOT / "docs/WORKFLOWS.md").read_text(encoding="utf-8"), workflow_map.markdown(stages, items))
         self.assertEqual((ROOT / "docs/site/workflow-breakdown.svg").read_text(encoding="utf-8"), workflow_map.figure(items))

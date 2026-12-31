@@ -1,6 +1,6 @@
 # Intelligent Construction Project Plugins (ICPP)
 
-> General-purpose construction project management tools by Wahid Billah. Studio combines six plugin families and 84 skills for draft project reviews.
+> General-purpose construction project management tools by Wahid Billah. Studio combines six plugin families and 85 skills for draft project reviews.
 
 - [Project site](https://github.com/WBARE36/Construction-Project-management-Plugins)
 - [Source and licensing](https://github.com/WBARE36/Construction-Project-management-Plugins)

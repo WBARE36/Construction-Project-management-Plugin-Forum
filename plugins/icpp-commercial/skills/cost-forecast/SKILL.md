@@ -30,6 +30,14 @@ python scripts/check.py examples/costs.csv --as-of 2026-06-15
 
 Use the JSON to identify exceptions. If the schema differs, propose a column map and flag missing inputs. Never report a script result for a manual check.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 8.4 Is cost assigned and reconciled to the approved budget?
+- 8.5 Do activities carry the weights used to report progress?
+- 8.6 Is the rule for measuring progress written and agreed?
+
 ## Deliverable
 
 Package bridge, total forecast, forecast minus budget, excluded pending amount and scenario total.

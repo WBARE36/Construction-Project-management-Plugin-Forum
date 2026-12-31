@@ -20,7 +20,7 @@ Use the supplied project evidence. Relevant records include Work breakdown dicti
 3. Run a forward pass from the review date, then a backward pass from the latest finish.
 4. Identify all zero-float tasks and test a one-day slip.
 
-Read [schedule quality review](references/schedule-quality.md) for a full schedule. For a Primavera P6 file run `python ../../programme.py "schedule.xer"` from this skill folder. It names each WBS part, traces the driving chain and checks logic, dates, calendars and status.
+For the DCMA 14 points or a quality score, use schedule-health. Read [schedule quality review](references/schedule-quality.md) for a full schedule. For a Primavera P6 file run `python ../../programme.py "schedule.xer"` from this skill folder. It names each WBS part, traces the driving chain and checks logic, dates, calendars and status.
 
 ## Local check
 
@@ -31,6 +31,17 @@ python scripts/check.py examples/activities.csv --as-of 2026-06-15
 ```
 
 Use the JSON to identify exceptions. If the schema differs, propose a column map and flag missing inputs. Never report a script result for a manual check.
+
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 4.1 Does one unbroken path run from the data date to completion?
+- 4.2 Is that path made of real work, not support tasks or date limits?
+- 4.3 Was the longest path checked as well as total float?
+- 4.5 Are the paths close to critical listed and watched?
+- 4.6 Do float values make sense for the work they belong to?
+- 4.9 Is the path driven by work and not by imposed dates?
 
 ## Deliverable
 

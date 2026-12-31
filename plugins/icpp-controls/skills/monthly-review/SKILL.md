@@ -20,6 +20,15 @@ Use the supplied project evidence. Relevant records include Baseline approval re
 3. Link schedule changes to evidence.
 4. Escalate missing safety, quality, commercial and handover information with the responsible lead.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 1.5 Can the required reports be produced from the WBS as it stands?
+- 4.5 Are the paths close to critical listed and watched?
+- 8.4 Is cost assigned and reconciled to the approved budget?
+- 8.5 Do activities carry the weights used to report progress?
+
 ## Deliverable
 
 Executive summary, milestone trend, cost bridge, exceptions by owner and decisions with dates.

@@ -46,6 +46,7 @@ Use this guide from the first feasibility question to the day the site team take
 | How many crews and days? | [production-test](../plugins/icpp-controls/skills/production-test/SKILL.md) | [Productivity and duration](../plugins/icpp-controls/skills/production-test/references/productivity.md) |
 | Is there a better way to meet the need? | [value-options](../plugins/icpp-lead/skills/value-options/SKILL.md) | Function, life-cycle cost and risk |
 | Is the sequence realistic? | [sequence-options](../plugins/icpp-controls/skills/sequence-options/SKILL.md) | [Building a baseline](../plugins/icpp-controls/skills/sequence-options/references/building-a-schedule.md) |
+| Does the baseline pass the DCMA 14 points? | [schedule-health](../plugins/icpp-controls/skills/schedule-health/SKILL.md) | [Schedule review rubric](../plugins/icpp-controls/skills/schedule-health/references/schedule-rubric.md) |
 | Is the baseline sound? | [critical-path](../plugins/icpp-controls/skills/critical-path/SKILL.md) | [Schedule quality review](../plugins/icpp-controls/skills/critical-path/references/schedule-quality.md) |
 
 ## 5. Tender and levelling

@@ -34,6 +34,7 @@ def build_studio(dest):
     add("studio/clauses.py","clauses.py")
     add("studio/rates.py","rates.py")
     add("studio/programme.py","programme.py")
+    add("studio/health.py","health.py")
     for path in ("LICENSE","OUTPUT.md","STANDARDS.md","TRADES.md","PRIVACY.md","GLOSSARY.md","NOTICE.md","AGENTS.md","CLAUDE.md","GEMINI.md",
                  "start.py","review.py","brief.py","icpp.py","verify.py","requirements.txt",
                  "Install-Codex.cmd","Install-Codex.command","Run-ICPP.cmd","Run-ICPP.command","studio/report.xlsx","studio/view.html","assets/report.css",
@@ -55,7 +56,7 @@ def build_studio(dest):
         for pattern in PATTERNS:
             for f in folder.glob(pattern):
                 add(f,f.relative_to(folder).as_posix())
-    if sum(n.endswith("/SKILL.md") for n in blobs)!=84:
+    if sum(n.endswith("/SKILL.md") for n in blobs)!=85:
         raise ValueError("Check the skill catalogue.")
     guide = blobs["AGENTS.md"].decode().replace("plugins/<plugin>/skills/","skills/")
     guide = guide.replace("python review.py", "python start.py")
@@ -82,7 +83,7 @@ Do the file preparation, execution and validation yourself. Return the artifacts
     quick=(ROOT/"docs/install.md").read_text("utf-8").split("## Individual plugins")[0]
     quick=quick.replace("[ICPP-Studio.zip](ICPP-Studio.zip)", "ICPP-Studio.zip").replace("[ICPP-ChatGPT-Plugin.zip](ICPP-ChatGPT-Plugin.zip)", "ICPP-ChatGPT-Plugin.zip").replace("[ICPP-Claude-Plugin.zip](ICPP-Claude-Plugin.zip)", "ICPP-Claude-Plugin.zip").replace("(studio.md)", "(docs/studio.md)")
     blobs["README.md"]=quick.encode()+blobs["docs/studio.md"]
-    desc="Construction project management in one plugin: 84 standards-based workflows for safety, drawings, RFIs, cost, schedule and handover. Attach records, confirm your codes and standards, get draft Excel and marked copies."
+    desc="Construction project management in one plugin: 85 standards-based workflows for safety, drawings, RFIs, cost, schedule and handover. Attach records, confirm your codes and standards, get draft Excel and marked copies."
     for name in ("plugin.json",".codex-plugin/plugin.json",".claude-plugin/plugin.json"):
         obj=json.loads((lead/name).read_text("utf-8"))
         obj.update(name="icpp-studio",description=desc,keywords=["construction","construction-project-management","icpp","safety","rfi","drawing-review","excel","csi-masterformat","cost-estimating","scheduling"])
@@ -91,7 +92,7 @@ Do the file preparation, execution and validation yourself. Return the artifacts
             ui.update(displayName="ICPP Studio",shortDescription="Construction project review",
                       longDescription=desc+" General-purpose plugin by Wahid Billah. Contact the maintainer for custom workflows.",
                       defaultPrompt=["Run the full Cedar Quay demo.","Safety","Check my drawing revisions."],
-                      capabilities=["Runs 84 construction project management workflows from one install",
+                      capabilities=["Runs 85 construction project management workflows from one install",
                                     "Asks for the governing codes and standards before every review",
                                     "Reads CSV, Excel, Word, PDF and image records with local Python",
                                     "Ranks open items by their impact on the critical path",

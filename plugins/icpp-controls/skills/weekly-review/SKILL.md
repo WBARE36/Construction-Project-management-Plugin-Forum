@@ -21,6 +21,14 @@ Use the supplied project evidence. Relevant records include Weekly work plan, Da
 4. Report additional work separately.
 5. Summarise constraints and priorities.
 
+## Schedule questions
+
+Answer these when the task has a schedule. Give each a level: Met, Partly, Not met or Not applicable, with its evidence. Leave it blank when nobody has checked it. The numbers match the schedule-health rubric.
+
+- 2.4 Can progress on each activity be measured on site?
+- 8.5 Do activities carry the weights used to report progress?
+- 8.6 Is the rule for measuring progress written and agreed?
+
 ## Deliverable
 
 Weekly narrative, completion ratio and denominator, missed commitments, causes, next actions and evidence links.

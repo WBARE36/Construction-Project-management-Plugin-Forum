@@ -46,4 +46,4 @@ Open `review.html` to see all six checks together. The demo runs locally and use
 
 Use a copy of one register. Follow the [column guide](docs/inputs.md), give a reporting date and use a project folder outside any public repository. Remove sensitive details and confirm your organisation permits the selected AI host. Review every flagged item against the original before taking action.
 
-[Pick another plugin](README.md#six-plugins-84-workflows) · [Find a blank register](templates/README.md) · [Ask about a custom plugin](COLLABORATE.md)
+[Pick another plugin](README.md#six-plugins-85-workflows) · [Find a blank register](templates/README.md) · [Ask about a custom plugin](COLLABORATE.md)
