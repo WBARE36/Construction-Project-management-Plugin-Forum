@@ -3,14 +3,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Compare a construction cost forecast with budget | ICPP</title>
-<meta name="description" content="Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR.">
+<meta name="description" content="Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR and USD.">
 <meta name="author" content="Wahid Billah">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://wbare36.github.io/Construction-Project-management-Plugins/construction-cost-forecast.html">
 <meta property="og:site_name" content="ICPP">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Compare a construction cost forecast with budget | ICPP">
-<meta property="og:description" content="Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR.">
+<meta property="og:description" content="Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR and USD.">
 <meta property="og:url" content="https://wbare36.github.io/Construction-Project-management-Plugins/construction-cost-forecast.html">
 <meta property="og:image" content="https://raw.githubusercontent.com/WBARE36/Construction-Project-management-Plugins/main/assets/social.png">
 <meta property="og:image:alt" content="ICPP construction project management plugins with an isometric concrete frame">
@@ -20,7 +20,7 @@
   "@type": "TechArticle",
   "headline": "Compare a construction cost forecast with budget",
   "url": "https://wbare36.github.io/Construction-Project-management-Plugins/construction-cost-forecast.html",
-  "description": "Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR.",
+  "description": "Reconcile an approved construction budget with a forecast at completion. Keep pending changes separate and reproduce a two-package example in SAR and USD.",
   "author": {
     "@type": "Person",
     "name": "Wahid Billah",
@@ -47,16 +47,16 @@
 <nav aria-label="Main"><a href="index.html" class="brand"><img src="site/icon.png" alt="">ICPP</a>
 <a href="index.html#guides">Examples</a><a href="index.html#plugins">Plugins</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugins">GitHub</a></nav>
 <div class="guide-head"><div class="tag">Commercial review &nbsp;/&nbsp; Worked example</div>
-<h1>Compare a construction cost forecast with budget</h1><p>The approved budget is SAR 500,000. The forecast is SAR 515,000. If the pending mechanical change is added in full, the separate scenario rises to SAR 523,000.</p></div></div></header>
+<h1>Compare a construction cost forecast with budget</h1><p>The approved budget is SAR 500,000 (USD 133,333). The forecast is SAR 515,000 (USD 137,333). If the pending mechanical change is added in full, the separate scenario rises to SAR 523,000 (USD 139,467).</p></div></div></header>
 <main class="wrap">
 <section class="lesson"><p class="byline">Wahid Billah &nbsp;·&nbsp; Cedar Quay Clinic &nbsp;·&nbsp; Fictional data</p>
-<h2>What can the team report today?</h2><p>For each package, add approved changes to the original budget. Separately, add costs incurred to the estimated cost of the remaining work. All values below are Saudi riyals.</p>
+<h2>What can the team report today?</h2><p>For each package, add approved changes to the original budget. Separately, add costs incurred to the estimated cost of the remaining work. The first figure in each cell is Saudi riyals. The second line is US dollars at the official fixed rate of 3.75 riyals.</p>
 <div class="tablebox"><table><thead><tr><th>Package</th><th>Approved budget</th><th>Forecast at completion</th><th>Variance</th></tr></thead><tbody>
-<tr><td>C-10 fit-out</td><td>280,000 + 20,000</td><td>120,000 + 175,000</td><td>−5,000</td></tr>
-<tr><td>C-20 mechanical</td><td>190,000 + 10,000</td><td>60,000 + 160,000</td><td>+20,000</td></tr>
-<tr><td>Total</td><td>500,000</td><td>515,000</td><td>+15,000</td></tr>
+<tr><td>C-10 fit-out</td><td>280,000 + 20,000<br>USD 80,000</td><td>120,000 + 175,000<br>USD 78,667</td><td>−5,000<br>USD −1,333</td></tr>
+<tr><td>C-20 mechanical</td><td>190,000 + 10,000<br>USD 53,333</td><td>60,000 + 160,000<br>USD 58,667</td><td>+20,000<br>USD +5,333</td></tr>
+<tr><td>Total</td><td>500,000<br>USD 133,333</td><td>515,000<br>USD 137,333</td><td>+15,000<br>USD +4,000</td></tr>
 </tbody></table></div>
-<h2>How should a pending change appear?</h2><p>The mechanical package includes SAR 8,000 of pending exposure outside remaining cost. Show it as an additional scenario. Before presenting SAR 523,000 to the owner, ask the quantity surveyor to verify that the remaining cost does not already include that change.</p><p>Try setting the pending amount to zero in a copy. The variance should stay at SAR 15,000, and both scenarios should now show SAR 515,000. This comparison does not authorise a payment or change.</p>
+<h2>How should a pending change appear?</h2><p>The mechanical package includes SAR 8,000 (USD 2,133) of pending exposure outside remaining cost. Show it as an additional scenario. Before presenting SAR 523,000 (USD 139,467) to the owner, ask the quantity surveyor to verify that the remaining cost does not already include that change.</p><p>Try setting the pending amount to zero in a copy. The variance should stay at SAR 15,000 (USD 4,000), and both scenarios should now show SAR 515,000 (USD 137,333). This comparison does not authorise a payment or change.</p>
 <h2>Reproduce the result</h2>
 <p>Use Python 3.10 or newer. From the root of the <a href="https://github.com/WBARE36/Construction-Project-management-Plugins">ICPP repository</a>, run this command to review only the commercial register.</p>
 <pre><code>python icpp.py report examples/cedar-quay --only commercial --as-of 2026-06-15</code></pre>

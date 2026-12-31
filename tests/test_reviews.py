@@ -26,6 +26,12 @@ class ReviewTests(unittest.TestCase):
         (self.tmp / filename).write_text(header + "\n" + content, encoding="utf-8-sig")
         return pf.review(self.tmp, on, "Fixture", name)["reviews"][name]
 
+    def test_dollar_equivalent_only_at_fixed_rate(self):
+        riyal = self.custom("commercial", "A,Q,X,SAR,100,0,0,475,37.50")
+        self.assertEqual(riyal["metric"], "SAR +375.00 (USD +100.00)")
+        self.assertIn("pending 37.50 (USD 10.00)", riyal["items"][0]["detail"])
+        self.assertNotIn("USD", self.custom("commercial", "A,Q,X,EUR,100,0,0,475,0")["metric"])
+
     def test_case(self):
         self.assertEqual(list(self.sample), list(pf.PLUGINS))
         self.assertEqual(sum(v["count"] for v in self.sample.values()), 22)

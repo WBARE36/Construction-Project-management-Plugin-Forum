@@ -18,7 +18,7 @@ The [Markdown snapshot](report.md) and [HTML snapshot](report.html) are checked 
 
 1. DEC-04 in [decisions.csv](cedar-quay/decisions.csv) is due on 12 June. Ask the client PM who can decide the revised ceiling zone. Check the current drawing issue with the MEP lead.
 2. [drawings.csv](cedar-quay/drawings.csv) shows C03 against C04. The [field register](cedar-quay/field.csv) shows an unanswered beam and duct query. The proximity suggests a coordination question. It does not prove a causal link.
-3. The [cost register](cedar-quay/costs.csv) forecasts SAR 295,000 for fit-out and SAR 220,000 for mechanical. Together that is SAR 515,000. The approved total is SAR 500,000. Add the SAR 8,000 only for the pending scenario.
+3. The [cost register](cedar-quay/costs.csv) forecasts SAR 295,000 (USD 78,667) for fit-out and SAR 220,000 (USD 58,667) for mechanical. Together that is SAR 515,000 (USD 137,333). The approved total is SAR 500,000 (USD 133,333). Add the SAR 8,000 (USD 2,133) only for the pending scenario.
 4. [The schedule](cedar-quay/activities.csv) runs A10 → A20 → A40 → A50. A30 can slip three days without changing the model finish. The model does not assign a cost or a delay claim.
 5. Ask for evidence on NCR-03 and HO-03. A submitted functional test in [handover.csv](cedar-quay/handover.csv) still needs acceptance.
 

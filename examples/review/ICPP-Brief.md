@@ -10,7 +10,7 @@
 | 2 | M-204 | Review | Corridor C. site C03 vs authorised C04. Reaches critical activity A20, A40, A50. Chain: M-204 > RFI-17 > A20 > A40 > A50 | MEP lead | E0004, E0012, E0013, E0023, E0025 |
 | 3 | RFI-17 | Review | Beam and duct conflict. late / due 2026-06-13. Reaches critical activity A20, A40, A50. Chain: RFI-17 > A20 > A40 > A50 | MEP lead | E0012, E0013, E0014, E0025 |
 | 4 | HO-02 | Review | Air handling / Functional test. submitted. Reaches critical activity A40, A50. Chain: HO-02 > A40 > A50 | Commissioning lead | E0013, E0019, E0027 |
-| 5 | C-20 | Review | Mechanical. SAR +20,000.00 vs budget / pending 8,000.00 | MEP QS | E0008 |
+| 5 | C-20 | Review | Mechanical. SAR +20,000.00 (USD +5,333.33) vs budget / pending 8,000.00 (USD 2,133.33) | MEP QS | E0008 |
 | 6 | NCR-03 | Review | Firestop at riser. no closure evidence / due 2026-06-14 | Quality lead | E0015 |
 | 7 | HO-03 | Review | Air handling / O&M manual. no acceptance reference | MEP lead | E0020 |
 | 8 | A10 | Zero float | Coordinate ceiling. 2026-06-15 to 2026-06-17 / 0d float. Reaches critical activity A20, A40, A50, A10. Chain: A10 > A20 > A40 > A50 | Design lead | E0009, E0010, E0012, E0013 |

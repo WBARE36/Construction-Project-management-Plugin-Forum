@@ -26,7 +26,7 @@ Supply one row per copy checked. Include the zone in the ID if needed. A missing
 
 `costs.csv`: `id,package,owner,currency,budget,changes,incurred,remaining,pending`
 
-Use a single three-letter uppercase currency per file. Enter plain decimal values with at most 16 integer digits and two decimal places. No currency signs, thousands separators, exponents or empty amounts. Confirm currency precision and tax treatment before use. Original and approved budgets and remaining work must be nonnegative. Credits and omissions may be signed.
+Use a single three-letter uppercase currency per file. Amounts in SAR also show US dollars at the official fixed rate of 3.75. Other currencies appear as entered, because their rates move. Enter plain decimal values with at most 16 integer digits and two decimal places. No currency signs, thousands separators, exponents or empty amounts. Confirm currency precision and tax treatment before use. Original and approved budgets and remaining work must be nonnegative. Credits and omissions may be signed.
 
 | Measure | Calculation |
 | --- | --- |

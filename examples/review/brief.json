@@ -133,7 +133,7 @@
       "status": "Review",
       "skill": "cost-forecast",
       "owner": "MEP QS",
-      "detail": "Mechanical. SAR +20,000.00 vs budget / pending 8,000.00",
+      "detail": "Mechanical. SAR +20,000.00 (USD +5,333.33) vs budget / pending 8,000.00 (USD 2,133.33)",
       "confidence": 3,
       "affects": [],
       "critical_path": [],

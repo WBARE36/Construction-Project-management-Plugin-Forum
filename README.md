@@ -163,14 +163,14 @@ The fictional Cedar Quay Clinic, as of 15 June 2026:
 | --- | --- |
 | What needs a client decision? | **DEC-04** is three days overdue. |
 | Is the site using the current drawing? | **M-204** shows C03 on site and C04 in the authorised register. |
-| How does the forecast compare with budget? | The forecast is **SAR 15,000** above budget. An additional SAR 8,000 is pending. |
+| How does the forecast compare with budget? | The forecast is **SAR 15,000 (USD 4,000)** above budget. An additional SAR 8,000 (USD 2,133) is pending. |
 | Which task has room to move? | **A30** has three days of float in a nine-day schedule. |
 | Which field records need follow-up? | **RFI-17** is late. **NCR-03** lacks a closure reference. |
 | Is the handover evidence complete? | **3 of 5** listed requirements have acceptance references. |
 
 ![Nine-day schedule showing the critical activities and three days of float on signage](examples/sequence.svg)
 
-[Trace the figures to the input files](examples/README.md). To run it from a terminal:
+US dollar values use the official fixed rate of 3.75 riyals. [Trace the figures to the input files](examples/README.md). To run it from a terminal:
 
 ```sh
 python start.py --prepare
@@ -207,7 +207,7 @@ The governing law. Some places bar this kind of term by statute, others allow it
 
 ![Drawing set audit on a fictional sheet](docs/site/drawing-audit.svg)
 
-ICPP is tested on a real 70-page construction drawing set and by 96 automated checks on Windows and Linux. [See the test report](docs/TESTING.md)
+ICPP is tested on a real 70-page construction drawing set and by more than 90 automated checks on Windows and Linux. [See the test report](docs/TESTING.md)
 
 ## Use it, fork it, make it better
 

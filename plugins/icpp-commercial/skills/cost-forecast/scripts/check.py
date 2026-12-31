@@ -3,6 +3,9 @@ import re
 
 from runner import require, run
 
+# Official fixed rate of the Saudi riyal. Floating currencies are shown as entered.
+FIXED_PER_USD = {"SAR": Decimal("3.75")}
+
 
 def amount(row, field):
     raw = row[field]
@@ -16,6 +19,12 @@ def amount(row, field):
 
 def display(value):
     return f"{value:,.2f}"
+
+
+def dollars(value, currency, sign=""):
+    """Add the US dollar equivalent where the currency has a fixed official rate."""
+    rate = FIXED_PER_USD.get(currency)
+    return f" (USD {value / rate:{sign},.2f})" if rate and value else ""
 
 
 def check(rows, on):
@@ -43,16 +52,16 @@ def check(rows, on):
                 totals[key] += value
             items.append({
                 "id": row["id"], "owner": row["owner"], "flag": delta > 0 or pending != 0,
-                "detail": f"{row['package']} · {currency} {delta:+,.2f} vs budget"
-                          f" / pending {display(pending)}",
+                "detail": f"{row['package']} · {currency} {delta:+,.2f}{dollars(delta, currency, '+')} vs budget"
+                          f" / pending {display(pending)}{dollars(pending, currency)}",
                 **{key: f"{v:.2f}" for key, v in figures.items()},
             })
         return {
             "label": "Forecast vs budget",
-            "metric": f"{currency} {totals['variance']:+,.2f}",
-            "summary": f"Forecast {display(totals['forecast'])} against "
-                       f"{display(totals['approved'])}. With pending exposure "
-                       f"{display(totals['scenario'])}.",
+            "metric": f"{currency} {totals['variance']:+,.2f}{dollars(totals['variance'], currency, '+')}",
+            "summary": f"Forecast {display(totals['forecast'])}{dollars(totals['forecast'], currency)} against "
+                       f"{display(totals['approved'])}{dollars(totals['approved'], currency)}. With pending exposure "
+                       f"{display(totals['scenario'])}{dollars(totals['scenario'], currency)}.",
             "currency": currency,
             "totals": {key: f"{v:.2f}" for key, v in totals.items()},
             "items": items,

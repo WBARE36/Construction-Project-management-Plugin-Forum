@@ -31,14 +31,14 @@ Source: decisions.csv
 
 Source: drawings.csv
 
-## Forecast vs budget  /  SAR +15,000.00
+## Forecast vs budget  /  SAR +15,000.00 (USD +4,000.00)
 
-Forecast 515,000.00 against 500,000.00. With pending exposure 523,000.00.
+Forecast 515,000.00 (USD 137,333.33) against 500,000.00 (USD 133,333.33). With pending exposure 523,000.00 (USD 139,466.67).
 
-- Info · C-10 · Fit-out · SAR -5,000.00 vs budget / pending 0.00 · Package QS
+- Info · C-10 · Fit-out · SAR -5,000.00 (USD -1,333.33) vs budget / pending 0.00 · Package QS
   Evidence 3/3. Arithmetic uses the supplied budget, changes and forecast inputs. Assumption / None used
   Verify with Approved cost report and change log. Next step / Retain the reference.
-- Review · C-20 · Mechanical · SAR +20,000.00 vs budget / pending 8,000.00 · MEP QS
+- Review · C-20 · Mechanical · SAR +20,000.00 (USD +5,333.33) vs budget / pending 8,000.00 (USD 2,133.33) · MEP QS
   Evidence 3/3. Arithmetic uses the supplied budget, changes and forecast inputs. Assumption / None used
   Verify with Approved cost report and change log. Next step / Verify with the responsible person.
 
