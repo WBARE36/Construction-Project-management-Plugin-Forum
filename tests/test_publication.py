@@ -40,8 +40,8 @@ class PublicationTests(unittest.TestCase):
         info = load(".github/discovery.json")
         self.assertEqual(read(".github/CODEOWNERS").strip(), "* @" + info["owner"])
         self.assertIn(f"https://github.com/{info['owner']}", read("README.md"))
-        self.assertIn("general-purpose", info["description"])
-        self.assertIn("Contact Wahid Billah", info["description"])
+        self.assertIn(info["description"], read("README.md"))
+        self.assertIn(info["description"], read("docs/index.html"))
         self.assertLessEqual(len(info["description"]), 350)
         topics = info["topics"]
         self.assertEqual(len(topics), len(set(topics)))

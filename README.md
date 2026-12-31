@@ -2,7 +2,9 @@
 
 # Intelligent Construction Project Plugins (ICPP)
 
-**Review a construction project from the records you already have.** Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
+**Elevate your AI with six powerful construction plugins. Install them to enhance your AI's construction literacy, technical expertise, and industry-specific reasoning.**
+
+Review a construction project from the records you already have. Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
 
 [Project stages](#which-project-stage) / [Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](PRIVACY.md) / [MIT](LICENSE)
 
