@@ -2,7 +2,7 @@
 
 # Intelligent Construction Project Plugins (ICPP)
 
-**Elevate your AI with six powerful construction plugins. Install them to enhance your AI's construction literacy, technical expertise, and industry-specific reasoning.**
+**Elevate AI models with six powerful construction plugins. Install them to enhance their construction literacy, technical expertise, and industry-specific reasoning.**
 
 Review a construction project from the records you already have. Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
 
