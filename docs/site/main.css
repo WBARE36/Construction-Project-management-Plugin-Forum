@@ -1,6 +1,6 @@
 :root{--ink:#1c2529;--text:#17313b;--paper:#f5f6f1;--orange:#f2a900;--sub:#465e67;--line:#d6deda}
 *{box-sizing:border-box}
-body{margin:0;color:var(--text);background:var(--paper);font:16px/1.55 "Times New Roman",Times,Georgia,serif}
+body{margin:0;color:var(--text);background:var(--paper);font:16px/1.55 "Times New Roman",Times,serif}
 a{color:inherit;text-underline-offset:4px}
 a:hover{color:#a23a0c}
 header,footer{background:var(--ink);color:#fafaf3}
@@ -9,7 +9,7 @@ nav,.row,.actions,.filters{display:flex;align-items:center;gap:18px;flex-wrap:wr
 nav{border-bottom:1px solid #32434b;min-height:80px;font-size:14px}
 nav a,footer a{color:#e6efe9}nav a{text-decoration:none}
 header a:hover,footer a:hover{color:#ffcb2b}
-.brand{display:flex;align-items:center;font-size:22px;letter-spacing:-1px;margin-right:auto;font-weight:700;gap:6px}
+.brand{font-family:Georgia,Gelasio,serif;display:flex;align-items:center;font-size:22px;letter-spacing:-1px;margin-right:auto;font-weight:700;gap:6px}
 .brand img{width:40px;height:40px}
 .hero{display:grid;grid-template-columns:1fr .96fr;align-items:center;gap:24px;padding:50px 0 56px}
 .art{overflow:hidden;position:relative;aspect-ratio:1.31;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 96%,transparent)}
@@ -21,7 +21,7 @@ h3{font-size:23px;line-height:1.2;letter-spacing:-.035em}
 p{color:var(--sub);max-width:63ch}
 header p,footer p{color:#b8cdd5}
 header p{font-size:18px;max-width:48ch}
-.tag{font:bold 12px/1.5 monospace;letter-spacing:1.45px;color:#8a5d00;text-transform:uppercase}
+.tag{font:bold 13px/1.5 "Times New Roman",Times,serif;letter-spacing:1.45px;color:#8a5d00;text-transform:uppercase}
 header .tag{color:#ffcb2b}
 .actions{margin-top:28px;font-weight:600;font-size:15px}
 .primary{border-radius:7px;padding:13px 18px;color:var(--ink);background:var(--orange);text-decoration:none;display:inline-block}

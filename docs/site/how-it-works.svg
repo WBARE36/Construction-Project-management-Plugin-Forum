@@ -2,7 +2,7 @@
 <title id="title">How ICPP works</title>
 <desc id="desc">Five steps: attach project files, confirm the governing standards, run the Python checks, trace evidence to its source, then review the draft Excel report and marked copies.</desc>
 <style>
-text{font-family:"Times New Roman",Times,Georgia,serif;fill:#1c2529}
+text{font-family:"Times New Roman",Times,serif;fill:#1c2529}
 .t{font-size:17px;font-weight:700}
 .s{font-size:14px;fill:#4a5459}
 .n{font-size:14px;font-weight:700;fill:#ffcb2b}
