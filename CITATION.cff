@@ -3,7 +3,7 @@ message: "If ICPP supports your research, please cite the version you used."
 title: "Intelligent Construction Project Plugins (ICPP)"
 type: software
 repository-code: "https://github.com/WBARE36/construction-project-management-plugins"
-url: "https://icpp.wahidbillah-edu.chatgpt.site/"
+url: "https://wbare36.github.io/construction-project-management-plugins/"
 authors:
   - family-names: "Billah"
     given-names: "Wahid"

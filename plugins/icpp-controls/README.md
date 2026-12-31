@@ -21,7 +21,7 @@ For a local example, open [critical-path](skills/critical-path/SKILL.md). The sc
 | [monthly-review](skills/monthly-review/SKILL.md) | Compile an owner’s monthly review across programme, costs, risk and assurance. |
 | [report-export](skills/report-export/SKILL.md) | Prepare a controlled reporting pack in requested document or spreadsheet formats. |
 
-[See the critical path example](https://icpp.wahidbillah-edu.chatgpt.site/critical-path-scheduling.html)
+[See the critical path example](https://wbare36.github.io/construction-project-management-plugins/critical-path-scheduling.html)
 
 ## Work with Wahid Billah
 

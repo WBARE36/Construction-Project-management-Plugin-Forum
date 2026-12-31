@@ -1,10 +1,10 @@
-![Intelligent Construction Project Plugins (ICPP): 84 standards-based workflows for construction project management](assets/cover.png)
+![Intelligent Construction Project Plugins (ICPP): 84 standards-based workflows for construction project management](assets/cover.svg)
 
 # Intelligent Construction Project Plugins (ICPP)
 
 **Construction project management in one conversation.** Attach a drawing, site photo, schedule or register, and type **safety**, **drawing**, **cost**, **delay** or **all**. ICPP asks which standards govern your project, runs real checks in Python, and gives you a draft Excel report and marked PDF to review.
 
-![6 plugins · 84 workflows](https://img.shields.io/badge/plugins-6%20%C2%B7%2084%20workflows-123141) ![Claude · Codex · Gemini · OpenCode](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-00665e) [![MIT license](https://img.shields.io/badge/license-MIT-123141)](LICENSE)
+![6 plugins · 84 workflows](https://img.shields.io/badge/plugins-6%20%C2%B7%2084%20workflows-123141) ![Claude · ChatGPT · Gemini · OpenCode](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-9a6700) [![MIT license](https://img.shields.io/badge/license-MIT-123141)](LICENSE)
 
 [**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md)
 
@@ -12,7 +12,7 @@
 
 ## Start in three steps
 
-1. **Try the example.** Extract the Studio ZIP into its own folder and open `START-HERE.html`. Select **RFI** and follow **RFI-17** to drawing **M-204**. It works offline.
+1. **Try the example.** Extract [ICPP-Studio.zip](docs/ICPP-Studio.zip) into its own folder and open `START-HERE.html`. Select **RFI** and follow **RFI-17** to drawing **M-204**. It works offline.
 2. **Add it to your AI tool.** Pick your platform in [Download for your platform](#download-for-your-platform). No AI tool? Double-click `Run-ICPP.cmd` (Windows) or `Run-ICPP.command` (macOS).
 3. **Attach your files in a new chat** and type what you need. Answer the standards questions once per project, then review the Excel rows and marked copies before acting.
 
@@ -124,7 +124,7 @@ I’ve developed a **quantity takeoff plugin** and a **full project scheduling f
 
 ## About the author
 
-I'm **Wahid Billah**, a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of daily work with AI models on real construction records, and every answer it gives shows its evidence.
+I'm **Wahid Billah**, a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of hands-on work and research with AI models in construction, and every answer it gives shows its evidence.
 
 I build custom plugins, run paid pilots, connect reporting systems and lead team workshops. [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [GitHub](https://github.com/WBARE36)
 

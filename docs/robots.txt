@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://icpp.wahidbillah-edu.chatgpt.site/sitemap.xml
+Sitemap: https://wbare36.github.io/construction-project-management-plugins/sitemap.xml

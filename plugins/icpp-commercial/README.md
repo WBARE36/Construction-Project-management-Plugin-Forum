@@ -26,7 +26,7 @@ For a local example, open [cost-forecast](skills/cost-forecast/SKILL.md). The sc
 | [subcontract-brief](skills/subcontract-brief/SKILL.md) | Prepare a subcontract drafting brief after a documented award decision. |
 | [supply-tracker](skills/supply-tracker/SKILL.md) | Work backwards from installation to procurement, review and delivery deadlines. |
 
-[See the cost forecast example](https://icpp.wahidbillah-edu.chatgpt.site/construction-cost-forecast.html)
+[See the cost forecast example](https://wbare36.github.io/construction-project-management-plugins/construction-cost-forecast.html)
 
 ## Work with Wahid Billah
 

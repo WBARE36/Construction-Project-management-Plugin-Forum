@@ -28,7 +28,7 @@ For a local example, open [field-queue](skills/field-queue/SKILL.md). The script
 | [resubmission-check](skills/resubmission-check/SKILL.md) | Compare a revised submittal with earlier comments and delivered material. |
 | [setting-out-review](skills/setting-out-review/SKILL.md) | Check setting-out records for consistency before requesting survey release. |
 
-[See the field review example](https://icpp.wahidbillah-edu.chatgpt.site/construction-rfi-review.html)
+[See the field review example](https://wbare36.github.io/construction-project-management-plugins/construction-rfi-review.html)
 
 ## Work with Wahid Billah
 

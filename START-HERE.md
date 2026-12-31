@@ -29,7 +29,7 @@ Start a fresh session. Give the host access to [field.csv](https://github.com/WB
 
 > Use Field to review field.csv on 15 June 2026. Show late replies and any item closed without evidence. Include the record ID, source row, owner and what to ask next.
 
-Verify that you get **RFI-17** and **NCR-03**. If a tool cannot run, ask which input or permission is missing. Check the [other installation options](docs/install.md) and [reporting rules](plugins/icpp-field/OUTPUT.md). All six plugins install and pass validation in Claude Code and Codex.
+Verify that you get **RFI-17** and **NCR-03**. If a tool cannot run, ask which input or permission is missing. Check the [other installation options](docs/install.md) and [reporting rules](plugins/icpp-field/OUTPUT.md). All six plugins install and pass Claude Code's plugin check.
 
 ## Run the example on your own computer
 
@@ -46,4 +46,4 @@ Open `review.html` to see all six checks together. The demo runs locally and use
 
 Use a copy of one register. Follow the [column guide](docs/inputs.md), give a reporting date and use a project folder outside any public repository. Remove sensitive details and confirm your organisation permits the selected AI host. Review every flagged item against the original before taking action.
 
-[Pick another plugin](README.md#choose-a-plugin) · [Find a blank register](templates/README.md) · [Ask about a custom plugin](COLLABORATE.md)
+[Pick another plugin](README.md#six-plugins-84-workflows) · [Find a blank register](templates/README.md) · [Ask about a custom plugin](COLLABORATE.md)

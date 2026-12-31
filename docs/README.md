@@ -12,4 +12,4 @@
 | Check upcoming releases | [Quantity takeoff and full project scheduling](../ROADMAP.md) |
 | Arrange a pilot | [Example scope](pilot.md) and [ways to work with the maintainer](../COLLABORATE.md) |
 
-The [project website](https://icpp.wahidbillah-edu.chatgpt.site/) uses [static HTML](index.html). It bundles a searchable catalogue, downloads and the fictional clinic report. Open index.html locally or serve this folder with GitHub Pages.
+The [project website](https://wbare36.github.io/construction-project-management-plugins/) uses [static HTML](index.html). It bundles a searchable catalogue, downloads and the fictional clinic report. Open index.html locally or serve this folder with GitHub Pages.

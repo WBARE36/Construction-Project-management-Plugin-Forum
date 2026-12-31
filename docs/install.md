@@ -14,7 +14,7 @@ Download [ICPP-Studio.zip](ICPP-Studio.zip). Extract it to a clean, permanent fo
 | OpenCode | Launch `opencode` in the extracted folder or source checkout. The command selects the coordinator. | `/icpp all demo` |
 | No agent | Run the local Run-ICPP launcher and press Enter for the sample. | `all` |
 
-OpenCode has one primary coordinator and seven specialist definitions in .opencode/agents. Gemini CLI uses a project command and GEMINI.md. The ZIP also contains extension metadata. Agent hosts vary in their plugin and execution support. The local Codex CLI installation and Python engine were tested. Claude, Gemini and OpenCode configurations require live acceptance testing in your own host. Check provider permissions before sharing private materials.
+OpenCode has one primary coordinator and seven specialist definitions in .opencode/agents. Gemini CLI uses a project command and GEMINI.md. The ZIP also contains extension metadata. Agent hosts vary in their plugin and execution support. The Python engine is tested on Python 3.10 to 3.14 on Windows and Linux. All six plugins and Studio pass Claude Code's plugin check and install from this repository, and the ChatGPT package meets OpenAI's published submission rules. Gemini CLI and OpenCode use the same engine; try the demo in your own host first. Check provider permissions before sharing private materials.
 
 ### Codex CLI without the installer
 
@@ -85,7 +85,7 @@ claude plugin marketplace add .
 claude plugin install icpp-field@icpp
 ```
 
-Open a fresh session. Try `/icpp-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format. Native Claude installation remains to be tested by a maintainer with Claude Code.
+Open a fresh session. Try `/icpp-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format. All six plugins install from this marketplace and pass `claude plugin validate`.
 
 ## Other hosts
 

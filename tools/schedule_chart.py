@@ -18,35 +18,37 @@ def chart(report):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="{height}" '
         f'viewBox="0 0 1100 {height}" role="img">',
         '<title>Remaining work and total float</title>',
-        '<rect width="100%" height="100%" rx="14" fill="#122630"/>',
-        '<g font-family="Times New Roman, Times, serif" font-size="16" fill="#f2f4ef">',
+        '<rect width="100%" height="100%" rx="14" fill="#1c2529"/>'
+        f'<rect x="14" y="{height-6}" width="1072" height="6" fill="#ffcb2b"/>',
+        '<g font-family="Times New Roman, Times, serif" font-size="16" fill="#ffffff">',
         '<text x="32" y="43" font-weight="bold" font-size="22">Remaining work</text>',
-        f'<text x="32" y="74" fill="#acc4cb">{start} to {escape(review["finish_boundary"])}</text>',
-        '<rect x="684" y="30" width="15" height="15" rx="2" fill="#ff7848"/>',
+        f'<text x="32" y="74" fill="#c8d0d3">{start} to {escape(review["finish_boundary"])}</text>',
+        '<rect x="684" y="30" width="15" height="15" rx="2" fill="#ffcb2b"/>',
         '<text x="711" y="43">Zero float</text>',
-        '<rect x="832" y="30" width="15" height="15" rx="2" fill="#89d5c6"/>',
+        '<rect x="832" y="30" width="15" height="15" rx="2" fill="#c8d0d3"/>',
         '<text x="859" y="43">Positive float</text>',
     ]
     stride = max(1, (duration + 10) // 11)
     for day in range(0, duration + 1, stride):
         x = 362 + scale * day
-        elements.append(f'<path d="M{x:.1f} 108 V{height-30}" stroke="#34515c"/>')
-        elements.append(f'<text x="{x:.1f}" y="94" fill="#b9d1d6" text-anchor="middle">D{day}</text>')
+        elements.append(f'<path d="M{x:.1f} 108 V{height-30}" stroke="#33434a"/>')
+        elements.append(f'<text x="{x:.1f}" y="94" fill="#c8d0d3" text-anchor="middle">D{day}</text>')
 
     for i, row in enumerate(rows):
         y = 130 + i * 50
         offset = (date.fromisoformat(row["early_start"]) - start).days
         end = (date.fromisoformat(row["early_finish"]) - start).days
         x, width = 362 + scale * offset, scale * (end - offset)
-        fill = "#ff7848" if row["flag"] else "#89d5c6"
+        fill = "#ffcb2b" if row["flag"] else "#c8d0d3"
         task = row["detail"].split(" · ")[0]
         label = task[:24] + "…" if len(task) > 25 else task
         elements.append(f'<g><title>{escape(row["id"])} · {escape(row["detail"])}</title>')
-        elements.append(f'<text x="32" y="{y+5}" fill="#b9d1d6">{escape(row["id"][:7])}</text>')
+        elements.append(f'<text x="32" y="{y+5}" fill="#c8d0d3">{escape(row["id"][:7])}</text>')
         elements.append(f'<text x="119" y="{y+5}">{escape(label)}</text>')
         if width:
             elements.append(f'<rect x="{x:.1f}" y="{y-11}" width="{width:.1f}" height="22" '
-                            f'rx="4" fill="{fill}"/>')
+                            f'rx="4" fill="{fill}"><animate attributeName="width" from="0" to="{width:.1f}" '
+                            f'begin="{0.3 + offset * 0.25:.2f}s" dur="0.8s" fill="freeze"/></rect>')
         else:
             elements.append(f'<path d="M{x:.1f} {y-8}l8 8 -8 8 -8 -8Z" fill="{fill}"/>')
         if row["float_days"]:

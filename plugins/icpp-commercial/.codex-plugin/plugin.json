@@ -33,7 +33,7 @@
     ],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
-    "websiteURL": "https://icpp.wahidbillah-edu.chatgpt.site/#collaborate",
+    "websiteURL": "https://wbare36.github.io/construction-project-management-plugins/#collaborate",
     "capabilities": [
       "Reconciles estimate at completion against the approved budget",
       "Checks quantity take-offs, unit rates and payment applications",
@@ -46,6 +46,6 @@
     "brandColor": "#9a6700",
     "brandColorDark": "#ffcb2b"
   },
-  "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
+  "homepage": "https://wbare36.github.io/construction-project-management-plugins/#plugins",
   "repository": "https://github.com/WBARE36/construction-project-management-plugins"
 }

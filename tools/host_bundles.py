@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STUDIO = ROOT / "docs/ICPP-Studio.zip"
 OTHER_HOSTS = (".gemini/", "gemini-extension.json", "GEMINI.md", "commands/", ".opencode/")
 DROP = {
-    "claude": OTHER_HOSTS + (".codex-plugin/", ".agents/", "Install-Codex.cmd", "Install-Codex.command"),
+    "claude": OTHER_HOSTS + (".codex-plugin/", ".agents/", "Install-Codex.cmd", "Install-Codex.command", "CLAUDE.md"),
     "chatgpt": OTHER_HOSTS + (".claude-plugin/", "CLAUDE.md"),
 }
 NAMES = {"claude": "ICPP-Claude-Plugin.zip", "chatgpt": "ICPP-ChatGPT-Plugin.zip"}
