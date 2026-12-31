@@ -1,12 +1,16 @@
 # Changelog
 
-## 0.2.1 — Evidence readers for all six plugins
+## 0.3.0
 
-- Require a Python evidence check across the 84 workflows and record the libraries used.
-- Include local file readers and a common confidence scale for guided reviews.
-- Correct ZIP ordering across Windows and Linux.
+- Added a standards gate: every workflow asks for the governing code, CSI MasterFormat or Uniformat, measurement method, cost data (such as RSMeans), AACE estimate class or schedule method and contract form, records the answers and cites them ([STANDARDS.md](STANDARDS.md)).
+- Added trade coverage for every MasterFormat division with checks, tests, typical defects and matching workflows ([TRADES.md](TRADES.md)).
+- Added the workflow breakdown: a figure, per-plugin diagrams and an interactive map of all 84 workflows by project stage.
+- Added search-friendly plugin display names, plugin icons, an animated overview and Times New Roman across the site, reports and marked copies.
+- Added one combined plugin, Excel output, marked drawing copies and a local source verifier.
+- Connected records using project links, document references and schedule relationships.
+- Added Gemini CLI and OpenCode project commands. Retired the original compatibility launcher.
 
-## 0.2.0 — Intelligent Construction Project Plugins (ICPP)
+## 0.2.0: Intelligent Construction Project Plugins (ICPP)
 
 - Renamed the marketplace to `icpp` and the six plugins to `icpp-*`. The 84 skill names are unchanged.
 - Updated the website, documentation, report labels and package metadata.
@@ -14,9 +18,9 @@
 
 ### Moving from 0.1.0
 
-Install the current plugin IDs using the [installation guide](docs/install.md). Disable earlier copies in your host to avoid duplicate skills. Existing CSV formats are unchanged. Run the clinic example with `python icpp.py demo`.
+Use the current plugin IDs in the [installation guide](docs/install.md). Disable old installations before replacing them. Existing CSV formats are unchanged.
 
-## 0.1.0 — Initial release candidate
+## 0.1.0: Initial release candidate
 
 - Six independent plugins with 84 construction workflows.
 - Standalone checks for decisions, drawings, forecasts, schedule logic, field actions and handover records.

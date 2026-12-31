@@ -6,6 +6,7 @@ from datetime import date
 import json
 from pathlib import Path
 import re
+import sys
 
 
 def day(value):
@@ -57,11 +58,24 @@ def run(fields, check):
     parser = argparse.ArgumentParser(description=check.__doc__)
     parser.add_argument("csv", type=Path)
     parser.add_argument("--as-of", required=True, help="Review date, YYYY-MM-DD")
+    parser.add_argument("--xlsx", type=Path, help="Write the shared Excel review to a new file")
     args = parser.parse_args()
     try:
         on = day(args.as_of)
         rows = load_csv(args.csv, fields.split())
         result = check(rows, on)
+        root = Path(__file__).resolve().parents[3]
+        sys.path.insert(0, str(root))
+        if (root/"reporting").is_dir():
+            from reporting.standard import decorate
+            from reporting.standalone import export
+        else:
+            from studio.standard import decorate
+            from studio.standalone import export
+        skill = Path(__file__).resolve().parents[1].name
+        decorate(result, rows, skill, args.as_of)
+        if args.xlsx:
+            export(args.xlsx,args.csv,skill,args.as_of,rows,result)
     except (OSError, ValueError, csv.Error, OverflowError) as error:
         parser.error(f"{args.csv.name}: {error}")
     print(json.dumps({"as_of": on.isoformat(), "count": len(rows), **result}, indent=2))

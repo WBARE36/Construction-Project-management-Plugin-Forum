@@ -1,73 +1,122 @@
-![ICPP. Intelligent Construction Project Plugins](assets/cover.png)
+![Intelligent Construction Project Plugins (ICPP) and a four-storey structural frame](assets/cover.png)
 
-# Intelligent Construction Project Plugins
+<img src="assets/logo.svg" width="110" align="right" alt="ICPP logo">
 
-**ICPP helps construction teams decide what needs attention before the next site meeting.** Check an overdue RFI, compare drawing revisions or explain a cost overrun using the project records you already keep.
+# Intelligent Construction Project Plugins (ICPP)
 
-[**Try the sample report**](examples/report.md) · [**Get started**](START-HERE.md) · [Choose a plugin](#choose-a-plugin) · [All 84 workflows](docs/skills.md) · [Project website](https://icpp.wahidbillah-edu.chatgpt.site/)
+**Construction project management in one conversation.** Attach a drawing, site photo, schedule or register, and type **safety**, **drawing**, **cost**, **delay** or **all**. ICPP asks which standards govern your project, runs real checks in Python, and gives you a draft Excel report and marked PDF to review.
 
-[![Windows and Linux tests](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/actions/workflows/checks.yml) · [MIT license](LICENSE) · Python 3.10+ · Codex and Claude Code
+![6 plugins · 84 workflows](https://img.shields.io/badge/plugins-6%20%C2%B7%2084%20workflows-123141) ![Claude · Codex · Gemini · OpenCode](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-00665e) [![MIT license](https://img.shields.io/badge/license-MIT-123141)](LICENSE)
 
-## Try a two-minute review
+[**Get ICPP Studio**](docs/ICPP-Studio.zip) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md)
 
-**Would you close NCR-03?** Open the [four field records](examples/cedar-quay/field.csv) from the fictional Cedar Quay Clinic. The firestop issue is marked closed, but its evidence cell is empty. Compare it with **ITP-02**, which has a reference. [See what the report flags](examples/report.md).
+![How ICPP works: attach files, confirm standards, run checks, trace evidence, you decide](docs/site/how-it-works.svg)
 
-With the Field plugin installed, open a fresh chat, attach [field.csv](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/examples/cedar-quay/field.csv) and try this prompt.
+## Start in three steps
 
-> Review these field records as of 15 June 2026. Which answers are late, and which closed items still need evidence? Give me the record, owner and next action for each.
+1. **Try the example.** Extract the Studio ZIP into its own folder and open `START-HERE.html`. Select **RFI** and follow **RFI-17** to drawing **M-204**. It works offline.
+2. **Add it to your AI tool.** Claude Code, Codex, Gemini CLI and OpenCode are all supported. See [installation](docs/install.md). No AI tool? Double-click `Run-ICPP.cmd` (Windows) or `Run-ICPP.command` (macOS).
+3. **Attach your files in a new chat** and type what you need. Answer the standards questions once per project, then review the Excel rows and marked copies before acting.
 
-Expect two different actions. Ask the MEP lead for a response to **RFI-17**. Ask the quality lead for the closure record for **NCR-03**.
+## What can I ask?
 
-## Choose a plugin
+| Type | What ICPP checks |
+| --- | --- |
+| `safety` | Visible warning text, hazards to verify on site, poor image detail |
+| `drawing` | Drawing references, site copies and authorised revisions |
+| `rfi` | Late questions, missing closure evidence, existing requests |
+| `cost` | Budget, forecast, variance and pending changes |
+| `delay` | Activity logic, critical path and float |
+| `handover` | Missing records and acceptance evidence |
+| `M-204` | One record, its sources and everything linked to it |
+| `all` | Everything above in one review |
 
-Each download includes its own Python reader, one automated register check and instructions for related tasks. If you already use Codex or Claude Code, follow the [installation guide](docs/install.md). The ZIPs are for local use or inspection.
+## Standards first
 
-| I want to… | Start with | Workflows | Download |
-| --- | --- | ---: | --- |
-| Chase RFIs, inspections and quality actions | [Field](plugins/icpp-field/) | 17 | [Field ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-field-0.2.1.zip) |
-| Check the site drawing against the issue register | [Design](plugins/icpp-design/) | 18 | [Design ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-design-0.2.1.zip) |
-| Reconcile forecast costs and pending changes | [Commercial](plugins/icpp-commercial/) | 15 | [Commercial ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-commercial-0.2.1.zip) |
-| Identify critical activities and available float | [Controls](plugins/icpp-controls/) | 10 | [Controls ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-controls-0.2.1.zip) |
-| Prepare overdue decisions for the client | [Lead](plugins/icpp-lead/) | 16 | [Lead ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-lead-0.2.1.zip) |
-| Find missing handover records | [Handover](plugins/icpp-handover/) | 8 | [Handover ZIP](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/downloads/icpp-handover-0.2.1.zip) |
+<img src="docs/site/icons/standards.svg" width="40" align="left" alt="">
 
-**Want a plugin for your team?** These are general-purpose tools. [Email Wahid Billah](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20custom%20plugin) about a personalised plugin, reporting template or pilot. [Discuss a public idea on GitHub](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) using a fictional example.
+Before any review, ICPP asks which standards bind your project, records the answers and cites them in every finding: building code and edition, **CSI MasterFormat** or Uniformat, measurement method, cost data such as **RSMeans** or local rates, **AACE** estimate class and schedule method, contract form (FIDIC, NEC and others), testing standards and safety regime. Read the [standards gate](STANDARDS.md). The [trade coverage](TRADES.md) lists every MasterFormat division, from masonry to HVAC to process equipment, with what to check and which workflow to use.
 
-## Follow a decision back to the evidence
+## Six plugins, 84 workflows
 
-The [clinic report](examples/report.md) uses six input registers. Follow the [drawing discrepancy](examples/cedar-quay/drawings.csv), [SAR 15,000 forecast variance](examples/cedar-quay/costs.csv) or [nine-day schedule](examples/cedar-quay/activities.csv).
+Every workflow is named with the practice term used on real construction projects. [WORKFLOWS.md](docs/WORKFLOWS.md) explains each one: what it is, why a project needs it and what ICPP does.
 
-![Nine-day schedule with three days of float on the signage activity](examples/sequence.svg)
+<img src="docs/site/icons/lead.svg" width="28" align="left" alt=""> **[Construction Project Management](plugins/icpp-lead/)** (16). Owner decisions, scope, governance and team.  
+WBS request routing, Bid/no-bid decision, Value engineering study, Owner's project requirements, Minutes and decision log, Project case study, Proposal compliance review, Owner decision log review, Shift handover report, Lessons learned to SOP, Scope and interface matrix, Delegation of authority check, Project execution plan, Competency assessment, Stage-gate business case, Stakeholder impact management.
 
-**Every workflow requires Python.** Six checks calculate results locally. The other 78 workflows guide a compatible AI host through a review. For guided work, ask for the source, a confidence score from 0 to 3, the reason, any assumption and the next action. The score describes evidence strength. [See file support, required libraries and limits](plugins/icpp-field/TOOLS.md).
+<img src="docs/site/icons/design.svg" width="28" align="left" alt=""> **[Drawing, Spec and BIM Review](plugins/icpp-design/)** (18). Design control before anything is built.  
+Constructability review, Outline specification, Accessibility code review, Design review workshop, Exterior visualisation, Interior design options, Visualisation review, Structural coordination query, MEP clash coordination, Drawing revision control, BIM asset inventory, Drawing register, Specification index, Schedule extraction, Code compliance research, IFC package review, Tag reconciliation, Site investigation review.
 
-Use redacted copies approved for your host. Keep confidential material out of GitHub issues. Have the responsible professional review safety, payment, design and release decisions.
+<img src="docs/site/icons/commercial.svg" width="28" align="left" alt=""> **[Cost Control and Quantity Surveying](plugins/icpp-commercial/)** (15). Cost, contracts and payment.  
+Unit rate analysis, QTO verification, Change order pricing, Contract obligations matrix, Contractual notice, EAC cost forecast, Payment application review, Scope gap analysis, Supplier prequalification, Job cost report audit, Cash flow reconciliation, Bid tabulation and levelling, Tender evaluation, Subcontract scope brief, Procurement schedule.
 
-<details>
-<summary><strong>Run all six checks offline with Python</strong></summary>
+<img src="docs/site/icons/controls.svg" width="28" align="left" alt=""> **[Scheduling and Critical Path](plugins/icpp-controls/)** (10). Time, planning and reporting.  
+Construction sequencing study, Productivity analysis, Schedule variance narrative, Lookahead planning, Delay analysis chronology, Weekly progress report, Risk register update, CPM and float analysis, Monthly owner report, Project controls reporting pack.
 
-[Download the full project](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/archive/refs/heads/main.zip). Extract it and open a terminal in the folder containing `icpp.py`. The demo uses Python 3.10 or later and needs no API key.
+<img src="docs/site/icons/field.svg" width="28" align="left" alt=""> **[Site Management: RFIs, Quality and Safety](plugins/icpp-field/)** (17). Daily site delivery, quality and safety.  
+Daily site report, Request for information, Inspection and test plan, Submittal register, Shop drawing review, Job hazard analysis, Toolbox talk, Method statement review, Safety observation close-out, Quality records audit, Mobilisation readiness, Open items log, NCR root cause analysis, Submittal schedule, RFI close-out review, Resubmittal review, Setting-out verification.
+
+<img src="docs/site/icons/handover.svg" width="28" align="left" alt=""> **[Handover and Closeout](plugins/icpp-handover/)** (8). Commissioning, turnover and contract close.  
+Punch list, Turnover documentation review, Warranty claim management, Lessons learned review, Records archive audit, Commissioning readiness, Operational readiness, Final account reconciliation.
+
+<img src="docs/site/icons/studio.svg" width="28" align="left" alt=""> **[ICPP Studio](docs/ICPP-Studio.zip)** (84). All six plugins in one install.
+
+![ICPP workflow breakdown structure: 84 workflows in 6 plugins](docs/site/workflow-breakdown.svg)
+
+The [workflow breakdown](docs/WORKFLOWS.md) adds project stages for every practice. On the project website, the [interactive map](docs/workflows.html) lets you search and filter them.
+
+## Every finding is traceable
+
+Each row in the report has a source ID, an evidence score from 0 to 3, its basis, any assumption and its effect, the verification still needed, an owner and a next step ([ICPP-1 rules](OUTPUT.md)). ICPP keeps everything in draft. It cannot clear a site from a photo, sign drawings, issue a notice or approve payment. Escalate urgent hazards under your site procedure.
+
+## Priorities and impact chains
+
+ICPP treats the project as a network of linked records: drawings, RFIs, decisions, activities, cost codes and handover items. Every review also writes `ICPP-Brief.md`, which ranks open items by how far their effect travels and whether it reaches the critical path.
+
+| Method | What it tells you |
+| --- | --- |
+| Graph reachability | Everything a late item affects, with the evidence for each link. In the example, decision **DEC-04** holds up **RFI-17**, then activity **A20**, the critical path to **A50**, and cost code **C-20**. |
+| Critical Path Method (CPM) | Which of those effects move the finish date. |
+| Connected components | Groups of linked records that form one work front, so one team reviews them together. |
+| Strongly connected components | Records that depend on each other in a loop and need one joint decision. |
+
+`python brief.py results/clinic --impact RFI-17` shows one record's chain in a few lines. The brief is about a tenth of the full review, so an AI host reads less and answers faster. The ranking orders your review. It never replaces it.
+
+## Worked example
+
+The fictional Cedar Quay Clinic, as of 15 June 2026:
+
+| Question at the weekly meeting | Evidence from the sample |
+| --- | --- |
+| What needs a client decision? | **DEC-04** is three days overdue. |
+| Is the site using the current drawing? | **M-204** shows C03 on site and C04 in the authorised register. |
+| How does the forecast compare with budget? | The forecast is **SAR 15,000** above budget. An additional SAR 8,000 is pending. |
+| Which task has room to move? | **A30** has three days of float in a nine-day schedule. |
+| Which field records need follow-up? | **RFI-17** is late. **NCR-03** lacks a closure reference. |
+| Is the handover evidence complete? | **3 of 5** listed requirements have acceptance references. |
+
+![Nine-day schedule showing the critical activities and three days of float on signage](examples/sequence.svg)
+
+[Trace the figures to the input files](examples/README.md). To run it from a terminal:
 
 ```sh
-python icpp.py demo --format html --out review.html
+python start.py --prepare
+python start.py all --demo --out results/clinic
+python verify.py results/clinic --project examples/cedar-quay
 ```
 
-Open `review.html` in a browser. To try your own records, read the [input guide](docs/inputs.md) first.
-
-</details>
-
-## Project resources
-
-[22 blank logs](templates/README.md) · [156 project records](templates/records.csv) · [36 competency tests](templates/competencies.csv) · [223 references](docs/sources.csv) · [Practice prompts](docs/playbook.md) · [Download checksums](docs/downloads/SHA256SUMS)
+Use your own registers with the [input guide](docs/inputs.md). Keep project data out of version control.
 
 ## Upcoming releases
 
-I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. The available [quantity review](plugins/icpp-commercial/skills/quantity-review/SKILL.md) and [critical path check](plugins/icpp-controls/skills/critical-path/SKILL.md) cover narrower tasks.
+I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. Download links will appear here.
 
-## Work with Wahid Billah
+## About the author
 
-I work with teams on custom plugins, paid pilots, workshops and research. Tell me what decision your team needs to make, what records you use and what a useful report should show.
+**Wahid Billah** is a Civil Engineer researching **AI applications in construction**, focused on **digitalization, automation and smart construction** and **sustainability**, in line with the research areas of the Architectural Engineering & Construction Management department at **KFUPM**. ICPP grew out of two years of hands-on LLM use and research in construction: configured AI agents that review real project records and show the evidence behind every answer.
 
-[**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20collaboration) · [GitHub](https://github.com/WBARE36) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
+I build custom plugins, run paid pilots, connect reporting systems and lead team workshops. [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [GitHub](https://github.com/WBARE36)
 
-[Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md) · [Attribution](NOTICE.md) · [License](LICENSE)
+## Use it freely
+
+MIT licensed: anyone may use, change and share ICPP, including commercially, keeping the copyright notice. [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Releases](CHANGELOG.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Governance](GOVERNANCE.md)

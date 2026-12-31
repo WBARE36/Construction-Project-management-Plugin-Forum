@@ -1,0 +1,223 @@
+{
+  "project": "Cedar Quay Clinic",
+  "day": "2026-06-15",
+  "run": "b5344fc2916a2bac",
+  "summary": {
+    "findings": 22,
+    "open": 12,
+    "gaps": 0,
+    "links": 11,
+    "critical": [
+      "A10",
+      "A20",
+      "A40",
+      "A50"
+    ]
+  },
+  "priorities": [
+    {
+      "id": "F0001",
+      "node": "DEC-04",
+      "status": "Review",
+      "skill": "decision-review",
+      "owner": "Client PM",
+      "detail": "3d overdue. Confirm revised ceiling zone / Corridor C",
+      "confidence": 3,
+      "affects": [
+        "A20",
+        "A40",
+        "A50",
+        "C-20",
+        "RFI-17"
+      ],
+      "critical_path": [
+        "A20",
+        "A40",
+        "A50"
+      ],
+      "chain": "DEC-04 > RFI-17 > A20 > A40 > A50",
+      "evidence": [
+        "E0001",
+        "E0012",
+        "E0013",
+        "E0024",
+        "E0025"
+      ],
+      "score": 43
+    },
+    {
+      "id": "F0003",
+      "node": "M-204",
+      "status": "Review",
+      "skill": "revision-check",
+      "owner": "MEP lead",
+      "detail": "Corridor C. site C03 vs authorised C04",
+      "confidence": 3,
+      "affects": [
+        "A20",
+        "A40",
+        "A50",
+        "C-20",
+        "RFI-17"
+      ],
+      "critical_path": [
+        "A20",
+        "A40",
+        "A50"
+      ],
+      "chain": "M-204 > RFI-17 > A20 > A40 > A50",
+      "evidence": [
+        "E0004",
+        "E0012",
+        "E0013",
+        "E0023",
+        "E0025"
+      ],
+      "score": 43
+    },
+    {
+      "id": "F0013",
+      "node": "RFI-17",
+      "status": "Review",
+      "skill": "field-queue",
+      "owner": "MEP lead",
+      "detail": "Beam and duct conflict. late / due 2026-06-13",
+      "confidence": 3,
+      "affects": [
+        "A20",
+        "A40",
+        "A50",
+        "C-20"
+      ],
+      "critical_path": [
+        "A20",
+        "A40",
+        "A50"
+      ],
+      "chain": "RFI-17 > A20 > A40 > A50",
+      "evidence": [
+        "E0012",
+        "E0013",
+        "E0014",
+        "E0025"
+      ],
+      "score": 42
+    },
+    {
+      "id": "F0018",
+      "node": "HO-02",
+      "status": "Review",
+      "skill": "handover-gaps",
+      "owner": "Commissioning lead",
+      "detail": "Air handling / Functional test. submitted",
+      "confidence": 3,
+      "affects": [
+        "A40",
+        "A50"
+      ],
+      "critical_path": [
+        "A40",
+        "A50"
+      ],
+      "chain": "HO-02 > A40 > A50",
+      "evidence": [
+        "E0013",
+        "E0019",
+        "E0027"
+      ],
+      "score": 40
+    },
+    {
+      "id": "F0007",
+      "node": "C-20",
+      "status": "Review",
+      "skill": "cost-forecast",
+      "owner": "MEP QS",
+      "detail": "Mechanical. SAR +20,000.00 vs budget / pending 8,000.00",
+      "confidence": 3,
+      "affects": [],
+      "critical_path": [],
+      "chain": "",
+      "evidence": [
+        "E0008"
+      ],
+      "score": 33
+    },
+    {
+      "id": "F0014",
+      "node": "NCR-03",
+      "status": "Review",
+      "skill": "field-queue",
+      "owner": "Quality lead",
+      "detail": "Firestop at riser. no closure evidence / due 2026-06-14",
+      "confidence": 3,
+      "affects": [],
+      "critical_path": [],
+      "chain": "",
+      "evidence": [
+        "E0015"
+      ],
+      "score": 33
+    },
+    {
+      "id": "F0019",
+      "node": "HO-03",
+      "status": "Review",
+      "skill": "handover-gaps",
+      "owner": "MEP lead",
+      "detail": "Air handling / O&M manual. no acceptance reference",
+      "confidence": 3,
+      "affects": [],
+      "critical_path": [],
+      "chain": "",
+      "evidence": [
+        "E0020"
+      ],
+      "score": 33
+    },
+    {
+      "id": "F0008",
+      "node": "A10",
+      "status": "Zero float",
+      "skill": "critical-path",
+      "owner": "Design lead",
+      "detail": "Coordinate ceiling. 2026-06-15 to 2026-06-17 / 0d float",
+      "confidence": 2,
+      "affects": [
+        "A20",
+        "A40",
+        "A50",
+        "C-20"
+      ],
+      "critical_path": [
+        "A20",
+        "A40",
+        "A50",
+        "A10"
+      ],
+      "chain": "A10 > A20 > A40 > A50",
+      "evidence": [
+        "E0009",
+        "E0010",
+        "E0012",
+        "E0013"
+      ],
+      "score": 31
+    }
+  ],
+  "work_fronts": [
+    [
+      "A10",
+      "A20",
+      "A30",
+      "A40",
+      "A50",
+      "C-20",
+      "DEC-04",
+      "HO-02",
+      "M-204",
+      "RFI-17"
+    ]
+  ],
+  "coupled": []
+}

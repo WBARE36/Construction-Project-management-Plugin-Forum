@@ -1,0 +1,1536 @@
+{
+  "standard": "ICPP-1",
+  "run": "b5344fc2916a2bac",
+  "product": "org.wbare36.icpp.studio",
+  "version": "0.3.0",
+  "maintainer": "Wahid Billah",
+  "project": "Cedar Quay Clinic",
+  "day": "2026-06-15",
+  "files": {
+    "Corridor-C.pdf": "e767307ca4bccbb10552729ba93d973fd48bbfd4a739836e98e3400e2fd231c2",
+    "Safety-sign.png": "c5c033666a79659b8295872eab37b44e682993d5cf86f2fff8b674cbcd56df0c",
+    "activities.csv": "0e85387f4ee61d8a5390dde513b00009d5d7cee7b57aa42793d830d719493ea1",
+    "costs.csv": "94583dc983730aa8778d360506994778c9c9e42672c6bc32e5ee706932e29dc8",
+    "decisions.csv": "46e10b2cf98283baccd265f9f0bc7133f51eec5d8d58086fd8f9c5a3c38b0231",
+    "drawings.csv": "791b6432488ba5d75fa9a694112624c2baf3f19857b5638bd43c3014765ebd17",
+    "field.csv": "1df38210430a70735bb9cf5c1616963fcf8f2eece9ec853eb13bd2ebff4bc1ea",
+    "handover.csv": "1e2d070ae76fcfd12a65167f8f6d4d1bc70fa59c92c76725fffbd633a801b0b3",
+    "links.csv": "ba21c355d7473b742195f19907cfdd3e7fce4072fe09d4f995edc7cd54d8dce4"
+  },
+  "evidence": [
+    {
+      "eid": "E0001",
+      "file": "decisions.csv",
+      "place": "Record 2",
+      "text": "id=DEC-04 | decision=Confirm revised ceiling zone | owner=Client PM | due=2026-06-12 | affected=Corridor C | status=open | evidence=",
+      "node": "DEC-04"
+    },
+    {
+      "eid": "E0002",
+      "file": "decisions.csv",
+      "place": "Record 3",
+      "text": "id=DEC-05 | decision=Select signage sample | owner=Operations | due=2026-06-18 | affected=Entrance | status=open | evidence=",
+      "node": "DEC-05"
+    },
+    {
+      "eid": "E0003",
+      "file": "decisions.csv",
+      "place": "Record 4",
+      "text": "id=DEC-06 | decision=Confirm utility access | owner=Client PM | due=2026-06-10 | affected=Plant room | status=decided | evidence=MIN-08",
+      "node": "DEC-06"
+    },
+    {
+      "eid": "E0004",
+      "file": "drawings.csv",
+      "place": "Record 2",
+      "text": "id=M-204 | area=Corridor C | authorised=C04 | held=C03 | purpose=construction | owner=MEP lead",
+      "node": "M-204"
+    },
+    {
+      "eid": "E0005",
+      "file": "drawings.csv",
+      "place": "Record 3",
+      "text": "id=A-122 | area=Entrance | authorised=P12 | held=P12 | purpose=construction | owner=Architect",
+      "node": "A-122"
+    },
+    {
+      "eid": "E0006",
+      "file": "drawings.csv",
+      "place": "Record 4",
+      "text": "id=S-027 | area=Plant room | authorised=C02 | held=C02 | purpose=construction | owner=Site engineer",
+      "node": "S-027"
+    },
+    {
+      "eid": "E0007",
+      "file": "costs.csv",
+      "place": "Record 2",
+      "text": "id=C-10 | package=Fit-out | owner=Package QS | currency=SAR | budget=280000 | changes=20000 | incurred=120000 | remaining=175000 | pending=0",
+      "node": "C-10"
+    },
+    {
+      "eid": "E0008",
+      "file": "costs.csv",
+      "place": "Record 3",
+      "text": "id=C-20 | package=Mechanical | owner=MEP QS | currency=SAR | budget=190000 | changes=10000 | incurred=60000 | remaining=160000 | pending=8000",
+      "node": "C-20"
+    },
+    {
+      "eid": "E0009",
+      "file": "activities.csv",
+      "place": "Record 2",
+      "text": "id=A10 | task=Coordinate ceiling | owner=Design lead | days=2 | after=",
+      "node": "A10"
+    },
+    {
+      "eid": "E0010",
+      "file": "activities.csv",
+      "place": "Record 3",
+      "text": "id=A20 | task=Replace duct section | owner=MEP lead | days=4 | after=A10",
+      "node": "A20"
+    },
+    {
+      "eid": "E0011",
+      "file": "activities.csv",
+      "place": "Record 4",
+      "text": "id=A30 | task=Install signs | owner=Fit-out lead | days=3 | after=",
+      "node": "A30"
+    },
+    {
+      "eid": "E0012",
+      "file": "activities.csv",
+      "place": "Record 5",
+      "text": "id=A40 | task=Witness integration test | owner=Commissioning lead | days=2 | after=A20 A30",
+      "node": "A40"
+    },
+    {
+      "eid": "E0013",
+      "file": "activities.csv",
+      "place": "Record 6",
+      "text": "id=A50 | task=Operator walkthrough | owner=Facilities lead | days=1 | after=A40",
+      "node": "A50"
+    },
+    {
+      "eid": "E0014",
+      "file": "field.csv",
+      "place": "Record 2",
+      "text": "id=RFI-17 | subject=Beam and duct conflict | owner=MEP lead | due=2026-06-13 | status=open | evidence=",
+      "node": "RFI-17"
+    },
+    {
+      "eid": "E0015",
+      "file": "field.csv",
+      "place": "Record 3",
+      "text": "id=NCR-03 | subject=Firestop at riser | owner=Quality lead | due=2026-06-14 | status=closed | evidence=",
+      "node": "NCR-03"
+    },
+    {
+      "eid": "E0016",
+      "file": "field.csv",
+      "place": "Record 4",
+      "text": "id=SUB-12 | subject=Wall finishes | owner=Architect | due=2026-06-19 | status=open | evidence=",
+      "node": "SUB-12"
+    },
+    {
+      "eid": "E0017",
+      "file": "field.csv",
+      "place": "Record 5",
+      "text": "id=ITP-02 | subject=Door set inspection | owner=Site engineer | due=2026-06-11 | status=closed | evidence=INS-32",
+      "node": "ITP-02"
+    },
+    {
+      "eid": "E0018",
+      "file": "handover.csv",
+      "place": "Record 2",
+      "text": "id=HO-01 | system=Air handling | document=Asset list | owner=Facilities lead | status=accepted | evidence=AS-38",
+      "node": "HO-01"
+    },
+    {
+      "eid": "E0019",
+      "file": "handover.csv",
+      "place": "Record 3",
+      "text": "id=HO-02 | system=Air handling | document=Functional test | owner=Commissioning lead | status=submitted | evidence=TEST-16",
+      "node": "HO-02"
+    },
+    {
+      "eid": "E0020",
+      "file": "handover.csv",
+      "place": "Record 4",
+      "text": "id=HO-03 | system=Air handling | document=O&M manual | owner=MEP lead | status=accepted | evidence=",
+      "node": "HO-03"
+    },
+    {
+      "eid": "E0021",
+      "file": "handover.csv",
+      "place": "Record 5",
+      "text": "id=HO-04 | system=Access control | document=Training | owner=Security lead | status=accepted | evidence=TR-04",
+      "node": "HO-04"
+    },
+    {
+      "eid": "E0022",
+      "file": "handover.csv",
+      "place": "Record 6",
+      "text": "id=HO-05 | system=Access control | document=Record drawings | owner=Design lead | status=accepted | evidence=AS-42",
+      "node": "HO-05"
+    },
+    {
+      "eid": "E0023",
+      "file": "links.csv",
+      "place": "Record 2",
+      "text": "start=M-204 | relation=referenced by | end=RFI-17 | basis=Training register for Corridor C",
+      "node": "@E0023"
+    },
+    {
+      "eid": "E0024",
+      "file": "links.csv",
+      "place": "Record 3",
+      "text": "start=RFI-17 | relation=requires decision | end=DEC-04 | basis=Training coordination log",
+      "node": "@E0024"
+    },
+    {
+      "eid": "E0025",
+      "file": "links.csv",
+      "place": "Record 4",
+      "text": "start=RFI-17 | relation=relates to | end=A20 | basis=Training work package assignment",
+      "node": "@E0025"
+    },
+    {
+      "eid": "E0026",
+      "file": "links.csv",
+      "place": "Record 5",
+      "text": "start=A20 | relation=charged to | end=C-20 | basis=Training cost breakdown",
+      "node": "@E0026"
+    },
+    {
+      "eid": "E0027",
+      "file": "links.csv",
+      "place": "Record 6",
+      "text": "start=A40 | relation=requires evidence | end=HO-02 | basis=Training commissioning matrix",
+      "node": "@E0027"
+    },
+    {
+      "eid": "E0028",
+      "file": "Corridor-C.pdf",
+      "place": "Page 1",
+      "text": "CEDAR QUAY CLINIC TRAINING ONLY / NO SCALE 1 2 3 4 Treatment 01 Treatment 02 Treatment 03 Corridor C Supply air duct Waiting Storage RFI-17 Beam and duct conflict MECHANICAL / LEVEL 01 SHEET SITE COPY AREA Ceiling coordination M-204 C03 C",
+      "node": "@E0028"
+    },
+    {
+      "eid": "E0029",
+      "file": "Safety-sign.png",
+      "place": "Page 1",
+      "text": "DANGER OPEN EDGE KEEP CLEAR",
+      "node": "@E0029"
+    }
+  ],
+  "edges": [
+    {
+      "start": "A10",
+      "relation": "precedes",
+      "end": "A20",
+      "eid": "E0010"
+    },
+    {
+      "start": "A20",
+      "relation": "precedes",
+      "end": "A40",
+      "eid": "E0012"
+    },
+    {
+      "start": "A30",
+      "relation": "precedes",
+      "end": "A40",
+      "eid": "E0012"
+    },
+    {
+      "start": "A40",
+      "relation": "precedes",
+      "end": "A50",
+      "eid": "E0013"
+    },
+    {
+      "start": "M-204",
+      "relation": "referenced by",
+      "end": "RFI-17",
+      "eid": "E0023"
+    },
+    {
+      "start": "RFI-17",
+      "relation": "requires decision",
+      "end": "DEC-04",
+      "eid": "E0024"
+    },
+    {
+      "start": "RFI-17",
+      "relation": "relates to",
+      "end": "A20",
+      "eid": "E0025"
+    },
+    {
+      "start": "A20",
+      "relation": "charged to",
+      "end": "C-20",
+      "eid": "E0026"
+    },
+    {
+      "start": "A40",
+      "relation": "requires evidence",
+      "end": "HO-02",
+      "eid": "E0027"
+    },
+    {
+      "start": "@E0028",
+      "relation": "mentions",
+      "end": "M-204",
+      "eid": "E0028"
+    },
+    {
+      "start": "@E0028",
+      "relation": "mentions",
+      "end": "RFI-17",
+      "eid": "E0028"
+    }
+  ],
+  "marks": [
+    {
+      "box": [
+        0.4222222222222223,
+        0.6401615384615384,
+        0.47315555555555555,
+        0.6632384615384616
+      ],
+      "label": "RFI-17",
+      "kind": "Record",
+      "method": "PDF text",
+      "score": null,
+      "note": "Beam and duct conflict. late / due 2026-06-13",
+      "ref": "RFI-17",
+      "eid": "E0028",
+      "id": "M0001",
+      "confidence": 2,
+      "reason": "A record identifier occurs at this PDF location.",
+      "pdf_page": 1
+    },
+    {
+      "box": [
+        0.6,
+        0.9202153846153847,
+        0.6629777777777778,
+        0.9509846153846154
+      ],
+      "label": "M-204",
+      "kind": "Record",
+      "method": "PDF text",
+      "score": null,
+      "note": "Corridor C. site C03 vs authorised C04",
+      "ref": "M-204",
+      "eid": "E0028",
+      "id": "M0002",
+      "confidence": 2,
+      "reason": "A record identifier occurs at this PDF location.",
+      "pdf_page": 1
+    },
+    {
+      "box": [
+        0.75,
+        0.9202153846153847,
+        0.7907555555555554,
+        0.9509846153846154
+      ],
+      "label": "C03",
+      "kind": "Record",
+      "method": "PDF text",
+      "score": null,
+      "note": "Corridor C. site C03 vs authorised C04",
+      "ref": "M-204",
+      "eid": "E0028",
+      "id": "M0003",
+      "confidence": 2,
+      "reason": "A record identifier occurs at this PDF location.",
+      "pdf_page": 1
+    },
+    {
+      "box": [
+        0.28002309468822173,
+        0.19855595667870035,
+        0.7205542725173211,
+        0.3194945848375451
+      ],
+      "label": "DANGER",
+      "kind": "Warning text",
+      "method": "Tesseract",
+      "score": 95.7,
+      "note": "Confirm warning text on site",
+      "ref": "",
+      "eid": "E0029",
+      "id": "M0004",
+      "confidence": 1,
+      "reason": "A visual cue or label requires confirmation. It establishes no site condition.",
+      "pdf_page": 2
+    }
+  ],
+  "findings": [
+    {
+      "id": "F0001",
+      "role": "lead",
+      "node": "DEC-04",
+      "status": "Review",
+      "detail": "3d overdue. Confirm revised ceiling zone / Corridor C",
+      "owner": "Client PM",
+      "action": "Check the owner's response and confirm the next decision date.",
+      "eid": "E0001",
+      "mark": "",
+      "origin": "local",
+      "skill": "decision-review",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Open status and due date compared with the cut-off.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Decision log and response"
+    },
+    {
+      "id": "F0002",
+      "role": "lead",
+      "node": "DEC-05",
+      "status": "Info",
+      "detail": "Due 2026-06-18. Select signage sample / Entrance",
+      "owner": "Operations",
+      "action": "Retain the reference.",
+      "eid": "E0002",
+      "mark": "",
+      "origin": "local",
+      "skill": "decision-review",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Open status and due date compared with the cut-off.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Decision log and response"
+    },
+    {
+      "id": "F0003",
+      "role": "design",
+      "node": "M-204",
+      "status": "Review",
+      "detail": "Corridor C. site C03 vs authorised C04",
+      "owner": "MEP lead",
+      "action": "Confirm issue status with document control before relying on this copy.",
+      "eid": "E0004",
+      "mark": "M0002 M0003",
+      "origin": "local",
+      "skill": "revision-check",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Held and authorised labels and issue purpose compared.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Controlled issue register"
+    },
+    {
+      "id": "F0004",
+      "role": "design",
+      "node": "A-122",
+      "status": "Info",
+      "detail": "Entrance. labels match",
+      "owner": "Architect",
+      "action": "Retain the reference.",
+      "eid": "E0005",
+      "mark": "",
+      "origin": "local",
+      "skill": "revision-check",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Held and authorised labels and issue purpose compared.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Controlled issue register"
+    },
+    {
+      "id": "F0005",
+      "role": "design",
+      "node": "S-027",
+      "status": "Info",
+      "detail": "Plant room. labels match",
+      "owner": "Site engineer",
+      "action": "Retain the reference.",
+      "eid": "E0006",
+      "mark": "",
+      "origin": "local",
+      "skill": "revision-check",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Held and authorised labels and issue purpose compared.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Controlled issue register"
+    },
+    {
+      "id": "F0006",
+      "role": "commercial",
+      "node": "C-10",
+      "status": "Info",
+      "detail": "Fit-out. SAR -5,000.00 vs budget / pending 0.00",
+      "owner": "Package QS",
+      "action": "Retain the reference.",
+      "eid": "E0007",
+      "mark": "",
+      "origin": "local",
+      "skill": "cost-forecast",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Arithmetic uses the supplied budget, changes and forecast inputs.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Approved cost report and change log"
+    },
+    {
+      "id": "F0007",
+      "role": "commercial",
+      "node": "C-20",
+      "status": "Review",
+      "detail": "Mechanical. SAR +20,000.00 vs budget / pending 8,000.00",
+      "owner": "MEP QS",
+      "action": "Reconcile the forecast and keep pending amounts separate.",
+      "eid": "E0008",
+      "mark": "",
+      "origin": "local",
+      "skill": "cost-forecast",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Arithmetic uses the supplied budget, changes and forecast inputs.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Approved cost report and change log"
+    },
+    {
+      "id": "F0008",
+      "role": "controls",
+      "node": "A10",
+      "status": "Zero float",
+      "detail": "Coordinate ceiling. 2026-06-15 to 2026-06-17 / 0d float",
+      "owner": "Design lead",
+      "action": "Review sequencing and constraints. Zero float alone does not prove delay.",
+      "eid": "E0009",
+      "mark": "",
+      "origin": "local",
+      "skill": "critical-path",
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources"
+    },
+    {
+      "id": "F0009",
+      "role": "controls",
+      "node": "A30",
+      "status": "Info",
+      "detail": "Install signs. 2026-06-15 to 2026-06-18 / 3d float",
+      "owner": "Fit-out lead",
+      "action": "Retain the reference.",
+      "eid": "E0011",
+      "mark": "",
+      "origin": "local",
+      "skill": "critical-path",
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources"
+    },
+    {
+      "id": "F0010",
+      "role": "controls",
+      "node": "A20",
+      "status": "Zero float",
+      "detail": "Replace duct section. 2026-06-17 to 2026-06-21 / 0d float",
+      "owner": "MEP lead",
+      "action": "Review sequencing and constraints. Zero float alone does not prove delay.",
+      "eid": "E0010",
+      "mark": "",
+      "origin": "local",
+      "skill": "critical-path",
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources"
+    },
+    {
+      "id": "F0011",
+      "role": "controls",
+      "node": "A40",
+      "status": "Zero float",
+      "detail": "Witness integration test. 2026-06-21 to 2026-06-23 / 0d float",
+      "owner": "Commissioning lead",
+      "action": "Review sequencing and constraints. Zero float alone does not prove delay.",
+      "eid": "E0012",
+      "mark": "",
+      "origin": "local",
+      "skill": "critical-path",
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources"
+    },
+    {
+      "id": "F0012",
+      "role": "controls",
+      "node": "A50",
+      "status": "Zero float",
+      "detail": "Operator walkthrough. 2026-06-23 to 2026-06-24 / 0d float",
+      "owner": "Facilities lead",
+      "action": "Review sequencing and constraints. Zero float alone does not prove delay.",
+      "eid": "E0013",
+      "mark": "",
+      "origin": "local",
+      "skill": "critical-path",
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources"
+    },
+    {
+      "id": "F0013",
+      "role": "field",
+      "node": "RFI-17",
+      "status": "Review",
+      "detail": "Beam and duct conflict. late / due 2026-06-13",
+      "owner": "MEP lead",
+      "action": "Follow up on RFI-17 before opening another RFI. Check M-204. Request the response reference.",
+      "eid": "E0014",
+      "mark": "M0001",
+      "origin": "local",
+      "skill": "field-queue",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Status, due date and closure reference checked against the register.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Response or inspection evidence"
+    },
+    {
+      "id": "F0014",
+      "role": "field",
+      "node": "NCR-03",
+      "status": "Review",
+      "detail": "Firestop at riser. no closure evidence / due 2026-06-14",
+      "owner": "Quality lead",
+      "action": "Request the response or closure reference from the record owner.",
+      "eid": "E0015",
+      "mark": "",
+      "origin": "local",
+      "skill": "field-queue",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Status, due date and closure reference checked against the register.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Response or inspection evidence"
+    },
+    {
+      "id": "F0015",
+      "role": "field",
+      "node": "ITP-02",
+      "status": "Info",
+      "detail": "Door set inspection. closed / due 2026-06-11",
+      "owner": "Site engineer",
+      "action": "Retain the reference.",
+      "eid": "E0017",
+      "mark": "",
+      "origin": "local",
+      "skill": "field-queue",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Status, due date and closure reference checked against the register.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Response or inspection evidence"
+    },
+    {
+      "id": "F0016",
+      "role": "field",
+      "node": "SUB-12",
+      "status": "Info",
+      "detail": "Wall finishes. upcoming / due 2026-06-19",
+      "owner": "Architect",
+      "action": "Retain the reference.",
+      "eid": "E0016",
+      "mark": "",
+      "origin": "local",
+      "skill": "field-queue",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Status, due date and closure reference checked against the register.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Response or inspection evidence"
+    },
+    {
+      "id": "F0017",
+      "role": "handover",
+      "node": "HO-01",
+      "status": "Info",
+      "detail": "Air handling / Asset list. accepted",
+      "owner": "Facilities lead",
+      "action": "Retain the reference.",
+      "eid": "E0018",
+      "mark": "",
+      "origin": "local",
+      "skill": "handover-gaps",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file"
+    },
+    {
+      "id": "F0018",
+      "role": "handover",
+      "node": "HO-02",
+      "status": "Review",
+      "detail": "Air handling / Functional test. submitted",
+      "owner": "Commissioning lead",
+      "action": "Obtain the missing acceptance or evidence reference.",
+      "eid": "E0019",
+      "mark": "",
+      "origin": "local",
+      "skill": "handover-gaps",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file"
+    },
+    {
+      "id": "F0019",
+      "role": "handover",
+      "node": "HO-03",
+      "status": "Review",
+      "detail": "Air handling / O&M manual. no acceptance reference",
+      "owner": "MEP lead",
+      "action": "Obtain the missing acceptance or evidence reference.",
+      "eid": "E0020",
+      "mark": "",
+      "origin": "local",
+      "skill": "handover-gaps",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file"
+    },
+    {
+      "id": "F0020",
+      "role": "handover",
+      "node": "HO-04",
+      "status": "Info",
+      "detail": "Access control / Training. accepted",
+      "owner": "Security lead",
+      "action": "Retain the reference.",
+      "eid": "E0021",
+      "mark": "",
+      "origin": "local",
+      "skill": "handover-gaps",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file"
+    },
+    {
+      "id": "F0021",
+      "role": "handover",
+      "node": "HO-05",
+      "status": "Info",
+      "detail": "Access control / Record drawings. accepted",
+      "owner": "Design lead",
+      "action": "Retain the reference.",
+      "eid": "E0022",
+      "mark": "",
+      "origin": "local",
+      "skill": "handover-gaps",
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file"
+    },
+    {
+      "id": "F0022",
+      "role": "field",
+      "node": "@E0029",
+      "status": "Verify",
+      "detail": "Warning text / DANGER",
+      "owner": "Site reviewer",
+      "action": "Confirm warning text on site",
+      "eid": "E0029",
+      "mark": "M0004",
+      "origin": "local",
+      "skill": "safety-observations",
+      "kind": "visual",
+      "confidence": 1,
+      "reason": "A visual cue or label requires confirmation. It establishes no site condition.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Original image and a competent person's inspection"
+    }
+  ],
+  "gaps": [],
+  "reviews": {
+    "lead": {
+      "as_of": "2026-06-15",
+      "count": 3,
+      "label": "Late decisions",
+      "metric": "1",
+      "summary": "2 open decisions at the review date.",
+      "items": [
+        {
+          "id": "DEC-04",
+          "owner": "Client PM",
+          "due": "2026-06-12",
+          "days_late": 3,
+          "flag": true,
+          "detail": "3d overdue · Confirm revised ceiling zone / Corridor C"
+        },
+        {
+          "id": "DEC-05",
+          "owner": "Operations",
+          "due": "2026-06-18",
+          "days_late": 0,
+          "flag": false,
+          "detail": "Due 2026-06-18 · Select signage sample / Entrance"
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ]
+      },
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Open status and due date compared with the cut-off.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Decision log and response",
+      "sources": [
+        "E0001",
+        "E0002",
+        "E0003"
+      ]
+    },
+    "design": {
+      "as_of": "2026-06-15",
+      "count": 3,
+      "label": "Drawing exceptions",
+      "metric": "1",
+      "summary": "3 site copies compared with the supplied issue register.",
+      "items": [
+        {
+          "id": "M-204",
+          "owner": "MEP lead",
+          "flag": true,
+          "issues": [
+            "site C03 vs authorised C04"
+          ],
+          "detail": "Corridor C · site C03 vs authorised C04"
+        },
+        {
+          "id": "A-122",
+          "owner": "Architect",
+          "flag": false,
+          "issues": [],
+          "detail": "Entrance · labels match"
+        },
+        {
+          "id": "S-027",
+          "owner": "Site engineer",
+          "flag": false,
+          "issues": [],
+          "detail": "Plant room · labels match"
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ]
+      },
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Held and authorised labels and issue purpose compared.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Controlled issue register",
+      "sources": [
+        "E0004",
+        "E0005",
+        "E0006"
+      ]
+    },
+    "commercial": {
+      "as_of": "2026-06-15",
+      "count": 2,
+      "label": "Forecast vs budget",
+      "metric": "SAR +15,000.00",
+      "summary": "Forecast 515,000.00 against 500,000.00. With pending exposure 523,000.00.",
+      "currency": "SAR",
+      "totals": {
+        "approved": "500000.00",
+        "forecast": "515000.00",
+        "variance": "15000.00",
+        "pending": "8000.00",
+        "scenario": "523000.00"
+      },
+      "items": [
+        {
+          "id": "C-10",
+          "owner": "Package QS",
+          "flag": false,
+          "detail": "Fit-out · SAR -5,000.00 vs budget / pending 0.00",
+          "approved": "300000.00",
+          "forecast": "295000.00",
+          "variance": "-5000.00",
+          "pending": "0.00",
+          "scenario": "295000.00"
+        },
+        {
+          "id": "C-20",
+          "owner": "MEP QS",
+          "flag": true,
+          "detail": "Mechanical · SAR +20,000.00 vs budget / pending 8,000.00",
+          "approved": "200000.00",
+          "forecast": "220000.00",
+          "variance": "20000.00",
+          "pending": "8000.00",
+          "scenario": "228000.00"
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ],
+        "decimal": [
+          "3.13.18",
+          "Reconcile cost amounts"
+        ]
+      },
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Arithmetic uses the supplied budget, changes and forecast inputs.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Approved cost report and change log",
+      "sources": [
+        "E0007",
+        "E0008"
+      ]
+    },
+    "controls": {
+      "as_of": "2026-06-15",
+      "count": 5,
+      "label": "Remaining duration",
+      "metric": "9 days",
+      "summary": "Finish boundary 2026-06-24. Zero float is highlighted. Calendar days, no resource levelling.",
+      "duration_days": 9,
+      "finish_boundary": "2026-06-24",
+      "critical": [
+        "A10",
+        "A20",
+        "A40",
+        "A50"
+      ],
+      "items": [
+        {
+          "id": "A10",
+          "owner": "Design lead",
+          "flag": true,
+          "detail": "Coordinate ceiling · 2026-06-15 to 2026-06-17 / 0d float",
+          "early_start": "2026-06-15",
+          "early_finish": "2026-06-17",
+          "late_start": "2026-06-15",
+          "late_finish": "2026-06-17",
+          "float_days": 0
+        },
+        {
+          "id": "A30",
+          "owner": "Fit-out lead",
+          "flag": false,
+          "detail": "Install signs · 2026-06-15 to 2026-06-18 / 3d float",
+          "early_start": "2026-06-15",
+          "early_finish": "2026-06-18",
+          "late_start": "2026-06-18",
+          "late_finish": "2026-06-21",
+          "float_days": 3
+        },
+        {
+          "id": "A20",
+          "owner": "MEP lead",
+          "flag": true,
+          "detail": "Replace duct section · 2026-06-17 to 2026-06-21 / 0d float",
+          "early_start": "2026-06-17",
+          "early_finish": "2026-06-21",
+          "late_start": "2026-06-17",
+          "late_finish": "2026-06-21",
+          "float_days": 0
+        },
+        {
+          "id": "A40",
+          "owner": "Commissioning lead",
+          "flag": true,
+          "detail": "Witness integration test · 2026-06-21 to 2026-06-23 / 0d float",
+          "early_start": "2026-06-21",
+          "early_finish": "2026-06-23",
+          "late_start": "2026-06-21",
+          "late_finish": "2026-06-23",
+          "float_days": 0
+        },
+        {
+          "id": "A50",
+          "owner": "Facilities lead",
+          "flag": true,
+          "detail": "Operator walkthrough · 2026-06-23 to 2026-06-24 / 0d float",
+          "early_start": "2026-06-23",
+          "early_finish": "2026-06-24",
+          "late_start": "2026-06-23",
+          "late_finish": "2026-06-24",
+          "float_days": 0
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ],
+        "graphlib": [
+          "3.13.18",
+          "Validate the activity dependency graph"
+        ]
+      },
+      "kind": "conditional",
+      "confidence": 2,
+      "reason": "Timing calculated from the recorded durations and dependencies.",
+      "assumption": "Calendar days, finish-to-start, zero lag and no resource levelling.",
+      "impact": "A different calendar or constraint can change the finish date, path and float.",
+      "verify_with": "Approved calendar, logic, constraints and resources",
+      "sources": [
+        "E0009",
+        "E0010",
+        "E0011",
+        "E0012",
+        "E0013"
+      ]
+    },
+    "field": {
+      "as_of": "2026-06-15",
+      "count": 4,
+      "label": "Field actions to review",
+      "metric": "2",
+      "summary": "1 overdue, 1 missing closure evidence. Items due today also count.",
+      "items": [
+        {
+          "id": "RFI-17",
+          "owner": "MEP lead",
+          "state": "late",
+          "flag": true,
+          "detail": "Beam and duct conflict · late / due 2026-06-13",
+          "days_late": 2,
+          "due": "2026-06-13"
+        },
+        {
+          "id": "NCR-03",
+          "owner": "Quality lead",
+          "state": "no closure evidence",
+          "flag": true,
+          "detail": "Firestop at riser · no closure evidence / due 2026-06-14",
+          "days_late": 0,
+          "due": "2026-06-14"
+        },
+        {
+          "id": "ITP-02",
+          "owner": "Site engineer",
+          "state": "closed",
+          "flag": false,
+          "detail": "Door set inspection · closed / due 2026-06-11",
+          "days_late": 0,
+          "due": "2026-06-11"
+        },
+        {
+          "id": "SUB-12",
+          "owner": "Architect",
+          "state": "upcoming",
+          "flag": false,
+          "detail": "Wall finishes · upcoming / due 2026-06-19",
+          "days_late": 0,
+          "due": "2026-06-19"
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ]
+      },
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Status, due date and closure reference checked against the register.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Response or inspection evidence",
+      "sources": [
+        "E0014",
+        "E0015",
+        "E0016",
+        "E0017"
+      ]
+    },
+    "handover": {
+      "as_of": "2026-06-15",
+      "count": 5,
+      "label": "Evidence on record",
+      "metric": "3 / 5",
+      "summary": "Accepted entries with references. File contents still need review.",
+      "systems": {
+        "Air handling": {
+          "total": 3,
+          "documented": 1
+        },
+        "Access control": {
+          "total": 2,
+          "documented": 2
+        }
+      },
+      "items": [
+        {
+          "id": "HO-01",
+          "owner": "Facilities lead",
+          "flag": false,
+          "detail": "Air handling / Asset list · accepted",
+          "state": "accepted"
+        },
+        {
+          "id": "HO-02",
+          "owner": "Commissioning lead",
+          "flag": true,
+          "detail": "Air handling / Functional test · submitted",
+          "state": "submitted"
+        },
+        {
+          "id": "HO-03",
+          "owner": "MEP lead",
+          "flag": true,
+          "detail": "Air handling / O&M manual · no acceptance reference",
+          "state": "no acceptance reference"
+        },
+        {
+          "id": "HO-04",
+          "owner": "Security lead",
+          "flag": false,
+          "detail": "Access control / Training · accepted",
+          "state": "accepted"
+        },
+        {
+          "id": "HO-05",
+          "owner": "Design lead",
+          "flag": false,
+          "detail": "Access control / Record drawings · accepted",
+          "state": "accepted"
+        }
+      ],
+      "standard": "ICPP-1",
+      "tools": {
+        "Python": [
+          "3.13.18",
+          "Run the local check"
+        ],
+        "csv": [
+          "3.13.18",
+          "Read register records"
+        ],
+        "datetime": [
+          "3.13.18",
+          "Validate the cut-off date"
+        ]
+      },
+      "kind": "checked",
+      "confidence": 3,
+      "reason": "Acceptance status and reference checked for this deliverable.",
+      "assumption": "None used",
+      "impact": "Not applicable",
+      "verify_with": "Signed acceptance and supporting file",
+      "sources": [
+        "E0018",
+        "E0019",
+        "E0020",
+        "E0021",
+        "E0022"
+      ]
+    }
+  },
+  "images": [
+    {
+      "eid": "E0028",
+      "width": 2125,
+      "height": 1535,
+      "edge_pct": 9.45,
+      "contrast": 47.13,
+      "red_regions": 0,
+      "low_detail": false,
+      "reading": "PDF text"
+    },
+    {
+      "eid": "E0029",
+      "width": 1732,
+      "height": 1108,
+      "edge_pct": 8.97,
+      "contrast": 67.84,
+      "red_regions": 1,
+      "low_detail": false,
+      "reading": "OCR"
+    }
+  ],
+  "draft": true,
+  "route": {
+    "request": "all",
+    "skills": [
+      "decision-review",
+      "revision-check",
+      "cost-forecast",
+      "critical-path",
+      "field-queue",
+      "handover-gaps",
+      "safety-observations"
+    ],
+    "groups": [
+      "lead",
+      "design",
+      "commercial",
+      "controls",
+      "field",
+      "handover"
+    ],
+    "checks": [
+      "lead",
+      "design",
+      "commercial",
+      "controls",
+      "field",
+      "handover"
+    ],
+    "vision": true,
+    "query": "all decision open due drawing revision authorised held budget changes forecast pending activity task predecessor delay rfi ncr open field evidence accepted handover safety warning danger open edge fall hazard",
+    "guided": [],
+    "roles": [
+      "coordinator",
+      "lead",
+      "design",
+      "commercial",
+      "controls",
+      "field",
+      "handover",
+      "verifier"
+    ],
+    "matched": []
+  },
+  "hits": [
+    {
+      "eid": "E0014",
+      "node": "RFI-17",
+      "score": 0.042201,
+      "bm25": 5.4664,
+      "semantic": 0.2993,
+      "why": "BM25, concept, via DEC-04 / E0024",
+      "quote": "id=RFI-17 | subject=Beam and duct conflict | owner=MEP lead | due=2026-06-13 | status=open | evidence="
+    },
+    {
+      "eid": "E0001",
+      "node": "DEC-04",
+      "score": 0.041566,
+      "bm25": 5.2488,
+      "semantic": 0.2654,
+      "why": "BM25, concept, via RFI-17 / E0024",
+      "quote": "id=DEC-04 | decision=Confirm revised ceiling zone | owner=Client PM | due=2026-06-12 | affected=Corridor C | status=open | evidence="
+    },
+    {
+      "eid": "E0004",
+      "node": "M-204",
+      "score": 0.039607,
+      "bm25": 4.445,
+      "semantic": 0.2418,
+      "why": "BM25, concept, via RFI-17 / E0023",
+      "quote": "id=M-204 | area=Corridor C | authorised=C04 | held=C03 | purpose=construction | owner=MEP lead"
+    },
+    {
+      "eid": "E0010",
+      "node": "A20",
+      "score": 0.036383,
+      "bm25": 1.8581,
+      "semantic": 0.2172,
+      "why": "BM25, concept, via RFI-17 / E0025",
+      "quote": "id=A20 | task=Replace duct section | owner=MEP lead | days=4 | after=A10"
+    },
+    {
+      "eid": "E0028",
+      "node": "@E0028",
+      "score": 0.034562,
+      "bm25": 1.0894,
+      "semantic": 0.128,
+      "why": "BM25, concept, via RFI-17 / E0028",
+      "quote": "CEDAR QUAY CLINIC TRAINING ONLY / NO SCALE 1 2 3 4 Treatment 01 Treatment 02 Treatment 03 Corridor C Supply air duct Waiting Storage RFI-17 Beam and duct conflict MECHANICAL / LEVEL 01 SHEET SITE COPY AREA Ceiling coordination M-204 C03 C"
+    },
+    {
+      "eid": "E0029",
+      "node": "@E0029",
+      "score": 0.032787,
+      "bm25": 10.6024,
+      "semantic": 0.6409,
+      "why": "BM25, concept",
+      "quote": "DANGER OPEN EDGE KEEP CLEAR"
+    },
+    {
+      "eid": "E0002",
+      "node": "DEC-05",
+      "score": 0.03125,
+      "bm25": 5.5179,
+      "semantic": 0.2694,
+      "why": "BM25, concept",
+      "quote": "id=DEC-05 | decision=Select signage sample | owner=Operations | due=2026-06-18 | affected=Entrance | status=open | evidence="
+    },
+    {
+      "eid": "E0007",
+      "node": "C-10",
+      "score": 0.030622,
+      "bm25": 6.6104,
+      "semantic": 0.2487,
+      "why": "BM25, concept",
+      "quote": "id=C-10 | package=Fit-out | owner=Package QS | currency=SAR | budget=280000 | changes=20000 | incurred=120000 | remaining=175000 | pending=0"
+    },
+    {
+      "eid": "E0015",
+      "node": "NCR-03",
+      "score": 0.029851,
+      "bm25": 5.2143,
+      "semantic": 0.2607,
+      "why": "BM25, concept",
+      "quote": "id=NCR-03 | subject=Firestop at riser | owner=Quality lead | due=2026-06-14 | status=closed | evidence="
+    },
+    {
+      "eid": "E0008",
+      "node": "C-20",
+      "score": 0.029572,
+      "bm25": 6.6104,
+      "semantic": 0.2396,
+      "why": "BM25, concept",
+      "quote": "id=C-20 | package=Mechanical | owner=MEP QS | currency=SAR | budget=190000 | changes=10000 | incurred=60000 | remaining=160000 | pending=8000"
+    },
+    {
+      "eid": "E0016",
+      "node": "SUB-12",
+      "score": 0.029236,
+      "bm25": 4.015,
+      "semantic": 0.2622,
+      "why": "BM25, concept",
+      "quote": "id=SUB-12 | subject=Wall finishes | owner=Architect | due=2026-06-19 | status=open | evidence="
+    },
+    {
+      "eid": "E0022",
+      "node": "HO-05",
+      "score": 0.02886,
+      "bm25": 2.5741,
+      "semantic": 0.2765,
+      "why": "BM25, concept",
+      "quote": "id=HO-05 | system=Access control | document=Record drawings | owner=Design lead | status=accepted | evidence=AS-42"
+    },
+    {
+      "eid": "E0005",
+      "node": "A-122",
+      "score": 0.028039,
+      "bm25": 4.5719,
+      "semantic": 0.2197,
+      "why": "BM25, concept",
+      "quote": "id=A-122 | area=Entrance | authorised=P12 | held=P12 | purpose=construction | owner=Architect"
+    },
+    {
+      "eid": "E0006",
+      "node": "S-027",
+      "score": 0.027799,
+      "bm25": 4.3249,
+      "semantic": 0.2276,
+      "why": "BM25, concept",
+      "quote": "id=S-027 | area=Plant room | authorised=C02 | held=C02 | purpose=construction | owner=Site engineer"
+    },
+    {
+      "eid": "E0009",
+      "node": "A10",
+      "score": 0.027364,
+      "bm25": 1.9742,
+      "semantic": 0.2522,
+      "why": "BM25, concept",
+      "quote": "id=A10 | task=Coordinate ceiling | owner=Design lead | days=2 | after="
+    },
+    {
+      "eid": "E0011",
+      "node": "A30",
+      "score": 0.026786,
+      "bm25": 1.9144,
+      "semantic": 0.2483,
+      "why": "BM25, concept",
+      "quote": "id=A30 | task=Install signs | owner=Fit-out lead | days=3 | after="
+    },
+    {
+      "eid": "E0020",
+      "node": "HO-03",
+      "score": 0.026334,
+      "bm25": 2.7885,
+      "semantic": 0.188,
+      "why": "BM25, concept",
+      "quote": "id=HO-03 | system=Air handling | document=O&M manual | owner=MEP lead | status=accepted | evidence="
+    },
+    {
+      "eid": "E0021",
+      "node": "HO-04",
+      "score": 0.02632,
+      "bm25": 2.6418,
+      "semantic": 0.2113,
+      "why": "BM25, concept",
+      "quote": "id=HO-04 | system=Access control | document=Training | owner=Security lead | status=accepted | evidence=TR-04"
+    },
+    {
+      "eid": "E0013",
+      "node": "A50",
+      "score": 0.026235,
+      "bm25": 1.9144,
+      "semantic": 0.2398,
+      "why": "BM25, concept",
+      "quote": "id=A50 | task=Operator walkthrough | owner=Facilities lead | days=1 | after=A40"
+    },
+    {
+      "eid": "E0024",
+      "node": "@E0024",
+      "score": 0.025937,
+      "bm25": 3.8236,
+      "semantic": 0.1297,
+      "why": "BM25, concept",
+      "quote": "start=RFI-17 | relation=requires decision | end=DEC-04 | basis=Training coordination log"
+    }
+  ],
+  "model": "TF-IDF concepts + LSA",
+  "pages": 2,
+  "tools": {
+    "Python": [
+      "3.13.18",
+      "Run the local review"
+    ],
+    "hashlib": [
+      "3.13.18",
+      "Fingerprint input files"
+    ],
+    "zipfile": [
+      "3.13.18",
+      "Package the Excel workbook"
+    ],
+    "xml.etree": [
+      "3.13.18",
+      "Write the report worksheets"
+    ],
+    "csv": [
+      "3.13.18",
+      "Read register records"
+    ],
+    "datetime": [
+      "3.13.18",
+      "Validate the cut-off date"
+    ],
+    "decimal": [
+      "3.13.18",
+      "Reconcile cost amounts"
+    ],
+    "graphlib": [
+      "3.13.18",
+      "Validate the activity dependency graph"
+    ],
+    "pdfplumber": [
+      "0.11.11",
+      "Read drawing pages and text"
+    ],
+    "Pillow": [
+      "13.0.0.post1",
+      "Decode and orient page images"
+    ],
+    "reportlab": [
+      "4.5.1",
+      "Write marked copies"
+    ],
+    "Tesseract": [
+      "tesseract 5.3.4",
+      "Read image text"
+    ],
+    "numpy": [
+      "2.5.3",
+      "Numeric processing for retrieval and image features"
+    ],
+    "scipy": [
+      "1.18.1",
+      "Scientific computing for retrieval and image features"
+    ]
+  }
+}

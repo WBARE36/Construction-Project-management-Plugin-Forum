@@ -1,7 +1,8 @@
 {
   "name": "icpp-commercial",
-  "version": "0.2.1",
-  "description": "Reconcile budgets, bids, notices, payment records and change exposure.",
+  "displayName": "Construction Cost Control and Quantity Surveying",
+  "version": "0.3.0",
+  "description": "Construction cost control: estimates, BOQ and rate reviews, bid tabs, payment applications, change orders and forecasts.",
   "author": {
     "name": "Wahid Billah",
     "url": "https://github.com/WBARE36",
@@ -15,9 +16,13 @@
     "commercial",
     "quantity-surveying",
     "cost-control",
-    "construction-project-management"
+    "construction-project-management",
+    "csi-masterformat",
+    "cost-estimating",
+    "standards-based",
+    "ai-in-construction"
   ],
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
-  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+  "repository": "https://github.com/WBARE36/construction-project-management-plugins",
+  "supportUrl": "https://github.com/WBARE36/construction-project-management-plugins/blob/main/COLLABORATE.md"
 }

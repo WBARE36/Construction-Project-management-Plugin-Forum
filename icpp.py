@@ -27,6 +27,8 @@ def review(folder, as_of, title, only=None):
         if only and name != only:
             continue
         script = ROOT / "plugins" / f"icpp-{name}" / "skills" / skill / "scripts" / "check.py"
+        if not script.is_file():
+            script = ROOT / "skills" / skill / "scripts" / "check.py"
         proc = subprocess.run(
             [sys.executable, "-B", "-E", "-s", str(script),
              str((folder / filename).resolve()), "--as-of", as_of],
@@ -60,9 +62,11 @@ def render_text(data, md=False):
             "", r["summary"], "",
         ])
         for row in r["items"]:
-            status = "Review" if row["flag"] else "Info"
-            lines.append(f"- {status} · {fmt(row['id'])} · {fmt(row['detail'])} · {fmt(row['owner'])}")
-        lines.extend(["", f"Source — {PLUGINS[name][1]}", ""])
+            f = row["finding"]
+            lines.append(f"- {f['status']} · {fmt(row['id'])} · {fmt(row['detail'])} · {fmt(row['owner'])}")
+            lines.append(f"  Evidence {f['confidence']}/3. {f['reason']} Assumption / {f['assumption']}")
+            lines.append(f"  Verify with {f['verify_with']}. Next step / {f['action']}")
+        lines.extend(["", f"Source: {PLUGINS[name][1]}", ""])
     lines.append("Based on supplied rows only. Check underlying documents before any decision.")
     return "\n".join(lines)
 
@@ -81,16 +85,18 @@ def render_html(data):
         for row in result["items"]:
             style = "flag" if row["flag"] else "info"
             text = "Review" if row["flag"] else "Info"
+            f = row["finding"]
             rows.append(
                 f'<tr class="{style}"><td><span>{text}</span></td>'
                 f'<th scope="row">{h(row["id"])}</th><td>{h(row["detail"])}</td>'
-                f'<td>{h(row["owner"])}</td></tr>'
+                f'<td>{h(row["owner"])}</td><td>{f["confidence"]}/3. {h(f["reason"])} '
+                f'Assumption / {h(f["assumption"])} Check {h(f["verify_with"])}.</td></tr>'
             )
         panels.append(
             f'<section id="{name}"><small>{name.upper()} &nbsp; / &nbsp; {PLUGINS[name][1]}</small>'
             f'<h2>{h(result["label"])} &nbsp;·&nbsp; {h(result["metric"])}</h2>'
             f'<p>{h(result["summary"])}</p><table><thead><tr>'
-            '<th>Status</th><th>Record</th><th>Observation</th><th>Lead</th></tr></thead>'
+            '<th>Status</th><th>Record</th><th>Observation</th><th>Lead</th><th>Evidence and assumptions</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></section>'
         )
     css = (ROOT / "assets" / "report.css").read_text(encoding="utf-8")

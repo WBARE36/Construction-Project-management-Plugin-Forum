@@ -1,18 +1,17 @@
 <!doctype html>
 <html lang="en" id="top">
 <head>
-<link rel="alternate" type="text/plain" href="llms.txt" title="Project guide">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Intelligent Construction Project Plugins (ICPP)</title>
-<meta name="description" content="Six general-purpose AI plugins and 84 skills for construction project management. Review RFIs, drawing revisions, costs, schedules and handover records with worked examples.">
+<title>Construction Project Management AI Plugins | ICPP by Wahid Billah</title>
+<meta name="description" content="ICPP Studio combines six construction project management AI plugins and 84 skills for Excel reviews, marked drawings, RFIs, site images, cost and scheduling.">
 <meta name="author" content="Wahid Billah">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://icpp.wahidbillah-edu.chatgpt.site/">
 <meta property="og:site_name" content="ICPP">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Intelligent Construction Project Plugins (ICPP)">
-<meta property="og:description" content="Six general-purpose AI plugins and 84 skills for construction project management. Review RFIs, drawing revisions, costs, schedules and handover records with worked examples.">
+<meta property="og:description" content="ICPP Studio combines six construction project management AI plugins and 84 skills for Excel reviews, marked drawings, RFIs, site images, cost and scheduling.">
 <meta property="og:url" content="https://icpp.wahidbillah-edu.chatgpt.site/">
 <meta property="og:image" content="https://icpp.wahidbillah-edu.chatgpt.site/site/social.png">
 <meta property="og:image:alt" content="ICPP construction project management plugins with an isometric concrete frame">
@@ -22,9 +21,9 @@
   "@type": "SoftwareSourceCode",
   "name": "Intelligent Construction Project Plugins",
   "alternateName": "ICPP",
-  "description": "Six general-purpose AI plugins and 84 skills for construction project management. Review RFIs, drawing revisions, costs, schedules and handover records with worked examples.",
+  "description": "ICPP Studio combines six construction project management AI plugins and 84 skills for Excel reviews, marked drawings, RFIs, site images, cost and scheduling.",
   "url": "https://icpp.wahidbillah-edu.chatgpt.site/",
-  "codeRepository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
+  "codeRepository": "https://github.com/WBARE36/construction-project-management-plugins",
   "author": {
     "@type": "Person",
     "name": "Wahid Billah",
@@ -36,8 +35,8 @@
   },
   "programmingLanguage": "Python",
   "runtimePlatform": "Python 3.10+",
-  "version": "0.2.1",
-  "license": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/LICENSE",
+  "version": "0.3.0",
+  "license": "https://github.com/WBARE36/construction-project-management-plugins/blob/main/LICENSE",
   "image": "https://icpp.wahidbillah-edu.chatgpt.site/site/social.png",
   "isAccessibleForFree": true
 }</script>
@@ -50,56 +49,42 @@
 <div class="wrap">
 <nav aria-label="Main">
 <a class="brand" href="#top"><img alt="" src="site/icon.png">ICPP</a>
-<a href="#plugins">Plugins</a><a href="#skills">Skills</a><a href="#guides">Examples</a><a href="#upcoming">Upcoming</a><a href="#start">Quick start</a><a href="#collaborate">Collaborate</a>
-<a id="github" href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum">GitHub</a>
+<a href="#plugins">Plugins</a><a href="#skills">Skills</a><a href="workflows.html">Workflow map</a><a href="#guides">Examples</a><a href="#upcoming">Upcoming</a><a href="#start">Quick start</a><a href="#collaborate">Collaborate</a>
+<a id="github" href="https://github.com/WBARE36/construction-project-management-plugins">GitHub</a>
 </nav>
 <div class="hero">
 <div>
-<div class="tag">Construction project management &nbsp;/&nbsp; v0.2.1</div>
+<div class="tag">Construction project management &nbsp;/&nbsp; v0.3.0</div>
 <h1>Intelligent Construction Project Plugins</h1>
-<p>Check RFIs, drawing revisions, costs, schedules and handover records before your weekly meeting. Explore the example here, or use the six Python plugins with Codex or Claude Code.</p>
-<div class="actions"><a class="primary" href="#try">Try a field review</a><a href="#plugins">Get the plugins</a></div>
+<p>Attach project records and ask for a review in one word. ICPP Studio brings six plugins and 84 skills together in one download. Follow each result back to Excel and marked drawing copies.</p>
+<div class="actions"><a class="primary" download href="ICPP-Studio.zip">Download ICPP Studio</a><a href="#start">How to start</a></div>
 </div>
 <div class="art"><img src="site/cover.png" alt="Isometric four-level concrete frame with the top slab highlighted"></div>
 </div>
 </div>
 </header>
 <main class="wrap">
-<section class="split" id="try">
-<div>
-<div class="tag">First review &nbsp;/&nbsp; No installation</div>
-<h2>Which item needs proof?</h2>
-<p>It’s 15 June at Cedar Quay Clinic. Two items are marked closed. Check the evidence column before the meeting.</p>
-<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/START-HERE.md">Get started with Field</a><a href="demo.html">See the full report</a></div>
-</div>
-<div class="exercise">
-<table><caption>Field log · Fictional example</caption>
-<thead><tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Evidence</th></tr></thead>
-<tbody><tr><th scope="row">NCR-03</th><td>Closed</td><td>Missing</td></tr>
-<tr><th scope="row">ITP-02</th><td>Closed</td><td>INS-32</td></tr></tbody></table>
-<details><summary>Check my answer</summary>
-<p><strong>NCR-03.</strong> Ask the quality lead for the firestop inspection record. ITP-02 has a reference. Verify the referenced record before accepting it.</p></details>
-</div>
-</section>
 <section class="split">
 <div>
 <div class="tag">Example project &nbsp;/&nbsp; Cedar Quay Clinic</div>
 <h2>Which work can move?</h2>
-<p>Signage has three days of float. The ceiling decision sits on the critical path. Explore the fictional project to see how a late answer, a drawing mismatch and a forecast SAR 15,000 above budget show up in a review.</p>
+<p>Signage has three days of float. Ceiling coordination has zero float. Explore the fictional project to see how a late answer, a drawing mismatch and a forecast SAR 15,000 above budget show up in a review.</p>
 <div class="actions"><a href="demo.html">Read the sample report</a></div>
 </div>
 <a href="site/sequence.svg" aria-label="Open the full chart"><img src="site/sequence.svg" alt="Nine-day plan showing three days of float for signage"></a>
 </section>
+<section class="wrap" aria-label="How ICPP works" style="padding:28px 0 0"><img src="site/how-it-works.svg" alt="How ICPP works: attach files, confirm standards, run checks, trace evidence, you decide" style="width:100%;height:auto"></section>
 <section id="plugins">
 <div class="tag">Downloads &nbsp;/&nbsp; 6 independent plugins</div>
 <h2>Choose a review</h2>
-<p>Every ZIP includes a Python reader, one register check and fictional sample data. Try a plugin with the sample before sharing approved copies of your own records. <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/plugins/icpp-field/TOOLS.md">Check supported files and libraries</a>.</p>
-<div class="cards"><article><div class="tag">16 skills</div><h3>Project leadership</h3><p>Track overdue decisions, scope boundaries and who can approve the next step.</p><a download href="downloads/icpp-lead-0.2.1.zip">Download lead ZIP</a></article>
-<article><div class="tag">18 skills</div><h3>Design coordination</h3><p>Compare authorised sheet revisions with site copies and flag drawing issues.</p><a download href="downloads/icpp-design-0.2.1.zip">Download design ZIP</a></article>
-<article><div class="tag">15 skills</div><h3>Commercial review</h3><p>Reconcile the forecast against the approved budget and isolate pending changes.</p><a download href="downloads/icpp-commercial-0.2.1.zip">Download commercial ZIP</a></article>
-<article><div class="tag">10 skills</div><h3>Project controls</h3><p>Calculate remaining duration and float for a finish-to-start network.</p><a download href="downloads/icpp-controls-0.2.1.zip">Download controls ZIP</a></article>
-<article><div class="tag">17 skills</div><h3>Field operations</h3><p>Sort late RFIs, missing quality evidence and items due today.</p><a download href="downloads/icpp-field-0.2.1.zip">Download field ZIP</a></article>
-<article><div class="tag">8 skills</div><h3>Handover</h3><p>Count documented acceptances by system and identify gaps before transfer.</p><a download href="downloads/icpp-handover-0.2.1.zip">Download handover ZIP</a></article>
+<p>For all disciplines together, <a href="ICPP-Studio.zip" download>get the combined Studio plugin</a> and <a href="ICPP-Studio.sha256">check its fingerprint</a>.</p>
+<p>Each ZIP contains agent instructions, a standalone Python check and fictional sample data. Extract one to inspect its contents and run the included example.</p>
+<div class="cards"><article><div class="tag">16 skills</div><h3>Project leadership</h3><p>Track overdue decisions, scope boundaries and who can approve the next step.</p><a download href="downloads/icpp-lead-0.3.0.zip">Download lead ZIP</a></article>
+<article><div class="tag">18 skills</div><h3>Design coordination</h3><p>Compare authorised sheet revisions with site copies and flag drawing issues.</p><a download href="downloads/icpp-design-0.3.0.zip">Download design ZIP</a></article>
+<article><div class="tag">15 skills</div><h3>Commercial review</h3><p>Reconcile the forecast against the approved budget and isolate pending changes.</p><a download href="downloads/icpp-commercial-0.3.0.zip">Download commercial ZIP</a></article>
+<article><div class="tag">10 skills</div><h3>Project controls</h3><p>Calculate remaining duration and float for a finish-to-start network.</p><a download href="downloads/icpp-controls-0.3.0.zip">Download controls ZIP</a></article>
+<article><div class="tag">17 skills</div><h3>Field operations</h3><p>Sort late RFIs, missing quality evidence and items due today.</p><a download href="downloads/icpp-field-0.3.0.zip">Download field ZIP</a></article>
+<article><div class="tag">8 skills</div><h3>Handover</h3><p>Count documented acceptances by system and identify gaps before transfer.</p><a download href="downloads/icpp-handover-0.3.0.zip">Download handover ZIP</a></article>
 </div>
 <p class="hint"><a href="downloads/SHA256SUMS" download>Checksums</a> &nbsp;·&nbsp; <a href="site/LICENSE.txt">MIT license</a> &nbsp;·&nbsp; Verify outputs with the responsible project professional.</p>
 </section>
@@ -111,7 +96,7 @@
 </div>
 <div class="pipeline">
 <div><h3>Quantity takeoff plugin</h3>
-<p>Related skill in the current release &nbsp;·&nbsp; <a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/plugins/icpp-commercial/skills/quantity-review/SKILL.md">Review an existing takeoff</a></p></div>
+<p>Related skill in the current release &nbsp;·&nbsp; <a href="https://github.com/WBARE36/construction-project-management-plugins/blob/main/plugins/icpp-commercial/skills/quantity-review/SKILL.md">Review an existing takeoff</a></p></div>
 <div><h3>Full project scheduling framework</h3>
 <p>Related check in the current release &nbsp;·&nbsp; <a href="critical-path-scheduling.html">Check critical path and float</a></p></div>
 </div>
@@ -215,15 +200,15 @@
 </section>
 <section id="start" class="split">
 <div><div class="tag">Quick start</div><h2>Run the checks locally</h2>
-<p>Use Python 3.10 or newer from the project folder. The six register checks work offline. All guided reviews require Python. Drawings, images and office files need extra libraries. If a required tool is missing, the affected result stays open.</p>
-<p class="hint">ICPP is a community marketplace. Installation was tested locally in Codex CLI. Claude Code testing is pending.</p>
-<div class="actions"><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/docs/install.md">Installation guide</a><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/tree/main/templates">Project templates</a></div></div>
-<div><pre><code id="commands">git clone https://github.com/WBARE36/Construction-Project-management-Plugin-Forum.git
-cd Construction-Project-management-Plugin-Forum
+<p>For the combined plugin extract ICPP Studio, open START-HERE.html and try the example. After setup, basic AI chat experience is enough. For real reviews use a host with Python file access. Package installation may require permission.</p>
+<p class="hint">Tested locally with Codex CLI. Claude Code, Gemini CLI and OpenCode setup guides are included. Live tests in those hosts are pending. The commands at right cover individual plugins.</p>
+<div class="actions"><a href="https://github.com/WBARE36/construction-project-management-plugins/blob/main/docs/install.md">Installation guide</a><a href="https://github.com/WBARE36/construction-project-management-plugins/tree/main/templates">Project templates</a></div></div>
+<div><pre><code id="commands">git clone https://github.com/WBARE36/construction-project-management-plugins.git
+cd construction-project-management-plugins
 python icpp.py demo</code></pre>
-<p>Add the Field plugin in Codex CLI.</p><pre><code>codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+<p>Add the Field plugin in Codex CLI.</p><pre><code>codex plugin marketplace add WBARE36/construction-project-management-plugins
 codex plugin add icpp-field@icpp</code></pre>
-<p>Or use a Claude Code session.</p><pre><code>/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+<p>Or use a Claude Code session.</p><pre><code>/plugin marketplace add WBARE36/construction-project-management-plugins
 /plugin install icpp-field@icpp</code></pre></div>
 </section>
 <section id="collaborate" class="split">
@@ -234,12 +219,12 @@ codex plugin add icpp-field@icpp</code></pre>
 <div class="contact">
 <a class="primary" href="mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Custom%20plugin">Discuss a custom plugin</a>
 <p><a href="mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration">wahidbillah.edu@gmail.com</a></p>
-<p><a href="https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml">Propose a public collaboration on GitHub</a></p>
+<p><a href="https://github.com/WBARE36/construction-project-management-plugins/issues/new?template=collaboration.yml">Propose a public collaboration on GitHub</a></p>
 <p class="hint">Keep client names, project files and commercial terms out of public issues.</p>
 <div class="actions"><a href="https://github.com/WBARE36">GitHub</a><a href="https://sa.linkedin.com/in/wahid-billah-asif-76456b241">LinkedIn</a><a href="https://scholar.google.com/citations?user=4LD5hnUAAAAJ&amp;hl=en">Google Scholar</a></div>
 </div>
 </section>
 </main>
-<footer><div class="wrap row"><strong>ICPP &nbsp; / &nbsp; 0.2.1</strong><p>Fictional project data. No live project uploads.</p><a href="#plugins">Downloads</a></div></footer>
+<footer><div class="wrap row"><strong>ICPP &nbsp; / &nbsp; 0.3.0</strong><p>Fictional project data. No live project uploads.</p><a href="#plugins">Downloads</a></div></footer>
 </body>
 </html>

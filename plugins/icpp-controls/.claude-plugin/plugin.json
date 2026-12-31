@@ -1,7 +1,8 @@
 {
   "name": "icpp-controls",
-  "version": "0.2.1",
-  "description": "Review remaining schedule logic, production constraints, risks and reporting inputs.",
+  "displayName": "Construction Scheduling and Critical Path",
+  "version": "0.3.0",
+  "description": "Construction scheduling: critical path (CPM), float, lookahead, delay chronology, risk review and progress reports.",
   "author": {
     "name": "Wahid Billah",
     "url": "https://github.com/WBARE36",
@@ -15,9 +16,13 @@
     "controls",
     "critical-path-method",
     "construction-scheduling",
-    "construction-project-management"
+    "construction-project-management",
+    "csi-masterformat",
+    "cost-estimating",
+    "standards-based",
+    "ai-in-construction"
   ],
   "homepage": "https://icpp.wahidbillah-edu.chatgpt.site/#plugins",
-  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum",
-  "supportUrl": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md"
+  "repository": "https://github.com/WBARE36/construction-project-management-plugins",
+  "supportUrl": "https://github.com/WBARE36/construction-project-management-plugins/blob/main/COLLABORATE.md"
 }

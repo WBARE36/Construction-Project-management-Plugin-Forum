@@ -17,9 +17,6 @@ review.html
 *.pem
 *.key
 
-# Local project exports and Office lock files
-/results/
-/inputs/
-/review.json
-/review.xlsx
-~$*
+results/
+.icpp-venv/
+*.bundle

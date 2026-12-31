@@ -1,6 +1,8 @@
 # Rights and attribution
 
-Copyright © 2026 ICPP contributors. ICPP means Intelligent Construction Project Plugins. Contributor attribution continues across the project name change. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
+ICPP additions © 2026 Wahid Billah. Modified versions may retain this notice without implying endorsement.
+
+Copyright © 2026 ICPP contributors. ICPP refers to Intelligent Construction Project Plugins. Contributor attribution continues across the project name change. Original project material is available under the [MIT license](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions.
 
 | Material | What the project provides |
 | --- | --- |

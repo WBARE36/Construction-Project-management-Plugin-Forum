@@ -1,0 +1,9 @@
+plugin,skill,description,records
+icpp-handover,punch-review,Convert a walkdown or labelled photo set into a reviewable punch list.,D11.06 D09.11
+icpp-handover,handover-gaps,Identify missing handover evidence and incomplete operations and maintenance packages by system.,D11.02 D11.07 D11.08 D11.09 D11.10 D11.11 D11.12 D11.13
+icpp-handover,warranty-triage,Prepare a response to a defect or warranty report after transfer.,D11.11 D12.07
+icpp-handover,lessons-review,Run a project retrospective and check whether promised benefits were measured.,D12.09 D12.12 D12.13
+icpp-handover,release-audit,Audit a final document transmittal or archive before controlled release.,D04.13 D11.07 D12.11
+icpp-handover,commissioning-review,Review commissioning readiness and trace test results to owner requirements.,D11.01 D11.02 D11.03 D11.04 D11.05 D12.08
+icpp-handover,operations-transfer,Prepare an operational readiness review with facilities staff.,D11.09 D11.10 D11.11 D11.12 D11.13
+icpp-handover,final-account,Reconcile final account and release obligations before closing a contract.,D12.01 D12.02 D12.03 D12.04 D12.05 D12.06 D12.10

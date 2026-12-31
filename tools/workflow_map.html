@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICPP workflow map | 84 construction workflows</title>
+<meta name="description" content="Interactive map of all 84 ICPP construction project management workflows by plugin and project stage.">
+<style>
+:root{--ink:#000;--line:#000;--muted:#444;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Times New Roman",Times,Georgia,serif}
+a{color:#000}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:#fff;color:#000;padding:30px 0 20px;border-bottom:2px solid #000}
+header h1{margin:0 0 6px;font-size:clamp(30px,4vw,46px);letter-spacing:-.02em}
+header p{margin:0;color:#222;max-width:62ch}
+header a{color:#000}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:26px 0 6px}
+.step{background:#fff;border:1px solid #000;border-radius:0;padding:10px;color:#000;text-align:left;font:inherit;cursor:pointer}
+.step b{display:block;font-size:17px}.step span{font-size:14px;color:#333}
+.step.on{background:#000;color:#fff}.step.on span{color:#fff}
+.stepnote{min-height:40px;color:#000;margin-top:10px;font-style:italic}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 12px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid #000;background:#fff;border-radius:0;padding:5px 12px 5px 5px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+.chip svg{width:28px;height:28px;filter:grayscale(1)}
+.chip[aria-pressed=false]{opacity:.35;text-decoration:line-through}
+input{flex:1;min-width:220px;border:1px solid #000;border-radius:0;padding:10px 12px;font:inherit;background:#fff;color:inherit}
+#count{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 340px;gap:18px;align-items:start;margin-bottom:40px}
+.lane{background:#fff;border:1px solid #000;padding:10px 12px;margin-bottom:-1px}
+.lane h3{margin:0 0 8px;font-size:17px}
+.lane h3 small{color:var(--muted);font-weight:400}
+.flows{display:flex;flex-wrap:wrap;gap:6px}
+.flow{border:1px solid #000;background:#fff;border-radius:0;padding:3px 8px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+.flow:hover{background:#eee}.flow.sel{background:#000;color:#fff}
+aside{position:sticky;top:14px;background:#fff;border:1px solid #000;padding:16px}
+aside h2{margin:4px 0 6px;font-size:24px}
+aside .tag{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+aside ul{padding-left:18px;margin:6px 0}
+aside li{font-size:15px}
+.empty{color:var(--muted)}
+footer{border-top:1px solid #000;padding:22px 0;color:var(--muted);font-size:15px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}aside{position:static}.steps{grid-template-columns:1fr 1fr}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>ICPP workflow map</h1>
+<p>Every one of the 84 workflows, by plugin and project stage. Select a workflow to see what it does, which records it uses, which standards it asks you to confirm and which CSI MasterFormat divisions it covers. <a href="index.html">Back to the project site</a></p>
+<div class="steps" id="steps"></div>
+<div class="stepnote" id="stepnote" aria-live="polite"></div>
+</div></header>
+<main class="wrap">
+<div class="bar" id="chips"></div>
+<div class="bar"><input id="q" type="search" placeholder="Search workflows, records or divisions, e.g. HVAC, RFI, payment" aria-label="Search workflows"><span id="count"></span></div>
+<div class="grid"><section id="lanes" aria-label="Workflows by project stage"></section>
+<aside id="detail" aria-live="polite"><p class="empty">Select a workflow.</p></aside></div>
+</main>
+<footer><div class="wrap">ICPP by Wahid Billah · MIT licensed · Drafts for professional review. Generated from docs/workflows.csv and templates/records.csv.</div></footer>
+<script>
+const D=/*DATA*/null, ICONS=<!--ICONS-->;
+const $=id=>document.getElementById(id), mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const STEPS=[["Attach files","Drawings, registers, photos and schedules for one project.","Keep originals untouched. ICPP works on a copy."],
+["Confirm standards","Code and edition, MasterFormat, measurement, cost data, AACE class, contract.","ICPP asks first and records the answers in project-standards.md."],
+["Run checks","Python parsers, register checks and computer vision.","A missing tool is reported as a gap, never guessed."],
+["Trace evidence","Every finding cites its source and scores evidence 0 to 3.","Assumptions are labelled and excluded from verified totals."],
+["You decide","Draft Excel report and marked PDF copies.","Approvals, payments and site decisions stay with the responsible person."]];
+let cur=0,timer;
+STEPS.forEach((s,i)=>{const b=mk("button","step");b.append(mk("b","",(i+1)+". "+s[0]),mk("span","",s[1]));b.onclick=()=>{clearInterval(timer);show(i)};$("steps").append(b)});
+function show(i){cur=i;[...$("steps").children].forEach((b,k)=>b.classList.toggle("on",k===i));$("stepnote").textContent=STEPS[i][2]}
+show(0);if(!matchMedia("(prefers-reduced-motion: reduce)").matches)timer=setInterval(()=>show((cur+1)%5),3500);
+const on=new Set(Object.keys(D.plugins));
+for(const [k,name] of Object.entries(D.plugins)){const c=mk("button","chip");c.setAttribute("aria-pressed","true");c.innerHTML=ICONS[k];c.append(name+" ("+D.items.filter(i=>i.plugin===k).length+")");
+c.onclick=()=>{on.has(k)?on.delete(k):on.add(k);c.setAttribute("aria-pressed",on.has(k));paint()};$("chips").append(c)}
+let sel=null;
+function detail(i){sel=i;document.querySelectorAll(".flow").forEach(b=>b.classList.toggle("sel",b.dataset.skill===i.skill));
+const a=$("detail");a.replaceChildren(mk("div","tag",D.plugins[i.plugin]),mk("h2","",i.term));
+const para=(t,x)=>{const p=mk("p");p.append(mk("b","",t+" "),x);a.append(p)};
+para("What it is.",i.definition);para("Why it matters.",i.why);para("What ICPP does.",i.text);para("Skill ID.",i.skill);
+const sec=(t,list)=>{a.append(mk("b","",t));const u=mk("ul");(list.length?list:["None listed"]).forEach(x=>u.append(mk("li","",x)));a.append(u)};
+sec("Project stages",i.stages);sec("Records it reviews",i.records);sec("Standards it asks you to confirm",[i.standards]);sec("MasterFormat divisions",i.divisions.length?i.divisions:["Applies across divisions"])}
+function paint(){const q=$("q").value.trim().toLowerCase();$("lanes").replaceChildren();let n=0;const shown=new Set();
+for(const s of D.stages){const list=D.items.filter(i=>on.has(i.plugin)&&i.stages.includes(s)&&(!q||[i.skill,i.label,i.term,i.definition,i.text,...i.records,...i.divisions].join(" ").toLowerCase().includes(q)));
+if(!list.length)continue;const l=mk("div","lane"),h=mk("h3","",s.replace(/\s+/," "));h.append(mk("small",""," · "+list.length));l.append(h);const f=mk("div","flows");
+for(const i of list){shown.add(i.skill);const b=mk("button","flow",i.label);b.dataset.skill=i.skill;b.title=i.text;b.onclick=()=>detail(i);f.append(b)}
+l.append(f);$("lanes").append(l)}
+$("count").textContent=shown.size+" of "+D.items.length+" workflows";if(!shown.size)$("lanes").append(mk("p","empty","No match. Try another word."));
+if(sel&&shown.has(sel.skill))detail(sel)}
+$("q").oninput=paint;paint();detail(D.items.find(i=>i.skill==="route-work")||D.items[0]);
+</script>
+</body>
+</html>

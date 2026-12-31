@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="title desc">
+<title id="title">How ICPP works</title>
+<desc id="desc">Five steps: attach project files, confirm the governing standards, run the Python checks, trace evidence to its source, then review the draft Excel report and marked copies.</desc>
+<style>
+text{font-family:"Times New Roman",Times,Georgia,serif;fill:#123141}
+.t{font-size:17px;font-weight:700}
+.s{font-size:14px;fill:#516b75}
+.n{font-size:14px;font-weight:700;fill:#ffffff}
+.card{fill:#ffffff;stroke:#dbe4e2;stroke-width:2}
+.badge{fill:#123141}
+.step .card{animation:glow 12.5s infinite}
+.step .badge{animation:dot 12.5s infinite}
+.s2 .card,.s2 .badge{animation-delay:2.5s}.s3 .card,.s3 .badge{animation-delay:5s}
+.s4 .card,.s4 .badge{animation-delay:7.5s}.s5 .card,.s5 .badge{animation-delay:10s}
+@keyframes glow{0%,18%{stroke:#00665e;stroke-width:3}22%,100%{stroke:#dbe4e2;stroke-width:2}}
+@keyframes dot{0%,18%{fill:#00665e}22%,100%{fill:#123141}}
+@media (prefers-reduced-motion:reduce){.step .card,.step .badge{animation:none}}
+</style>
+<rect width="900" height="230" rx="18" fill="#f1f5f3"/>
+<path d="M95 70 H805" stroke="#dbe4e2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="95" cy="70" r="7" fill="#00665e"><animate attributeName="cx" values="95;805;805" keyTimes="0;0.8;1" dur="12.5s" repeatCount="indefinite"/></circle>
+<g class="step s1"><rect class="card" x="20" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="95" cy="70" r="18"/><text class="n" x="95" y="75" text-anchor="middle">1</text>
+<text class="t" x="95" y="135" text-anchor="middle">Attach files</text><text class="s" x="95" y="160" text-anchor="middle">Drawings, registers,</text><text class="s" x="95" y="178" text-anchor="middle">photos, schedules</text></g>
+<g class="step s2"><rect class="card" x="197" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="272" cy="70" r="18"/><text class="n" x="272" y="75" text-anchor="middle">2</text>
+<text class="t" x="272" y="135" text-anchor="middle">Confirm standards</text><text class="s" x="272" y="160" text-anchor="middle">Code, MasterFormat,</text><text class="s" x="272" y="178" text-anchor="middle">cost data, AACE</text></g>
+<g class="step s3"><rect class="card" x="375" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="450" cy="70" r="18"/><text class="n" x="450" y="75" text-anchor="middle">3</text>
+<text class="t" x="450" y="135" text-anchor="middle">Run checks</text><text class="s" x="450" y="160" text-anchor="middle">Python parsers and</text><text class="s" x="450" y="178" text-anchor="middle">computer vision</text></g>
+<g class="step s4"><rect class="card" x="553" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="628" cy="70" r="18"/><text class="n" x="628" y="75" text-anchor="middle">4</text>
+<text class="t" x="628" y="135" text-anchor="middle">Trace evidence</text><text class="s" x="628" y="160" text-anchor="middle">Every finding cites</text><text class="s" x="628" y="178" text-anchor="middle">its source, scored 0 to 3</text></g>
+<g class="step s5"><rect class="card" x="730" y="100" width="150" height="110" rx="12"/><circle class="badge" cx="805" cy="70" r="18"/><text class="n" x="805" y="75" text-anchor="middle">5</text>
+<text class="t" x="805" y="135" text-anchor="middle">You decide</text><text class="s" x="805" y="160" text-anchor="middle">Draft Excel and</text><text class="s" x="805" y="178" text-anchor="middle">marked PDF to review</text></g>
+<text x="450" y="30" text-anchor="middle" style="font-size:16px;letter-spacing:2px;fill:#516b75">HOW ICPP WORKS</text>
+</svg>
