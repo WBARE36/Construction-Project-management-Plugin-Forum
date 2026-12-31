@@ -1,0 +1,29 @@
+{
+  "name": "icpp-lead",
+  "displayName": "Construction Project Management",
+  "version": "0.3.0",
+  "description": "Construction project management: decision logs, owner briefs, project kickoff, bid screening, scope and team reviews.",
+  "author": {
+    "name": "Wahid Billah",
+    "url": "https://github.com/WBARE36",
+    "email": "wahidbillah.edu@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "icpp",
+    "construction",
+    "project-management",
+    "lead",
+    "project-governance",
+    "decision-log",
+    "construction-project-management",
+    "csi-masterformat",
+    "cost-estimating",
+    "standards-based",
+    "ai-in-construction"
+  ],
+  "homepage": "https://wbare36.github.io/construction-project-management-plugins/#plugins",
+  "repository": "https://github.com/WBARE36/construction-project-management-plugins",
+  "supportUrl": "https://github.com/WBARE36/construction-project-management-plugins/blob/main/COLLABORATE.md",
+  "icon": ".claude-plugin/icon.png"
+}
