@@ -7,7 +7,7 @@ Wahid Billah has developed two additional tools. Neither is included in the curr
 | Upcoming tool | Related capability available today |
 | --- | --- |
 | Quantity takeoff plugin | [Review an existing quantity takeoff](plugins/icpp-commercial/skills/quantity-review/SKILL.md) |
-| Full project scheduling framework | [Check critical path and float on a simplified network](plugins/icpp-controls/skills/critical-path/SKILL.md) |
+| Full project scheduling framework | [Review a Primavera P6 schedule, or check a simple network](plugins/icpp-controls/skills/critical-path/SKILL.md) |
 
 ## Next validation work
 
@@ -18,7 +18,7 @@ Wahid Billah has developed two additional tools. Neither is included in the curr
 ## Candidate improvements
 
 - Import a user-approved column map instead of requiring fixed CSV headers.
-- Compare two reporting snapshots and show what changed.
+- Compare two monthly registers and show what changed.
 - Extend the schedule model only with test cases for calendars, constraints and relationship types.
 - Add Arabic examples after review by a bilingual construction practitioner.
 
@@ -26,7 +26,6 @@ Wahid Billah has developed two additional tools. Neither is included in the curr
 
 | Idea | Direction |
 | --- | --- |
-| Primavera XER import | Read activities, links and calendars into the critical-path check |
 | IFC requirements checks | Check model data against an agreed information requirement, cite element IDs |
 | Earned value and progress | Add planned, earned and actual value to the cost forecast |
 | Embodied carbon and ESG | A sustainability plugin using BOQ quantities and a user-confirmed carbon factor source |

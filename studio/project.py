@@ -1,17 +1,17 @@
 """Read a single, explicit project and retain evidence for every supported item."""
 import csv
-from datetime import date
+from datetime import date, datetime
 from hashlib import sha256
 import json
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
-from zipfile import ZipFile
+from zipfile import BadZipFile, ZipFile
 
 from icpp import PLUGINS, review
 from .intake import prepare
 from . import PRODUCT, VERSION, MAINTAINER
-from . import clauses, sheets, standard
+from . import clauses, programme, rates, sheets, standard
 from .routes import SKILLS, plan, tokens
 from .retrieve import search
 from .vision import IMAGE, pages
@@ -162,7 +162,17 @@ def _collect(folder, out, prompt, day, title, stage):
     known = {f for f in files if f.lower().endswith((".csv",".xlsx"))}
     rows = {}
     folded = {}
-    selected, extras = prepare(folder, files, stage, gap)
+    priced = {}
+    for name in files:
+        if name.lower().endswith((".csv", ".xlsx")) and name not in {n for _, n in PLUGINS.values()}:
+            try:
+                table = rates.read(folder / name)
+                head = next(table)
+                if rates.is_rates(head):
+                    priced[name] = list(rates.rows([head, *table]))
+            except (ValueError, OSError, StopIteration, KeyError, BadZipFile):
+                pass
+    selected, extras = prepare(folder, {k: v for k, v in files.items() if k not in priced}, stage, gap)
     for group in PLUGINS:
         if group not in selected:
             continue
@@ -186,6 +196,8 @@ def _collect(folder, out, prompt, day, title, stage):
     for group in route["checks"]:
         _, name = PLUGINS[group]
         if group not in rows:
+            if group == "controls" and any(f.lower().endswith(".xer") for f in files):
+                continue
             gap(name, "A complete, unambiguous register is required for this check.")
             continue
         name = selected[group][0]
@@ -218,7 +230,8 @@ def _collect(folder, out, prompt, day, title, stage):
         eid = cite(name,place,text)
         for word in sorted(set(tokens(text)) & set(folded)):
             connect("@"+eid,"mentions",folded[word],eid)
-    set_pages, passages = [], []
+    set_pages, passages, plans = [], [], []
+    terms = {}
     contract = bool({"contract-matrix","event-notice","subcontract-brief","bid-screen","award-review"} & set(route["skills"])) or len(route["checks"]) == len(PLUGINS)
     observations = {}
     if "observations.csv" in files:
@@ -306,6 +319,9 @@ def _collect(folder, out, prompt, day, title, stage):
                                 "Site reviewer", "Inspect the original and verify conditions on site.",
                                 skill="safety-observations", **standard.visual(None))
                     proof.draw(im, name, pg, eid, sha, stats, marks, issue)
+            elif ext == ".xer":
+                if "controls" in route["groups"]:
+                    plans.append(programme.load(p))
             else:
                 gap(name, "Unsupported input. Export a readable PDF or UTF-8 CSV.")
         except (MemoryError, KeyboardInterrupt):
@@ -313,6 +329,61 @@ def _collect(folder, out, prompt, day, title, stage):
         except Exception as error:
             gap(name, f"Review incomplete. {type(error).__name__}. {str(error)[:140]}")
     ran = set()
+
+    def note(file, place, issue, lines, group, skill, owner, basis, need):
+        """Cite the records behind one issue, then report it."""
+        text = "\n".join([issue["detail"], *lines[:40], *([f"and {len(lines) - 40} more"] if len(lines) > 40 else [])])
+        eid = cite(file, place, text)
+        named = " First: " + lines[0].split(" | ")[0] + "." if lines else ""
+        finding("@"+eid, group, "Verify", f"{issue['check']}. {issue['detail']}{named} {issue['why']}", owner, issue["action"], skill=skill,
+                **standard.rating("location", basis, need))
+
+    plans.sort(key=lambda p: p["data_date"] or datetime.min)
+    if len(plans) > 2:
+        gap("Schedules", "More than two schedules supplied. The earliest and latest were compared.")
+    for schedule in plans[-1:]:
+        ran.update({"critical-path", "owner-programme"})
+        terms.update(programme.MEANING)
+        need = "The native schedule, its narrative and site records"
+        def lines(items):
+            return [f"{t['id']} {t['name']} | WBS {t['wbs']} | {t['status']} | {programme.stamp(t['start'])} to {programme.stamp(t['finish'])}"
+                    + ("" if t["float"] is None else f" | float {t['float']:.0f} d") for t in items]
+        parts = programme.outline(schedule)
+        cite(schedule["file"], "WBS outline", "\n".join(f"{p['part']} | {p['activities']} activities, {p['completed']} complete | {p['start']} to {p['finish']}" for p in parts))
+        path = programme.chain(schedule)
+        if path:
+            note(schedule["file"], "Driving chain", dict(check="Driving chain", detail=f"{len(path)} linked activities set the forecast finish of {programme.stamp(path[-1]['finish'])}.",
+                 why="A day lost here moves the finish unless the schedule changes.", action="Confirm this chain with the site team before discussing delay."),
+                 lines(path), "controls", "critical-path", "Planner", "Traced from the links and dates stored in the schedule file.", need)
+        for issue in programme.review(schedule):
+            note(schedule["file"], "Check: "+issue["check"], issue, lines(issue["items"]), "controls", "critical-path", "Planner", "Counted from the schedule file with a repeatable rule.", need)
+        if len(plans) > 1:
+            for issue in programme.compare(plans[0], schedule):
+                note(schedule["file"], "Change: "+issue["check"], issue, lines(issue["items"]), "controls", "owner-programme", "Planner", f"Compared with {plans[0]['file']} by activity ID.", need)
+        with (out / "Schedule-Activities.csv").open("w", encoding="utf-8", newline="") as target:
+            table = [programme.row(t) for t in schedule["tasks"].values()]
+            writer = csv.DictWriter(target, fieldnames=list(table[0]), lineterminator="\n")
+            writer.writeheader()
+            writer.writerows({k: standard_text(v) for k, v in r.items()} for r in table)
+    for name, items in priced.items():
+        if "commercial" not in route["groups"]:
+            continue
+        ran.add("rate-review")
+        terms.update(rates.MEANING)
+        result = rates.check(items)
+        if result["shift_hours_assumed"]:
+            gap(name, f"Working hours per day are not stated. {result['shift_hours_assumed']:g} hours were used to test labour hours.")
+        for issue in result["issues"]:
+            note(name, "Check: "+issue["check"], issue, [f"{r['id']} {r['item'][:80]} | row {r['row']} | unit {r['unit'] or 'blank'}"
+                 + (f" | found {r.get('found', r['labour_hours'])}, expected {r['expected']}" if "expected" in r else "") for r in issue["items"]],
+                 "commercial", "rate-review", "Estimator", "Arithmetic repeated from the supplied rates.", "The rate source, quotation and estimator")
+        if result["work"]:
+            top = [w for w in result["work"] if w.get("leading")]
+            note(name, "Quantities x rates", dict(check="Work demand", detail=f"{len(result['work'])} items carry a quantity." + (f" {len(top)} of them make up about 80% of the cost." if top else ""),
+                 why="These items deserve the first check of quantity, output and price.", action="Confirm the leading quantities, then use crew days to test activity durations."),
+                 [f"{w['id']} {w['item'][:80]} | {w['quantity']:g} {w['unit']} | labour hours {w['labour_hours']} | crew days {w['crew_days']} | cost {w['cost']} {w['currency']}" for w in result["work"]],
+                 "commercial", "rate-review", "Estimator", "Quantity multiplied by the supplied rate.", "Measured quantity and rate source")
+    d["terms"] = terms
     if set_pages:
         issues, register = sheets.compare(set_pages)
         where = {(p["file"], p["page"]): p for p in set_pages}

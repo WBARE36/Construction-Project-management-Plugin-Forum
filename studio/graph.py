@@ -121,6 +121,7 @@ def analyse(d, limit=8):
         "priorities": [r for r in ranked if r["status"] not in QUIET][:limit],
         "work_fronts": fronts(d["edges"]),
         "coupled": loops(d["edges"]),
+        **({"terms": d["terms"]} if d.get("terms") else {}),
     }
 
 
@@ -158,5 +159,8 @@ def markdown(b):
     if b["coupled"]:
         lines += ["", "## Coupled records", "", "These depend on each other in a loop. Resolve them as one decision.", ""]
         lines += [f"- {', '.join(g)}" for g in b["coupled"]]
+    if b.get("terms"):
+        lines += ["", "## Words used here", ""]
+        lines += [f"- **{k}.** {v}" for k, v in b["terms"].items()]
     lines += ["", "Draft for professional review. Open the cited evidence before acting."]
     return "\n".join(lines) + "\n"

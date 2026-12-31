@@ -31,6 +31,17 @@ The rules were adjusted while working on this set, so the result shows that the 
 
 Both contracts were written for ICPP and the rules were developed with them. **The screen has not yet been measured on real signed contracts.**
 
+## Schedule and rate checks
+
+Tested with fictional files that contain planted problems.
+
+| File | Planted problems found | Other issues reported |
+| --- | --- | --- |
+| [Schedule update](../examples/precon/Schedule-update.xer) against its [baseline](../examples/precon/Schedule-baseline.xer) | Missing successor, out of sequence work, negative float, long activity, added work, moved milestone, lost float | Date limit, high float, no holidays entered. All three are true of the file. |
+| [Rate file](../examples/precon/Rates-sample.csv) with ten rates | Wrong total, wrong labour hours, price below cost, odd hourly cost, missing source, unknown unit | 0 |
+
+Working days are calculated from the calendar inside the file. The tests confirm that each planned duration equals the working time between its dates.
+
 ## Behaviour cases
 
 These cases run automatically on every change. The approach follows a simple rule from [harness-aware plugin evaluation](https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/readme): grade what the tool actually did, case by case, and test each host separately.

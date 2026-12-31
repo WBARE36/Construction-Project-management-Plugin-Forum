@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "icpp-design",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Construction design review: drawing revisions, specifications, BIM models, services clashes, code sources and buildability checks.",
   "author": {
     "name": "Wahid Billah",

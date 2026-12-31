@@ -4,7 +4,7 @@ from pathlib import Path
 from shutil import copyfile
 
 ROOT=Path(__file__).resolve().parents[1]
-EXTRA={"icpp-design":"sheets.py","icpp-commercial":"clauses.py"}
+EXTRA={"icpp-design":["sheets.py"],"icpp-commercial":["clauses.py","rates.py"],"icpp-controls":["programme.py"]}
 
 
 def table(path):
@@ -28,9 +28,9 @@ def sync():
         copyfile(ROOT/"tools/evidence.py",folder/"evidence.py")
         copyfile(ROOT/"tools/search.py",folder/"search.py")
         copyfile(ROOT/"OUTPUT.md",folder/"OUTPUT.md")
-        if folder.name in EXTRA:
-            copyfile(ROOT/"studio"/EXTRA[folder.name],folder/EXTRA[folder.name])
-        for name in ("STANDARDS.md","TRADES.md","PRIVACY.md"):
+        for extra in EXTRA.get(folder.name,[]):
+            copyfile(ROOT/"studio"/extra,folder/extra)
+        for name in ("STANDARDS.md","TRADES.md","PRIVACY.md","GLOSSARY.md"):
             copyfile(ROOT/name,folder/name)
         for filename in ["standard.py","workbook.py","standalone.py","report.xlsx"]:
             copyfile(ROOT/"studio"/filename,out/filename)

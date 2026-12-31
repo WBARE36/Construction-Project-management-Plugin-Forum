@@ -1,7 +1,7 @@
 {
   "name": "icpp-handover",
   "displayName": "Construction Handover and Closeout",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Construction handover and closeout: commissioning, punch lists, warranties, O&M records and final account.",
   "author": {
     "name": "Wahid Billah",

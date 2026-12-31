@@ -1,7 +1,7 @@
 {
   "owner": "WBARE36",
   "name": "Construction-Project-management-Plugins",
-  "description": "6 general-purpose construction project management plugins and 84 workflows for Claude, ChatGPT, Gemini and OpenCode. Preconstruction, contracts, drawings, cost, schedule, site and handover, with cited evidence and local Python checks. Contact Wahid Billah for custom plugins.",
+  "description": "6 general-purpose construction project management plugins and 84 workflows for Claude, ChatGPT, Gemini and OpenCode. Pre-Construction, contracts, drawings, cost, schedule, site and handover, with cited evidence and local Python checks. Contact Wahid Billah for custom plugins.",
   "topics": [
     "construction-project-management",
     "construction-management",

@@ -24,7 +24,7 @@ def export(path, source, skill, day, rows, result):
     result["sources"] = list(byid.values())
     findings = [x["finding"] for x in result["items"]]
     data = dict(run=sha256((signature+skill+day).encode()).hexdigest()[:16],
-                product="org.wbare36.icpp",version="0.4.0",standard=VERSION,maintainer="Wahid Billah",
+                product="org.wbare36.icpp",version="0.5.0",standard=VERSION,maintainer="Wahid Billah",
                 project=source.stem,day=day,files={source.name:signature},draft=True,role=role,
                 route=dict(request=skill,skills=[skill],roles=[role]),reviews={role:result},
                 evidence=evidence,findings=findings,hits=[],pages=0,gaps=[],marks=[],edges=[],

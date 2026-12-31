@@ -26,6 +26,8 @@ Supply one row per copy checked. Include the zone in the ID if needed. A missing
 
 `costs.csv`: `id,package,owner,currency,budget,changes,incurred,remaining,pending`
 
+Studio also reads two inputs that are not registers. A **Primavera P6 file** (`.xer`) needs no preparation. Add an earlier version to see what changed. A **rate file** (CSV or XLSX) needs headings for unit, output or labour hours, and cost. Useful extra headings are id, item, crew, persons, hours, material, equipment, total, price, currency, base date, location, source and quantity. Use only cost data that you may use.
+
 Use a single three-letter uppercase currency per file. Amounts in SAR also show US dollars at the official fixed rate of 3.75. Other currencies appear as entered, because their rates move. Enter plain decimal values with at most 16 integer digits and two decimal places. No currency signs, thousands separators, exponents or empty amounts. Confirm currency precision and tax treatment before use. Original and approved budgets and remaining work must be nonnegative. Credits and omissions may be signed.
 
 | Measure | Calculation |

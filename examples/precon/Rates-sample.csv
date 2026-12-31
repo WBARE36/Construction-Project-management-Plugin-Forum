@@ -1,0 +1,11 @@
+id,item,unit,crew,persons,hours,output,labour hours,labour,material,equipment,total,price,currency,base date,location,source,quantity
+R-01,"Block wall, 200 mm",m2,Masons,4,8,40,0.8,24.0,42,2,68.0,79.6,SAR,2026-01,Exampleville,Fictional quotation Q-01,320
+R-02,"Block wall, 100 mm",m2,Masons,4,8,52,0.615,18.45,28,2,48.45,56.98,SAR,2026-01,Exampleville,Fictional quotation Q-02,180
+R-03,"Lintel, precast",nr,Masons,4,8,32,1.0,30.0,55,3,88.0,102.8,SAR,2026-01,Exampleville,Fictional quotation Q-03,24
+R-04,Wall ties and mesh,m2,Masons,4,8,160,0.2,6.0,6,0.5,12.5,5,SAR,2026-01,Exampleville,Fictional quotation Q-04,500
+R-05,Parapet wall,m,Masons,4,8,25,1.28,61.44,38,2,78.4,93.92,SAR,2026-01,Exampleville,Fictional quotation Q-05,90
+R-06,Gypsum partition,m2,Drywall team,3,8,30,0.6,25.6,48,1,74.6,87.18,SAR,2026-01,Exampleville,Fictional quotation Q-06,640
+R-07,Suspended ceiling,m2,Drywall team,3,8,36,0.667,21.34,40,1,70.5,72.84,SAR,2026-01,Exampleville,Fictional quotation Q-07,700
+R-08,"Wall paint, two coats",m2,Painters,2,8,90,0.178,4.63,5,0.5,10.13,12.07,SAR,2026-01,Exampleville,Fictional quotation Q-08,2600
+R-09,"Door set, single",nr,Joiners,2,8,6,2.667,90.68,900,5,995.68,1113.38,SAR,2026-01,Exampleville,,42
+R-10,Skirting,LM,Joiners,2,8,70,0.229,7.79,14,1,22.79,26.63,SAR,2026-01,Exampleville,Fictional quotation Q-10,510

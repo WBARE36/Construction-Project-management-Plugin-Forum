@@ -6,7 +6,7 @@
 | Choose an agent workflow | [Skill directory](skills.md) and [field exercises](playbook.md) |
 | Install a plugin | [Supported layouts and CLI examples](install.md) |
 | Bring a CSV export | [Input contract and formulas](inputs.md) |
-| Prepare a project before site work | [Preconstruction guide](PRECONSTRUCTION.md) |
+| Prepare a project before site work | [Pre-Construction guide](PRE-CONSTRUCTION.md) |
 | See test results and limits | [Test report](TESTING.md) |
 | Check privacy | [Privacy and responsible use](../PRIVACY.md) |
 | Assess suitability | [Evaluation prompts](evaluation.md) and [research notes](origins.md) |

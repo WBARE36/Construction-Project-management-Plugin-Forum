@@ -1,10 +1,10 @@
-# Preconstruction guide
+# Pre-Construction guide
 
 Use this guide from the first feasibility question to the day the site team takes over. It applies to any country, building type and contract form. ICPP asks for the governing law, code, contract and measurement rules first and records them once for the project.
 
-**Start here:** attach your files and type `preconstruction`. Try it with the [fictional subcontract](../examples/precon/Subcontract-draft.txt).
+**Start here:** attach your files and type `pre-construction`. Try it with the fictional [subcontract](../examples/precon/Subcontract-draft.txt), [baseline](../examples/precon/Schedule-baseline.xer), [update](../examples/precon/Schedule-update.xer) and [rates](../examples/precon/Rates-sample.csv).
 
-![Preconstruction in seven steps](site/preconstruction.svg)
+![Pre-Construction in seven steps](site/preconstruction.svg)
 
 ## 1. Need and feasibility
 
@@ -42,9 +42,11 @@ Use this guide from the first feasibility question to the day the site team take
 | Does every interface have an owner? | [scope-boundary](../plugins/icpp-lead/skills/scope-boundary/SKILL.md) | [Scope and interface matrix](../plugins/icpp-lead/skills/scope-boundary/references/interfaces.md) |
 | Which work is missing between trades? | [trade-gaps](../plugins/icpp-commercial/skills/trade-gaps/SKILL.md) | [Trade coverage](../TRADES.md) |
 | Are the quantities reliable? | [quantity-review](../plugins/icpp-commercial/skills/quantity-review/SKILL.md) | [Estimate basis](../plugins/icpp-commercial/skills/quantity-review/references/estimate-basis.md) |
-| Are the rates supported? | [rate-review](../plugins/icpp-commercial/skills/rate-review/SKILL.md) | Licensed cost data or dated quotations |
+| Are the rates supported? | [rate-review](../plugins/icpp-commercial/skills/rate-review/SKILL.md) | [Unit rate build-up](../plugins/icpp-commercial/skills/rate-review/references/rate-build-up.md) and [units and production drivers](../plugins/icpp-commercial/skills/rate-review/references/units-and-drivers.md) |
+| How many crews and days? | [production-test](../plugins/icpp-controls/skills/production-test/SKILL.md) | [Productivity and duration](../plugins/icpp-controls/skills/production-test/references/productivity.md) |
 | Is there a better way to meet the need? | [value-options](../plugins/icpp-lead/skills/value-options/SKILL.md) | Function, life-cycle cost and risk |
-| Is the sequence realistic? | [sequence-options](../plugins/icpp-controls/skills/sequence-options/SKILL.md) | Access, output, seasons and long-lead items |
+| Is the sequence realistic? | [sequence-options](../plugins/icpp-controls/skills/sequence-options/SKILL.md) | [Building a baseline](../plugins/icpp-controls/skills/sequence-options/references/building-a-schedule.md) |
+| Is the baseline sound? | [critical-path](../plugins/icpp-controls/skills/critical-path/SKILL.md) | [Schedule quality review](../plugins/icpp-controls/skills/critical-path/references/schedule-quality.md) |
 
 ## 5. Tender and levelling
 
@@ -79,6 +81,8 @@ Use this guide from the first feasibility question to the day the site team take
 | --- | --- |
 | Sheet register and drawing set audit from searchable PDFs | Design adequacy, buildability and code interpretation |
 | Contract wording screen across 27 topics | Meaning, enforceability and negotiation |
+| Primavera P6 quality checks and comparison of two versions | Method, site logic and delay responsibility |
+| Unit rate arithmetic, labour hours and crew days | Market level of a rate and site conditions |
 | Decision log, revision register, cost forecast and critical path | Bid strategy, scoring reasons and award advice |
 
 ## Limits

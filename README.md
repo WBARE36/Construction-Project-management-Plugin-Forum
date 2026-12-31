@@ -10,19 +10,32 @@
 
 ## Which project stage?
 
-**From the first idea to final account, with the deepest support in preconstruction.** 55 of the 84 workflows serve the stages before site work starts. Many workflows serve more than one stage.
+**From the first idea to final account, with the deepest support in Pre-Construction.** 55 of the 84 workflows serve the stages before site work starts. Many workflows serve more than one stage.
 
-![ICPP across the project: 55 preconstruction, 42 construction and 12 handover workflows](docs/site/stages.svg)
+![ICPP across the project: 55 pre-construction, 42 construction and 12 handover workflows](docs/site/stages.svg)
 
 | Stage | Questions ICPP helps you answer | Type |
 | --- | --- | --- |
-| **Preconstruction** | Should we bid? Is the drawing set complete? What does the contract make us carry? Which scope has no owner? Are the bids comparable? | `preconstruction` |
+| **Pre-Construction** | Should we bid? Is the drawing set complete? What does the contract make us carry? Which scope has no owner? Are the bids comparable? | `pre-construction` |
 | **Construction** | Is the site using the current drawing? Which RFI holds up the critical path? What will the change cost? | `drawing` `rfi` `cost` `delay` `safety` |
 | **Handover and closeout** | Which system lacks acceptance evidence? What is still open in the final account? | `handover` |
 
-The [preconstruction guide](docs/PRECONSTRUCTION.md) covers contract terms, notices, bidding, scope gaps, permits, ground risk and estimates. It works in any country: ICPP asks for your governing law and contract form, then builds the review around them.
+The [pre-construction guide](docs/PRE-CONSTRUCTION.md) covers contract terms, notices, bidding, scope gaps, permits, ground risk and estimates. It works in any country: ICPP asks for your governing law and contract form, then builds the review around them.
 
 ![How ICPP works: attach files, confirm standards, run checks, trace evidence, you decide](docs/site/how-it-works.svg)
+
+## Who is it for?
+
+| I am a… | Start with | Type |
+| --- | --- | --- |
+| **Planner or scheduler** | A Primavera P6 file, or two versions to compare | `schedule` |
+| **Estimator** | A rate file with crews, output and cost | `rates` |
+| **Quantity surveyor** | The cost register, BOQ or payment application | `cost` |
+| **Contracts or claims engineer** | The contract, subcontract or notice file | `contract` |
+| **Site or project engineer** | The RFI log, daily records and drawings | `rfi` |
+| **Design or BIM coordinator** | The drawing set in searchable PDF | `drawing` |
+| **Safety or quality lead** | Redacted photos, inspections and NCRs | `safety` |
+| **Owner or project manager** | All records for one project | `all` |
 
 ## Start in three steps
 
@@ -58,13 +71,20 @@ Start a new session and try [the four-row example](START-HERE.md). For ZIP links
 | `safety` | Visible warning text, hazards to verify on site, poor image detail |
 | `drawing` | Sheet register from the title blocks, repeated numbers, gaps, open notes, schedule tags defined twice, site copies and revisions |
 | `contract` | Notice periods, payment, damages, indemnity, security, termination and terms that are missing |
-| `preconstruction` | Bid decision, contract, drawing set and risk workflows together |
+| `pre-construction` | Bid decision, contract, drawing set, rates and risk workflows together |
 | `rfi` | Late questions, missing closure evidence, existing requests |
 | `cost` | Budget, forecast, variance and pending changes |
-| `delay` | Activity logic, critical path and float |
+| `schedule` | Primavera P6 (XER): WBS by name, driving chain, logic, calendars, status and changes between two versions. Or a simple activity list with critical path and float |
+| `rates` | Unit rates you supply: crew, output, labour hours, cost and price must agree. Adds labour hours and crew days when you give quantities |
 | `handover` | Missing records and acceptance evidence |
 | `M-204` | One record, its sources and everything linked to it |
 | `all` | Everything above in one review |
+
+## Every word is defined first
+
+![One wall seen six ways: drawing, specification, WBS part, activity, cost item and BOQ line](docs/site/meaning.svg)
+
+A WBS part, an activity and a cost item can all be called "Block Wall". Mixing them gives a confident wrong answer. Each of the 84 workflows starts by saying what it means, and the AI reads the [glossary](GLOSSARY.md) before it touches your data. Reports show the name of each WBS part, not only its code.
 
 ## Standards first
 
