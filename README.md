@@ -2,9 +2,9 @@
 
 # Intelligent Construction Project Plugins (ICPP)
 
-**Construction project management in one conversation.** Attach a drawing, site photo, schedule or register, and type **safety**, **drawing**, **cost**, **delay** or **all**. ICPP asks which standards govern your project, runs real checks in Python, and gives you a draft Excel report and marked PDF to review.
+**Review a construction project from the records you already have.** Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
 
-![6 plugins · 84 workflows](https://img.shields.io/badge/plugins-6%20%C2%B7%2084%20workflows-123141) ![Claude · ChatGPT · Gemini · OpenCode](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-9a6700) [![MIT license](https://img.shields.io/badge/license-MIT-123141)](LICENSE)
+[Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](SECURITY.md) / [MIT](LICENSE)
 
 [**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md)
 
@@ -12,22 +12,28 @@
 
 ## Start in three steps
 
-1. **Try the example.** Extract [ICPP-Studio.zip](docs/ICPP-Studio.zip) into its own folder and open `START-HERE.html`. Select **RFI** and follow **RFI-17** to drawing **M-204**. It works offline.
-2. **Add it to your AI tool.** Pick your platform in [Download for your platform](#download-for-your-platform). No AI tool? Double-click `Run-ICPP.cmd` (Windows) or `Run-ICPP.command` (macOS).
-3. **Attach your files in a new chat** and type what you need. Answer the standards questions once per project, then review the Excel rows and marked copies before acting.
+1. **See an example.** Open [the sample review](examples/report.md). Check **RFI-17** against [the original log](examples/cedar-quay/field.csv). No installation required.
+2. **Run all six together.** [Download ICPP Studio](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/raw/refs/heads/main/docs/ICPP-Studio.zip) and extract it. Open `START-HERE.html` for the offline walkthrough. To create a new report, use the launcher below.
+3. **Try one project.** Put approved copies in a separate folder. Choose a review date, tell your agent which standards apply. Try `rfi`, `cost` or `all`. Check **Gaps** and **Run** before acting.
 
 ## Download for your platform
 
-| Platform | Download | How to install |
+| I want to… | What to use | First step |
 | --- | --- | --- |
-| **Claude app** (claude.ai and desktop) | [ICPP-Claude-Plugin.zip](docs/ICPP-Claude-Plugin.zip) | Open **Plugins**, choose **Add**, then **Upload plugin**, and select the ZIP. |
-| **Claude Code** | Install from GitHub | Run `claude plugin marketplace add WBARE36/construction-project-management-plugins`, then `claude plugin install icpp-field@icpp` (or any plugin below). |
-| **ChatGPT and OpenAI Codex** | [ICPP-ChatGPT-Plugin.zip](docs/ICPP-ChatGPT-Plugin.zip) | Once listed, add ICPP from the plugin directory. Developers can upload the ZIP on the OpenAI Platform **Plugins** page. In Codex CLI, extract [ICPP-Studio.zip](docs/ICPP-Studio.zip) and run `Install-Codex.cmd` (Windows) or `Install-Codex.command` (macOS). |
-| **Gemini CLI** | [ICPP-Studio.zip](docs/ICPP-Studio.zip) | Extract it and run `gemini` in that folder, then type `/icpp safety demo`. |
-| **OpenCode** | [ICPP-Studio.zip](docs/ICPP-Studio.zip) | Extract it and run `opencode` in that folder, then type `/icpp all demo`. |
-| **No AI tool** | [ICPP-Studio.zip](docs/ICPP-Studio.zip) | Extract it and double-click `Run-ICPP.cmd` (Windows) or `Run-ICPP.command` (macOS). Needs Python 3.10 or later. |
+| Run locally without an AI account | [Studio](docs/ICPP-Studio.zip) | Extract it. Use `Run-ICPP.cmd` on Windows or `Run-ICPP.command` on macOS. On Linux, use `python3 start.py`. Press Enter for the demo. |
+| Use one plugin with Codex CLI | [Install a single plugin](docs/install.md#install-from-github) | Use the two terminal commands below. |
+| Use all workflows with Codex | [Studio](docs/ICPP-Studio.zip) | Run `Install-Codex.cmd` or `Install-Codex.command` from the extracted Studio folder. |
+| Use Claude Code | [Marketplace instructions](docs/install.md#install-from-github) | In a Claude Code session enter `/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum` then `/plugin install icpp-field@icpp`. |
+| Try another host | [Claude package](docs/ICPP-Claude-Plugin.zip) · [ChatGPT package](docs/ICPP-ChatGPT-Plugin.zip) · [Gemini CLI or OpenCode](docs/install.md) | Check the host’s plugin support and permissions. These are distribution files, with no directory listing implied. |
 
-On GitHub, select the ZIP and choose **Download raw file**. A ZIP from the green **Code** button is the source code, not the plugin. Full details are in the [installation guide](docs/install.md).
+**Codex CLI** · Example for the Field plugin
+
+```sh
+codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
+codex plugin add icpp-field@icpp
+```
+
+Start a new session and try [the four-row example](START-HERE.md). For ZIP links on GitHub, select **Download raw file**. The green **Code** button downloads the source repository. Python 3.10+ is required for local checks. Desktop setup asks before downloading missing packages. Scans also need English Tesseract OCR. [Setup and troubleshooting](docs/install.md)
 
 ## What can I ask?
 
@@ -74,7 +80,7 @@ Punch list, Turnover documentation review, Warranty claim management, Lessons le
 
 ![ICPP workflow breakdown structure: 84 workflows in 6 plugins](docs/site/workflow-breakdown.svg)
 
-The [workflow breakdown](docs/WORKFLOWS.md) adds project stages for every practice. The [interactive map](https://wbare36.github.io/construction-project-management-plugins/workflows.html) on the project website lets you search and filter them.
+The [workflow breakdown](docs/WORKFLOWS.md) adds project stages for every practice. To search by project stage, download [the interactive map](docs/workflows.html) and open it locally.
 
 ## Every finding is traceable
 
@@ -122,9 +128,9 @@ Use your own registers with the [input guide](docs/inputs.md). Keep project data
 
 I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. Download links will appear here.
 
-## About the author
+## Work with Wahid Billah
 
-I'm **Wahid Billah**, a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of hands-on work and research with AI models in construction, and every answer it gives shows its evidence.
+**Wahid Billah** · Creator and maintainer of ICPP.
 
 I build custom plugins, run paid pilots, connect reporting systems and lead team workshops. [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [GitHub](https://github.com/WBARE36)
 

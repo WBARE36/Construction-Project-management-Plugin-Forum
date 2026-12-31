@@ -1,5 +1,7 @@
 # Choose how to use ICPP
 
+**Choose one path.** For all six workflow groups, use Studio. For a single plugin, use [Install from GitHub](#install-from-github). The local first-run example requires no project data or API key.
+
 ## One complete plugin
 
 Download [ICPP-Studio.zip](ICPP-Studio.zip). Extract it to a clean, permanent folder unless your host accepts the ZIP directly. Open `START-HERE.html` for the offline example. A ZIP downloaded with GitHub's **Code** button contains the source repository. The ready-to-install file is inside its `docs` folder.
@@ -14,7 +16,7 @@ Download [ICPP-Studio.zip](ICPP-Studio.zip). Extract it to a clean, permanent fo
 | OpenCode | Launch `opencode` in the extracted folder or source checkout. The command selects the coordinator. | `/icpp all demo` |
 | No agent | Run the local Run-ICPP launcher and press Enter for the sample. | `all` |
 
-OpenCode has one primary coordinator and seven specialist definitions in .opencode/agents. Gemini CLI uses a project command and GEMINI.md. The ZIP also contains extension metadata. Agent hosts vary in their plugin and execution support. The Python engine is tested on Python 3.10 to 3.14 on Windows and Linux. All six plugins and Studio pass Claude Code's plugin check and install from this repository, and the ChatGPT package meets OpenAI's published submission rules. Gemini CLI and OpenCode use the same engine; try the demo in your own host first. Check provider permissions before sharing private materials.
+Gemini CLI and OpenCode use project instructions. Model access, plugin upload and Python permissions depend on your account and host version. A plugin archive alone does not give a chat the ability to execute code. Try the offline example before sharing any project material.
 
 ### Codex CLI without the installer
 
@@ -40,19 +42,19 @@ Upgrading from the original release? See the [migration notes](../CHANGELOG.md).
 
 ### Install from GitHub
 
-For the Field plugin, run the two commands for your host. Review the [source](https://github.com/WBARE36/construction-project-management-plugins) before enabling a plugin. If a team policy restricts external marketplaces, consult your administrator.
+For the Field plugin, run the two commands for your host. Review the [source](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) before enabling a plugin. If a team policy restricts external marketplaces, consult your administrator.
 
 **Codex CLI**
 
 ```sh
-codex plugin marketplace add WBARE36/construction-project-management-plugins
+codex plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
 codex plugin add icpp-field@icpp
 ```
 
 **Claude Code session**
 
 ```text
-/plugin marketplace add WBARE36/construction-project-management-plugins
+/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum
 /plugin install icpp-field@icpp
 ```
 
@@ -85,11 +87,11 @@ claude plugin marketplace add .
 claude plugin install icpp-field@icpp
 ```
 
-Open a fresh session. Try `/icpp-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format. All six plugins install from this marketplace and pass `claude plugin validate`.
+Open a fresh session. Try `/icpp-field:field-queue` with a file and a review date. The [Claude marketplace](../.claude-plugin/marketplace.json) follows the published format.
 
 ## Other hosts
 
-Every plugin includes a root Agent Plugins 1.0 manifest and standard `skills/<name>/SKILL.md` folders. When a host accepts one skill at a time, copy its entire folder including references, examples and scripts. Keep the plugin’s LICENSE and NOTICE.md alongside any redistributed copy. Check the host's documented import route. An entire repository ZIP is a source checkout, not a single-plugin upload.
+Every plugin includes a root Agent Plugins 1.0 manifest and standard `skills/<name>/SKILL.md` folders. Keep the complete plugin folder. A single skill folder omits the shared reporting libraries. Keep the plugin’s LICENSE and NOTICE.md alongside any redistributed copy. Check the host's documented import route. An entire repository ZIP is a source checkout, not a single-plugin upload.
 
 ## Permissions and test
 
@@ -102,6 +104,14 @@ python skills/field-queue/scripts/check.py skills/field-queue/examples/field.csv
 ```
 
 Expect two review items, RFI-17 and NCR-03. Use synthetic inputs first. Check the exact installed version when updating from a cached marketplace.
+
+## Troubleshooting
+
+- **Repository not found** — open [the public forum](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) and copy the exact owner and repository from this page. Use `icpp` for the six-plugin marketplace and `icpp-local` for extracted Studio.
+- **No plugin found** — run `codex plugin marketplace list`. If a cached marketplace points elsewhere, try the local checkout instructions above in a fresh profile. Reopen your session.
+- **Wrong ZIP** — inside the source checkout, extract `docs/ICPP-Studio.zip` to a new folder. The Studio folder contains `start.py` and `.codex-plugin/plugin.json`. Leave hidden directories intact.
+- **Command unavailable** — check `codex plugin --help` or run the local desktop launcher. On macOS or Linux, use `python3 start.py` from the extracted folder.
+- **Missing evidence** — confirm the file and cut-off. Check Gaps for unreadable scans, missing records or a guided task. Do not infer an approval.
 
 ## Format references
 
