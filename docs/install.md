@@ -38,8 +38,6 @@ The local engine needs Python 3.10 or newer. Use Windows Run-ICPP.cmd, macOS Run
 
 Use the [standalone demo](../README.md) without an agent, or use one or more skills through a compatible host. The six plugins are independent. None requires an MCP server.
 
-Upgrading from the original release? See the [migration notes](../CHANGELOG.md).
-
 ### Install from GitHub
 
 For the Field plugin, run the two commands for your host. Review the [source](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) before enabling a plugin. If a team policy restricts external marketplaces, consult your administrator.
@@ -107,11 +105,12 @@ Expect two review items, RFI-17 and NCR-03. Use synthetic inputs first. Check th
 
 ## Troubleshooting
 
-- **Repository not found** — open [the public forum](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) and copy the exact owner and repository from this page. Use `icpp` for the six-plugin marketplace and `icpp-local` for extracted Studio.
-- **No plugin found** — run `codex plugin marketplace list`. If a cached marketplace points elsewhere, try the local checkout instructions above in a fresh profile. Reopen your session.
-- **Wrong ZIP** — inside the source checkout, extract `docs/ICPP-Studio.zip` to a new folder. The Studio folder contains `start.py` and `.codex-plugin/plugin.json`. Leave hidden directories intact.
-- **Command unavailable** — check `codex plugin --help` or run the local desktop launcher. On macOS or Linux, use `python3 start.py` from the extracted folder.
-- **Missing evidence** — confirm the file and cut-off. Check Gaps for unreadable scans, missing records or a guided task. Do not infer an approval.
+- **Repository not found**: open [the project page](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum) and copy the exact owner and repository from this page. Use `icpp` for the six-plugin marketplace and `icpp-local` for extracted Studio.
+- **No plugin found**: run `codex plugin marketplace list`. If a cached marketplace points elsewhere, try the local checkout instructions above in a fresh profile. Reopen your session.
+- **Wrong ZIP**: inside the source checkout, extract `docs/ICPP-Studio.zip` to a new folder. The Studio folder contains `start.py` and `.codex-plugin/plugin.json`. Leave hidden directories intact.
+- **404 on a download**: use the links on the [project page](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum). Older bookmarks may point to another address.
+- **Command unavailable**: check `codex plugin --help` or run the local desktop launcher. On macOS or Linux, use `python3 start.py` from the extracted folder.
+- **Missing evidence**: confirm the file and cut-off. Check Gaps for unreadable scans, missing records or a guided task. Do not infer an approval.
 
 ## Format references
 

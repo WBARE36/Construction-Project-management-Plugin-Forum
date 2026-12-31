@@ -25,10 +25,10 @@ The public website uses the docs folder. For GitHub Pages choose the main branch
 
 ## Approve a release
 
-The maintainer reviews the proposed version, signs off the changelog and selects the release commit. Attach the six ZIPs and SHA256SUMS produced by the same build. Keep released tags immutable. Publish corrections under a new version.
+The maintainer reviews the proposed version, signs off the changelog and selects the release commit. Attach the six ZIPs and SHA256SUMS produced by the same build. Keep released tags immutable. Publish later changes under a new version.
 
 The repository name, website, suggested About description and topics are recorded in [discovery settings](../.github/discovery.json). Apply the approved wording and topics in GitHub. The file itself does not change GitHub settings.
 
 ## Studio release
 
-Run the full suite with the packages in requirements.txt and English Tesseract installed. Run python tools/studio_bundle.py docs/ICPP-Studio.zip and update docs/ICPP-Studio.sha256 from those bytes. Check the assembled plugin from an empty folder. Keep project files outside it. The [search guide](discovery.md) explains the private-to-public handoff.
+Run the full suite with the packages in requirements.txt and English Tesseract installed. Run python tools/studio_bundle.py docs/ICPP-Studio.zip and update docs/ICPP-Studio.sha256 from those bytes. Check the assembled plugin from an empty folder. Keep project files outside it.

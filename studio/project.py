@@ -11,7 +11,7 @@ from zipfile import ZipFile
 from icpp import PLUGINS, review
 from .intake import prepare
 from . import PRODUCT, VERSION, MAINTAINER
-from . import standard
+from . import clauses, sheets, standard
 from .routes import SKILLS, plan, tokens
 from .retrieve import search
 from .vision import IMAGE, pages
@@ -89,6 +89,26 @@ def document(path):
 
 def fields(r):
     return " | ".join(f"{k}={v}" for k, v in r.items())
+
+
+def standard_text(value):
+    """Keep spreadsheet programs from reading sheet text as a formula."""
+    value = str(value)
+    return "'"+value if value.startswith(tuple("=+-@\t\r")) else value
+
+
+def sheet_marks(page, size, reading):
+    method = "PDF text" if reading == "PDF text" else "Tesseract"
+    def mark(box, label, kind, note):
+        coords = [max(0.0, min(1.0, float(a)/b)) for a, b in zip(box, size*2)]
+        if coords[0] < coords[2] and coords[1] < coords[3]:
+            yield dict(box=coords, label=label[:80], kind=kind, method=method, score=None, note=note, ref="")
+    out = []
+    for block in page["blocks"]:
+        out += mark(block["box"], block["number"], "Title block", "Sheet number read from the title block.")
+    for note in page["notes"][:12]:
+        out += mark(note["box"], note["text"], "Open note", "Ask the design lead to close this note or issue the missing information.")
+    return out
 
 
 def collect(folder, out, prompt, day, title):
@@ -198,6 +218,8 @@ def _collect(folder, out, prompt, day, title, stage):
         eid = cite(name,place,text)
         for word in sorted(set(tokens(text)) & set(folded)):
             connect("@"+eid,"mentions",folded[word],eid)
+    set_pages, passages = [], []
+    contract = bool({"contract-matrix","event-notice","subcontract-brief","bid-screen","award-review"} & set(route["skills"])) or len(route["checks"]) == len(PLUGINS)
     observations = {}
     if "observations.csv" in files:
         for i,r in read_csv(folder / "observations.csv"):
@@ -220,6 +242,8 @@ def _collect(folder, out, prompt, day, title, stage):
         ext = p.suffix.lower()
         try:
             if ext in (".txt",".md",".docx",".csv"):
+                if contract and ext != ".csv":
+                    passages.append((name, "", "\n".join(text for _, text in document(p))))
                 for place, text in document(p):
                     eid = cite(name, place, text)
                     for word in sorted(set(tokens(text)) & set(folded)):
@@ -235,6 +259,16 @@ def _collect(folder, out, prompt, day, title, stage):
                         connect(page_node, "mentions", key, eid)
                     if issue:
                         gap(name, f"Page {pg}. {issue}")
+                    words = [(w, box) for w, box, _ in stats.pop("words")]
+                    if contract:
+                        passages.append((name, f"Page {pg}", "\n".join(sheets.phrase(r) for r in sheets.lines(words))))
+                    if ext == ".pdf" and "design" in route["groups"]:
+                        page = dict(file=name, page=pg, node=page_node, marks=[], **sheets.read(words, im.width, im.height))
+                        set_pages.append(page)
+                        own = {b["number"].casefold() for b in page["blocks"]}
+                        marks = [m for m in marks if m["kind"] != "Candidate ID"
+                                 or (m["label"].casefold() not in own and sheets.number(m["label"].strip("()[]{}.,:;")))]
+                        marks = (sheet_marks(page, im.size, stats["reading"]) + marks)[:30]
                     if stats["low_detail"]:
                         gap(name, f"Page {pg} has low image detail. Inspect the source.")
                     d["images"].append(dict(eid=eid, width=im.width, height=im.height, **stats))
@@ -255,6 +289,13 @@ def _collect(folder, out, prompt, day, title, stage):
                             continue
                         if m["kind"] == "Observation":
                             connect(page_node,"observation from","@"+m["source_eid"],m["source_eid"])
+                        if m["kind"] == "Title block":
+                            page["marks"].append(m["id"])
+                            continue
+                        if m["kind"] == "Open note":
+                            finding(page_node, "design", "Verify", f"Open note on page {pg}. "+m["label"], "Design lead",
+                                    m["note"], m["id"], skill="sheet-index", **location)
+                            continue
                         candidate = m["kind"] == "Candidate ID"
                         finding(page_node, "design" if candidate else "field", "Verify", m["kind"]+" / "+m["label"],
                                 "Document control" if candidate else "Site reviewer", m["note"], m["id"],
@@ -271,6 +312,54 @@ def _collect(folder, out, prompt, day, title, stage):
             raise
         except Exception as error:
             gap(name, f"Review incomplete. {type(error).__name__}. {str(error)[:140]}")
+    ran = set()
+    if set_pages:
+        issues, register = sheets.compare(set_pages)
+        where = {(p["file"], p["page"]): p for p in set_pages}
+        for item in issues:
+            first = where[item["refs"][0]]
+            native = all(where[r]["words"] for r in item["refs"])
+            finding(first["node"], "design", "Verify", item["check"]+". "+item["detail"], "Document control", item["action"],
+                    " ".join(first["marks"]), skill="sheet-index",
+                    **standard.rating("location" if native else "visual", "Sheet text read and compared across the supplied set.",
+                                      "Original sheets and the controlled issue register"))
+        if any(r["number"] for r in register):
+            ran.add("sheet-index")
+            with (out / "Sheet-Register.csv").open("w", encoding="utf-8", newline="") as target:
+                writer = csv.DictWriter(target, fieldnames=list(register[0]), lineterminator="\n")
+                writer.writeheader()
+                writer.writerows({k: standard_text(v) for k, v in r.items()} for r in register)
+        elif "design" not in rows:
+            gap("Drawing set", "No title block could be read. Supply searchable PDFs or a drawing register.")
+    for name in dict.fromkeys(p[0] for p in passages):
+        result = clauses.screen([p for p in passages if p[0] == name])
+        if not result["contract_like"]:
+            continue
+        ran.add("contract-matrix")
+        own = [e for e in d["evidence"] if e["file"] == name]
+
+        def located(ref):
+            return next((e for e in own if (not ref["place"] or e["place"] == ref["place"]) and ref["text"][:24] in e["text"]),
+                        next((e for e in own if e["place"] == ref["place"]), own[0]))["node"]
+
+        need = "Executed contract, governing law and a qualified contract professional"
+        for cue in result["cues"]:
+            at = f"Clause {cue['clause']}. " if cue["clause"] else ""
+            finding(located(cue), "commercial", "Verify", f"{cue['cue']}. {at}{cue['text']}", "Contract professional", cue["action"],
+                    skill="contract-matrix", **standard.rating("location", "Contract wording located by a repeatable text rule.", need))
+        for topic in result["topics"]:
+            if topic["found"]:
+                ref = topic["refs"][0]
+                clause_list = ", ".join(dict.fromkeys(r["clause"] or r["place"] or "unnumbered" for r in topic["refs"]))
+                values = "; ".join(dict.fromkeys(v for r in topic["refs"] for v in r["values"]))
+                finding(located(ref), "commercial", "Info", f"{topic['topic']}. Located at {clause_list}."+(f" Values shown: {values}." if values else ""),
+                        "Contract professional", topic["question"], skill="contract-matrix",
+                        **standard.rating("location", "Contract wording located by a repeatable text rule.", need))
+        absent = [t["topic"] for t in result["topics"] if not t["found"]]
+        if absent:
+            gap(name, "Terms not located by the text screen: "+", ".join(absent)+". Check the full contract and its schedules.")
+        if not result["governing_law"]:
+            gap(name, "Governing law not located. Ask the user and record it in project-standards.md.")
     for key in observations:
         gap("observations.csv", f"No matching page for {key[0]}, page {key[1]}.")
     if route["vision"] and not any(index["@"+r["eid"]]["file"].lower().endswith(tuple(IMAGE))
@@ -314,7 +403,7 @@ def _collect(folder, out, prompt, day, title, stage):
             finding(source["node"], role, "Verify", f"{r['origin'].title()} draft {eid}. {r['statement']}",
                     r.get("owner") or "Unassigned", r["next_step"], draft_eid=eid, skill=skill, origin=r["origin"], **grade)
             recorded.add(skill)
-    for skill in sorted(set(route["guided"]) - recorded):
+    for skill in sorted(set(route["guided"]) - recorded - ran):
         gap(skill, "Guided workflow. Send the indexed evidence to an authorised reviewer or use the skill in your host.")
     d["hits"], d["model"] = search(route["query"], d["evidence"], d["edges"])
     if not route["skills"] and not d["hits"]:

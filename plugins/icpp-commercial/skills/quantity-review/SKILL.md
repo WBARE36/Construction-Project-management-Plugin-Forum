@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Quantity takeoff, Bi
 2. Recompute representative high-value items.
 3. Reconcile gross area, deductions, laps, waste and provisional items by work zone.
 
+Read [estimate basis](references/estimate-basis.md) for the basis record, sensitivity checks and common omissions.
+
 ## Deliverable
 
 Independent check sheet with source dimensions, measured quantity, variance and open exclusions.

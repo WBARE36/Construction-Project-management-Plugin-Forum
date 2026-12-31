@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Obligations register
 2. Extract responsible party, trigger, service method, notice timing, insurance, securities and approval limits.
 3. Track conflicts and ask the contract professional for interpretation.
 
+Read [contract review](references/contract-review.md) for the full topic list, warning signs and grading. Read [legal context](references/legal-context.md) when the governing law or site location affects an answer. For a searchable contract run `python ../../clauses.py "contract-file" --law "confirmed law" --form "confirmed form"` from this skill folder. The screen locates wording. It gives no legal interpretation.
+
 ## Deliverable
 
 Obligation matrix with precise clause locations, owners, evidence requirements and calendar assumptions.

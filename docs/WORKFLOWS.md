@@ -1,6 +1,6 @@
 # ICPP workflow breakdown
 
-All 84 workflows, named with the terms construction and project management teams use on real projects. Each entry says what the practice is, why a project needs it and what ICPP does. Generated from `docs/terms.csv` and `docs/workflows.csv` by `tools/workflow_map.py`. Open the [interactive map](https://wbare36.github.io/construction-project-management-plugins/workflows.html) to search and filter.
+All 84 workflows, named with the terms construction and project management teams use on real projects. Each entry says what the practice is, why a project needs it and what ICPP does. Generated from `docs/terms.csv` and `docs/workflows.csv` by `tools/workflow_map.py`. Download the [interactive map](workflows.html) and open it in a browser to search and filter.
 
 ![ICPP workflow breakdown structure](site/workflow-breakdown.svg)
 

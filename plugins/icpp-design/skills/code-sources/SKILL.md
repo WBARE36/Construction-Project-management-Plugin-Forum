@@ -12,6 +12,8 @@ Use the supplied project evidence. Relevant records include Code and authority m
 3. Record adoption evidence, amendments, dates and limits.
 4. Separate guidance from enacted provisions.
 
+Read [codes, permits and approvals](references/permits.md) to find the governing set and build a permit matrix.
+
 ## Deliverable
 
 Source register, links or supplied document locations, open interpretation questions and responsible reviewer.

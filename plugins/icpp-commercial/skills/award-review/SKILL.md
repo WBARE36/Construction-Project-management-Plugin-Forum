@@ -13,6 +13,8 @@ Use the supplied project evidence. Relevant records include Bid receipt and conf
 4. Check sensitivity to unresolved exclusions.
 5. Distinguish eligibility from ranking and document each assessment reason.
 
+Read [tender evaluation](references/evaluation.md) for the sequence, technical evidence and recommendation file.
+
 ## Deliverable
 
 Scoring table, unresolved clarifications, conditions and recommendation to the proper authority.

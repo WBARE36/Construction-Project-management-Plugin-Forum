@@ -71,7 +71,7 @@ def markdown(stages, items):
            f"All {len(items)} workflows, named with the terms construction and project management teams use on real projects. "
            "Each entry says what the practice is, why a project needs it and what ICPP does. "
            "Generated from `docs/terms.csv` and `docs/workflows.csv` by `tools/workflow_map.py`. "
-           "Open the [interactive map](https://wbare36.github.io/construction-project-management-plugins/workflows.html) to search and filter.", "", "![ICPP workflow breakdown structure](site/workflow-breakdown.svg)", ""]
+           "Download the [interactive map](workflows.html) and open it in a browser to search and filter.", "", "![ICPP workflow breakdown structure](site/workflow-breakdown.svg)", ""]
     for plugin, (key, title) in PLUGINS.items():
         mine = [i for i in items if i["plugin"] == key]
         out += [f"## {title} ({len(mine)})", "", "```mermaid", "%%{init: {'theme': 'neutral'}}%%", "flowchart LR",

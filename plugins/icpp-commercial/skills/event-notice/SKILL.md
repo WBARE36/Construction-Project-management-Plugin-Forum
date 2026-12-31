@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Early warning and no
 2. Verify counting rules and holidays before proposing a deadline.
 3. State observed impact, mitigation and missing particulars separately.
 
+Read [notice regimes](references/notice-regimes.md) to recognise the contract pattern and collect the facts a notice needs. The signed clause always governs.
+
 ## Deliverable
 
 Unsent draft, source map, unresolved timing risks and service checklist for the authorised sender.

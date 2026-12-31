@@ -60,7 +60,7 @@ class Proof:
             occupied = []
             for n, m in enumerate(group):
                 m["pdf_page"] = self.count
-                color = TEAL if m["kind"] == "Record" else RED
+                color = TEAL if m["kind"] in ("Record", "Title block") else RED
                 x0, y0, x1, y1 = m["box"]
                 x, y = left+w*x0, bottom+h*(1-y1)
                 rw, rh = w*(x1-x0), h*(y1-y0)

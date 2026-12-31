@@ -1,0 +1,27 @@
+FICTIONAL SUBCONTRACT DRAFT FOR TESTING. Harbour Row Offices. Written for ICPP.
+
+1. Documents
+1.1 If the documents disagree, the Conditions prevail over the Specification and the Specification prevails over the Drawings.
+1.2 This Subcontract is governed by the laws of Exampleland. The parties will confirm the seat of arbitration before signature.
+2. Scope and design
+2.1 The scope of the works includes the curtain wall, brackets, firestopping at slab edges and testing.
+2.2 The Subcontractor is responsible for the design of the curtain wall and warrants that it will be fit for its intended purpose.
+3. Time
+3.1 The Time for Completion is 140 days from the commencement date.
+3.2 The Subcontractor must notify the Contractor of any delay within 7 days of the event. Notice within this period is a condition precedent to any extension of time.
+3.3 Delay damages are USD 4,000 per day.
+3.4 An extension of time is the sole remedy for delay caused by the Contractor.
+4. Changes
+4.1 No variation is valid unless the Contractor's Representative signs it before the work starts.
+5. Payment
+5.1 The Contract Price is a lump sum of USD 1,250,000.
+5.2 The Contractor will pay the Subcontractor within 14 days after receipt of the corresponding payment from the Employer.
+5.3 Retention is 10% of each interim payment.
+5.4 The Subcontractor will provide an on-demand performance bond of [insert amount].
+6. Risk
+6.1 The Subcontractor will indemnify the Contractor against any and all claims howsoever arising.
+6.2 The Contractor gives no warranty as to the accuracy of the survey information.
+6.3 The Contractor may suspend the works at any time without compensation.
+6.4 The Contractor may terminate this Subcontract at any time for convenience.
+7. Defects
+7.1 The defects liability period is 24 months from taking over.

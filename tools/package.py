@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {
     "plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json",
-    "assets/icon.png", "assets/icon-dark.png", "evidence.py", "search.py", "LICENSE", "README.md", "NOTICE.md", "OUTPUT.md", "STANDARDS.md", "TRADES.md",
+    "assets/icon.png", "assets/icon-dark.png", "evidence.py", "search.py", "LICENSE", "README.md", "NOTICE.md", "OUTPUT.md", "STANDARDS.md", "TRADES.md", "PRIVACY.md",
     "reporting/standard.py", "reporting/workbook.py", "reporting/report.xlsx",
     "reporting/standalone.py", "reporting/__init__.py", "reporting/workflows.csv", "reporting/guidance.csv",
 }
@@ -24,6 +24,7 @@ def build(folder, target):
     if manifest["name"] != folder.name:
         raise ValueError(f"manifest name mismatch in {folder}")
     filenames = {folder / path for path in ALLOWED}
+    filenames.update(folder / name for name in ("sheets.py", "clauses.py") if (folder / name).is_file())
     for pattern in PATTERNS:
         filenames.update(folder.glob(pattern))
     archive = target / f"{folder.name}-{manifest['version']}.zip"

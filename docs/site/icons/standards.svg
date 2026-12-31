@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
-<title id="t">Standards gate</title>
-<rect x="1" y="1" width="62" height="62" rx="14" fill="#f1f5f3" stroke="#dbe4e2" stroke-width="2"/>
-<g fill="none" stroke="#123141" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-<path d="M32 10l18 7v12c0 12-8 20-18 25-10-5-18-13-18-25V17z"/><path d="M24 32l6 6 11-12" stroke="#00665e"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t"><title id="t">Standards first</title><rect width="512" height="512" rx="104" fill="#ffcb2b"/><path d="M333.3 140.7L448.5 256L333.3 371.3L218 256Z" fill="#1c2529"/><circle cx="218" cy="256" r="150" fill="#ffffff" stroke="#1c2529" stroke-width="26"/><g transform="translate(218 256) scale(1.16)" fill="none" stroke="#1c2529" stroke-width="13.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0-44C-26-64-60-64-88-54V54C-60 44-26 44 0 64C26 44 60 44 88 54V-54C60-64 26-64 0-44Z"/><path d="M0-44C26-64 60-64 88-54V54C60 44 26 44 0 64Z" fill="#ffcb2b"/></g></svg>

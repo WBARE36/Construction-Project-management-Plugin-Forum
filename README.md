@@ -4,9 +4,27 @@
 
 **Review a construction project from the records you already have.** Start with a drawing, schedule, site photo or register. Find the row behind a cost variance, see which revision is on site or follow an overdue RFI to the affected activity. Review the evidence in Excel and inspect marked copies of drawings.
 
-[Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](SECURITY.md) / [MIT](LICENSE)
+[Project stages](#which-project-stage) / [Six plugins](#six-plugins-84-workflows) / [84 workflows](docs/WORKFLOWS.md) / [Reporting](OUTPUT.md) / [Privacy](PRIVACY.md) / [MIT](LICENSE)
 
 [**Download**](#download-for-your-platform) · [Sample Excel report](examples/review/ICPP-Review.xlsx) · [Marked PDF](examples/review/ICPP-Markups.pdf) · [Workflow map](docs/WORKFLOWS.md) · [Installation](docs/install.md)
+
+## Which project stage?
+
+**From the first idea to final account, with the deepest support in preconstruction.** 55 of the 84 workflows serve the stages before site work starts. Many workflows serve more than one stage.
+
+```mermaid
+%%{init: {'theme': 'neutral'}}%%
+flowchart LR
+  A["Preconstruction<br/>55 workflows"] --> B["Construction<br/>42 workflows"] --> C["Handover and closeout<br/>12 workflows"]
+```
+
+| Stage | Questions ICPP helps you answer | Type |
+| --- | --- | --- |
+| **Preconstruction** | Should we bid? Is the drawing set complete? What does the contract make us carry? Which scope has no owner? Are the bids comparable? | `preconstruction` |
+| **Construction** | Is the site using the current drawing? Which RFI holds up the critical path? What will the change cost? | `drawing` `rfi` `cost` `delay` `safety` |
+| **Handover and closeout** | Which system lacks acceptance evidence? What is still open in the final account? | `handover` |
+
+The [preconstruction guide](docs/PRECONSTRUCTION.md) covers contract terms, notices, bidding, scope gaps, permits, ground risk and estimates. It works in any country: ICPP asks for your governing law and contract form, then builds the review around them.
 
 ![How ICPP works: attach files, confirm standards, run checks, trace evidence, you decide](docs/site/how-it-works.svg)
 
@@ -24,7 +42,9 @@
 | Use one plugin with Codex CLI | [Install a single plugin](docs/install.md#install-from-github) | Use the two terminal commands below. |
 | Use all workflows with Codex | [Studio](docs/ICPP-Studio.zip) | Run `Install-Codex.cmd` or `Install-Codex.command` from the extracted Studio folder. |
 | Use Claude Code | [Marketplace instructions](docs/install.md#install-from-github) | In a Claude Code session enter `/plugin marketplace add WBARE36/Construction-Project-management-Plugin-Forum` then `/plugin install icpp-field@icpp`. |
-| Try another host | [Claude package](docs/ICPP-Claude-Plugin.zip) · [ChatGPT package](docs/ICPP-ChatGPT-Plugin.zip) · [Gemini CLI or OpenCode](docs/install.md) | Check the host’s plugin support and permissions. These are distribution files, with no directory listing implied. |
+| Use the Claude app | [Claude package](docs/ICPP-Claude-Plugin.zip) | Open **Plugins**, choose **Add**, then **Upload plugin** and select the ZIP. |
+| Use ChatGPT | [ChatGPT package](docs/ICPP-ChatGPT-Plugin.zip) | Developers can upload the ZIP on the OpenAI Platform **Plugins** page. |
+| Use Gemini CLI or OpenCode | [Studio](docs/ICPP-Studio.zip) | Extract it, open that folder in the tool and type `/icpp safety demo`. |
 
 **Codex CLI** · Example for the Field plugin
 
@@ -40,7 +60,9 @@ Start a new session and try [the four-row example](START-HERE.md). For ZIP links
 | Type | What ICPP checks |
 | --- | --- |
 | `safety` | Visible warning text, hazards to verify on site, poor image detail |
-| `drawing` | Drawing references, site copies and authorised revisions |
+| `drawing` | Sheet register from the title blocks, repeated numbers, gaps, open notes, schedule tags defined twice, site copies and revisions |
+| `contract` | Notice periods, payment, damages, indemnity, security, termination and terms that are missing |
+| `preconstruction` | Bid decision, contract, drawing set and risk workflows together |
 | `rfi` | Late questions, missing closure evidence, existing requests |
 | `cost` | Budget, forecast, variance and pending changes |
 | `delay` | Activity logic, critical path and float |
@@ -56,27 +78,63 @@ Before any review, ICPP asks which standards bind your project, records the answ
 
 ## Six plugins, 84 workflows
 
-Every workflow is named with the practice term used on real construction projects. [WORKFLOWS.md](docs/WORKFLOWS.md) explains each one: what it is, why a project needs it and what ICPP does.
+Select a plugin to see its workflows. Every workflow is named with the practice term used on real construction projects. [WORKFLOWS.md](docs/WORKFLOWS.md) explains each one: what it is, why a project needs it and what ICPP does.
 
-<img src="docs/site/icons/lead.svg" width="28" align="left" alt=""> **[Construction Project Management](plugins/icpp-lead/)** (16). Owner decisions, scope, governance and team.  
+<details>
+<summary><img src="docs/site/icons/lead.svg" width="44" align="middle" alt=""> <b>Construction Project Management</b> (16). Owner decisions, scope, governance and team.</summary>
+
 WBS request routing, Bid/no-bid decision, Value engineering study, Owner's project requirements, Minutes and decision log, Project case study, Proposal compliance review, Owner decision log review, Shift handover report, Lessons learned to SOP, Scope and interface matrix, Delegation of authority check, Project execution plan, Competency self-assessment, Stage-gate business case, Stakeholder impact management.
 
-<img src="docs/site/icons/design.svg" width="28" align="left" alt=""> **[Drawing, Spec and BIM Review](plugins/icpp-design/)** (18). Design control before anything is built.  
+[Open the plugin](plugins/icpp-lead/)
+
+</details>
+
+<details>
+<summary><img src="docs/site/icons/design.svg" width="44" align="middle" alt=""> <b>Drawing, Spec and BIM Review</b> (18). Design control before anything is built.</summary>
+
 Constructability review, Outline specification, Accessibility code review, Design review workshop, Exterior visualisation, Interior design options, Visualisation review, Structural coordination query, MEP clash coordination, Drawing revision control, BIM asset inventory, Drawing register, Specification index, Schedule extraction, Code compliance research, IFC package review, Tag reconciliation, Site investigation review.
 
-<img src="docs/site/icons/commercial.svg" width="28" align="left" alt=""> **[Cost Control and Quantity Surveying](plugins/icpp-commercial/)** (15). Cost, contracts and payment.  
+[Open the plugin](plugins/icpp-design/)
+
+</details>
+
+<details>
+<summary><img src="docs/site/icons/commercial.svg" width="44" align="middle" alt=""> <b>Cost Control and Quantity Surveying</b> (15). Cost, contracts and payment.</summary>
+
 Unit rate analysis, QTO verification, Change order pricing, Contract obligations matrix, Contractual notice, EAC cost forecast, Payment application review, Scope gap analysis, Supplier prequalification, Job cost report audit, Cash flow reconciliation, Bid tabulation and levelling, Tender evaluation, Subcontract scope brief, Procurement schedule.
 
-<img src="docs/site/icons/controls.svg" width="28" align="left" alt=""> **[Scheduling and Critical Path](plugins/icpp-controls/)** (10). Time, planning and reporting.  
+[Open the plugin](plugins/icpp-commercial/)
+
+</details>
+
+<details>
+<summary><img src="docs/site/icons/controls.svg" width="44" align="middle" alt=""> <b>Scheduling and Critical Path</b> (10). Time, planning and reporting.</summary>
+
 Construction sequencing study, Productivity analysis, Schedule variance narrative, Lookahead planning, Delay analysis chronology, Weekly progress report, Risk register update, CPM and float analysis, Monthly owner report, Project controls reporting pack.
 
-<img src="docs/site/icons/field.svg" width="28" align="left" alt=""> **[Site Management: RFIs, Quality and Safety](plugins/icpp-field/)** (17). Daily site delivery, quality and safety.  
+[Open the plugin](plugins/icpp-controls/)
+
+</details>
+
+<details>
+<summary><img src="docs/site/icons/field.svg" width="44" align="middle" alt=""> <b>Site Management: RFIs, Quality and Safety</b> (17). Daily site delivery, quality and safety.</summary>
+
 Daily site report, Request for information, Inspection and test plan, Submittal register, Shop drawing review, Job hazard analysis, Toolbox talk, Method statement review, Safety observation close-out, Quality records audit, Mobilisation readiness, Open items log, NCR root cause analysis, Submittal schedule, RFI close-out review, Resubmittal review, Setting-out verification.
 
-<img src="docs/site/icons/handover.svg" width="28" align="left" alt=""> **[Handover and Closeout](plugins/icpp-handover/)** (8). Commissioning, turnover and contract close.  
+[Open the plugin](plugins/icpp-field/)
+
+</details>
+
+<details>
+<summary><img src="docs/site/icons/handover.svg" width="44" align="middle" alt=""> <b>Handover and Closeout</b> (8). Commissioning, turnover and contract close.</summary>
+
 Punch list, Turnover documentation review, Warranty claim management, Lessons learned review, Records archive audit, Commissioning readiness, Operational readiness, Final account reconciliation.
 
-<img src="docs/site/icons/studio.svg" width="28" align="left" alt=""> **[ICPP Studio](docs/ICPP-Studio.zip)** (84). All six plugins in one install.
+[Open the plugin](plugins/icpp-handover/)
+
+</details>
+
+<img src="docs/site/icons/studio.svg" width="44" align="middle" alt=""> **[ICPP Studio](docs/ICPP-Studio.zip)** (84). All six plugins in one install.
 
 ![ICPP workflow breakdown structure: 84 workflows in 6 plugins](docs/site/workflow-breakdown.svg)
 
@@ -124,13 +182,44 @@ python verify.py results/clinic --project examples/cedar-quay
 
 Use your own registers with the [input guide](docs/inputs.md). Keep project data out of version control.
 
+## Test yourself
+
+Read the fictional clinic records, then open each answer.
+
+<details>
+<summary><b>The site foreman holds drawing M-204 C03. Can work continue?</b></summary>
+
+Hold it. The register authorises **C04**. Confirm release and receipt with document control. [See the row](examples/cedar-quay/drawings.csv)
+
+</details>
+<details>
+<summary><b>One unanswered client decision reaches the finish date. Which one?</b></summary>
+
+**DEC-04**. It holds up **RFI-17**, then activity **A20** on the critical path, and cost code **C-20**. [See the chain](examples/review/ICPP-Brief.md)
+
+</details>
+<details>
+<summary><b>A subcontract pays "after receipt of payment from the Employer". What do you check first?</b></summary>
+
+The governing law. Some places bar this kind of term by statute, others allow it. ICPP flags the clause and asks. [Read the fictional draft](examples/precon/Subcontract-draft.txt) and the [legal context](plugins/icpp-commercial/skills/contract-matrix/references/legal-context.md)
+
+</details>
+
+## Tested, with limits stated
+
+The drawing audit was run on a private 70-page residential set from a real project. It read all 53 title blocks correctly and returned 26 located findings, including reused sheet numbers, unfinished notes and one door tag with two sizes. Results, method and what was not tested are in [the test report](docs/TESTING.md).
+
+## Private by design
+
+ICPP collects nothing. It has no account, analytics or tracking, and its Python code makes no network calls. If you use it inside an AI host, that provider handles your files under its own terms. Every result stays a draft for a responsible person. [Privacy and responsible use](PRIVACY.md)
+
 ## Upcoming releases
 
 I’ve developed a **quantity takeoff plugin** and a **full project scheduling framework**. Both are awaiting publication. Download links will appear here.
 
-## Work with Wahid Billah
+## About the author
 
-**Wahid Billah** · Creator and maintainer of ICPP.
+I'm **Wahid Billah**, a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building. ICPP comes from two years of hands-on work and research with AI models in construction, and every answer it gives shows its evidence.
 
 I build custom plugins, run paid pilots, connect reporting systems and lead team workshops. [**Discuss a collaboration**](COLLABORATE.md) · [Email](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en) · [GitHub](https://github.com/WBARE36)
 

@@ -13,6 +13,8 @@ Use the supplied project evidence. Relevant records include Invitation and bidde
 4. Price adjustments only with a visible approved basis.
 5. Check additions and discounts.
 
+Read [bid levelling](references/levelling.md) for level items, adjustment sources and price patterns.
+
 ## Deliverable
 
 Bidder-by-item matrix with raw and normalised totals, unresolved items and reconciliation to original bids.

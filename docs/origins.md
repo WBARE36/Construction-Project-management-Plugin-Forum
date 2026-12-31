@@ -1,6 +1,6 @@
 # Origins and coverage
 
-ICPP began with a construction management register assembled on 28 December 2026. The [reading list](sources.csv) has 223 source pages. It includes public owner manuals, software, educational material and paid standards. Access notes are a snapshot. Check current rights and project applicability at the source.
+ICPP's workflows were chosen from a register of common construction management tasks. The [reading list](sources.csv) has 223 source pages. It includes public owner manuals, software, educational material and paid standards. Access notes are a snapshot. Check current rights and project applicability at the source.
 
 The [crosswalk](crosswalk.csv) maps the 76 identifiers in that register to 76 independently written workflows. The identifiers and links identify the starting use cases. Different tools may cover a similar task in different ways. For example, separate RFI entries lead to drafting a question, monitoring the due date and reviewing the response. These are not drop-in replacements for upstream commands.
 

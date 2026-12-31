@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Scope statement, Wor
 2. Trace supply, installation, attendance, access, testing and restoration for each interface.
 3. Distinguish omissions from express exclusions.
 
+Read [scope and interface matrix](references/interfaces.md) for interfaces that are often missed and the five verbs to allocate.
+
 ## Deliverable
 
 Boundary matrix by trade, unresolved gaps, proposed clarification and acceptance test.

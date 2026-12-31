@@ -1,5 +1,7 @@
 # Security and project confidentiality
 
+ICPP collects no data and has no tracking. Read [privacy and responsible use](PRIVACY.md).
+
 Use fictional records for public issues. Never post client drawings, credentials, contracts, identifying details or production exports.
 
 For a sensitive issue, use GitHub's private vulnerability reporting facility if enabled. If unavailable, [email the maintainer](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Security%20contact) to agree on a private channel before sharing sensitive details. The current release line is the maintenance target.

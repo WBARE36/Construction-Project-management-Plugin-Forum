@@ -9,7 +9,8 @@ from xml.etree import ElementTree as ET
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-HOME = json.loads((ROOT/".github/discovery.json").read_text("utf-8"))["homepage"]
+INFO = json.loads((ROOT/".github/discovery.json").read_text("utf-8"))
+HOME = f"https://{INFO['owner'].lower()}.github.io/{INFO['name']}/"
 
 
 class Metadata(HTMLParser):

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "icpp-controls",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Construction scheduling: critical path (CPM), float, lookahead, delay chronology, risk review and progress reports.",
   "author": {
     "name": "Wahid Billah",
@@ -35,7 +35,7 @@
         ],
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png",
-        "websiteURL": "https://wbare36.github.io/construction-project-management-plugins/#collaborate",
+        "websiteURL": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/blob/main/COLLABORATE.md",
         "capabilities": [
           "Calculates the critical path and float of the remaining work",
           "Builds lookahead plans and delay chronologies",
@@ -50,6 +50,6 @@
       }
     }
   },
-  "homepage": "https://wbare36.github.io/construction-project-management-plugins/#plugins",
-  "repository": "https://github.com/WBARE36/construction-project-management-plugins"
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum#six-plugins-84-workflows",
+  "repository": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
 }

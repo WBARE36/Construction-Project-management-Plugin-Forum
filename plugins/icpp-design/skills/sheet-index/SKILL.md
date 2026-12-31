@@ -12,6 +12,8 @@ Use the supplied project evidence. Relevant records include Drawing and model re
 3. If tools and permission allow, split into a new folder with unique sheet, revision and page names.
 4. Verify output counts.
 
+Read [drawing set audit](references/drawing-set.md) for the full check. For searchable PDFs run `python ../../sheets.py "drawings.pdf"` from this skill folder. It reads title blocks, then reports repeated numbers, gaps, open notes, schedule tags defined twice and cited standards.
+
 ## Deliverable
 
 Source-to-file map, page ranges, scale notes, exceptions and spot-check results.

@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Feasibility estimate
 2. Compare available crews, bonds, design obligations and bid effort with other commitments.
 3. Separate pass gates from preferences.
 
+Read [bid or no-bid decision](references/bid-decision.md) for gates, judgement factors and the decision record.
+
 ## Deliverable
 
 Pursue, clarify or decline recommendation with disqualifiers, assumptions and a named decision maker.

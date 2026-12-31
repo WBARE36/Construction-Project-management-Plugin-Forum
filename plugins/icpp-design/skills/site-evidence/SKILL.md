@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Survey control recor
 2. Overlay the proposed work footprint against each investigation boundary.
 3. Ask specialists to address gaps.
 
+Read [site and ground due diligence](references/site-due-diligence.md) for the evidence list and common gaps.
+
 ## Deliverable
 
 Constraint map in tabular form with evidence date, uncovered area, design assumption at risk and investigation owner.

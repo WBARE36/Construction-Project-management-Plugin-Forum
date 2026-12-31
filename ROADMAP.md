@@ -22,18 +22,16 @@ Wahid Billah has developed two additional tools. Neither is included in the curr
 - Extend the schedule model only with test cases for calendars, constraints and relationship types.
 - Add Arabic examples after review by a bilingual construction practitioner.
 
-## Ideas from the open-source landscape
+## Under consideration
 
-Reviewed public construction projects on GitHub for gaps worth filling with ICPP's evidence-first approach. Ideas only; no code or text was copied.
-
-| Idea | Seen in the ecosystem | ICPP direction |
-| --- | --- | --- |
-| Primavera XER import | Open XER parsers and CPM libraries | Read activities, links and calendars into the critical-path check |
-| IFC requirements checks | buildingSMART IDS and IfcOpenShell tools | Check model data against an agreed information requirement, cite element IDs |
-| Earned value and progress | Open planning and controls toolkits | Add planned, earned and actual value to the cost forecast |
-| Embodied carbon and ESG | Open AI skill collections for construction | A sustainability plugin using BOQ quantities and a user-confirmed carbon factor source |
-| Line-of-balance planning | Location-based planning tools | Time-location view for repetitive work |
-| Regional cost catalogues | Open estimating platforms | Keep rates user-supplied and cited; never bundle licensed cost data |
+| Idea | Direction |
+| --- | --- |
+| Primavera XER import | Read activities, links and calendars into the critical-path check |
+| IFC requirements checks | Check model data against an agreed information requirement, cite element IDs |
+| Earned value and progress | Add planned, earned and actual value to the cost forecast |
+| Embodied carbon and ESG | A sustainability plugin using BOQ quantities and a user-confirmed carbon factor source |
+| Line-of-balance planning | Time-location view for repetitive work |
+| Regional cost catalogues | Keep rates user-supplied and cited; never bundle licensed cost data |
 
 ## Scope
 

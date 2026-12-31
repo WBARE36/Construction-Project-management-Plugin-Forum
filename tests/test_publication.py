@@ -63,7 +63,7 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(manifest["repository"], project)
             ui = manifest["extensions"]["com.openai"]["interface"]
             self.assertEqual(ui["developerName"], author["name"])
-            self.assertEqual(ui["websiteURL"], info["homepage"] + "#collaborate")
+            self.assertEqual(ui["websiteURL"], project + "/blob/main/COLLABORATE.md")
             pages.extend([plugin / "README.md", plugin / "NOTICE.md"])
         for page in pages:
             body = html.unescape(read(page))

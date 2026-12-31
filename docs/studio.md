@@ -11,7 +11,9 @@ The assistant selects the workflow, runs available checks and returns Excel with
 | Request | Expected input | What comes back |
 | --- | --- | --- |
 | safety | Redacted JPG or PNG, inspection notes if available | Located warning text, colour cues and questions for a site reviewer |
-| drawing | Issued PDF and revision register | Comparison of authorised and held labels, reference boxes where located |
+| drawing | Searchable PDF set, with a revision register if available | Sheet register, repeated numbers, gaps, open notes and schedule tags. With a register, authorised and held revisions are compared. |
+| contract | Contract as PDF, DOCX or text | Located terms, risk cues and terms not found, for a contract professional |
+| preconstruction | Tender, contract and drawing files | Drawing audit and contract screen, plus guided bid and risk workflows |
 | rfi | Action register | Late replies, missing closure records and existing queries to follow up |
 | cost | Cost register | Approved amount, forecast, variance and separate pending exposure |
 | delay | Remaining activities and predecessors | Calendar-day critical path and float. A delay claim requires a separate assessment. |

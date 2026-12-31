@@ -1,10 +1,12 @@
 # Work with Wahid Billah
 
+I'm a Civil Engineer and researcher at **King Fahd University of Petroleum & Minerals (KFUPM)**. I study how AI can help run construction projects: digital tools, automation and sustainable building.
+
 ICPP’s six general-purpose plugins cover common construction management tasks. If your team uses its own forms, approval steps or reporting rules, I can build a custom plugin around them. Start with one task and a fictional example of the result you need.
 
 **Email** · [wahidbillah.edu@gmail.com](mailto:wahidbillah.edu@gmail.com?subject=ICPP%20%7C%20Collaboration) for paid work and private enquiries.
 
-**GitHub** · [Start a public collaboration request](https://github.com/WBARE36/construction-project-management-plugins/issues/new?template=collaboration.yml) with a general example only.
+**GitHub** · [Start a public collaboration request](https://github.com/WBARE36/Construction-Project-management-Plugin-Forum/issues/new?template=collaboration.yml) with a general example only.
 
 [GitHub profile](https://github.com/WBARE36) · [LinkedIn](https://sa.linkedin.com/in/wahid-billah-asif-76456b241) · [Google Scholar](https://scholar.google.com/citations?user=4LD5hnUAAAAJ&hl=en)
 

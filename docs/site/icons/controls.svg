@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
-<title id="t">Scheduling and critical path</title>
-<rect x="1" y="1" width="62" height="62" rx="14" fill="#f1f5f3" stroke="#dbe4e2" stroke-width="2"/>
-<g fill="none" stroke="#123141" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-<path d="M12 12v40h40"/><rect x="17" y="17" width="12" height="6" rx="1.5"/><rect x="25" y="27" width="16" height="6" rx="1.5"/><rect x="21" y="37" width="10" height="6" rx="1.5"/><rect x="37" y="45" width="10" height="3" rx="1.5" stroke="#00665e"/><path d="M29 20h4v7M41 30h3v15" stroke="#00665e"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t"><title id="t">Scheduling and critical path</title><rect width="512" height="512" rx="104" fill="#ffcb2b"/><path d="M333.3 140.7L448.5 256L333.3 371.3L218 256Z" fill="#1c2529"/><circle cx="218" cy="256" r="150" fill="#ffffff" stroke="#1c2529" stroke-width="26"/><g transform="translate(218 256) scale(1.16)" fill="none" stroke="#1c2529" stroke-width="13.5" stroke-linejoin="round" stroke-linecap="round"><path d="M-60 0L0-50L60 0L0 50Z"/><circle cx="-68" cy="0" r="24" fill="#fff"/><circle cx="0" cy="-54" r="24" fill="#ffcb2b"/><circle cx="0" cy="54" r="24" fill="#fff"/><circle cx="68" cy="0" r="24" fill="#ffcb2b"/></g></svg>

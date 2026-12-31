@@ -10,6 +10,8 @@ import pdfplumber
 from PIL import Image, ImageOps
 from scipy import ndimage
 
+from .sheets import extract
+
 IMAGE = {".png", ".jpg", ".jpeg"}
 SIGNS = {"danger", "warning", "caution", "hazard", "unsafe", "restricted", "ppe", "fall"}
 MAX_PIXELS = 28_000_000
@@ -62,6 +64,7 @@ def inspect(image, words, ids, vision, native=False, drawing=False):
     problem = ""
     if not native:
         words, problem = ocr(image)
+    stats["words"] = words[:25000]
     stats["reading"] = "PDF text" if native else ("Incomplete OCR" if problem else "OCR")
     marks, present = [], set()
     words = words[:25000]
@@ -117,7 +120,7 @@ def pages(path, ids, vision, drawing=False):
                 x0, top = page.bbox[:2]
                 words = [(w["text"], ((w["x0"]-x0)*sx, (w["top"]-top)*sy,
                                       (w["x1"]-x0)*sx, (w["bottom"]-top)*sy), None)
-                         for w in page.extract_words()]
+                         for w in extract(page)]
                 if len(words) > 25000:
                     raise ValueError("split dense sheet with over 25,000 words")
                 yield inspect(im, words, ids, vision, bool(words), drawing=drawing)

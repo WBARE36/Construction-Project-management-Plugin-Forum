@@ -11,6 +11,8 @@ Use the supplied project evidence. Relevant records include Tender scope package
 2. Reconcile attachments and scope precedence.
 3. Flag missing payment milestones, insurance, submission routes and design interfaces.
 
+Read [flow-down](references/flow-down.md) for the terms to compare with the head contract and the checks before signature.
+
 ## Deliverable
 
 Unexecuted scope schedule, contract particulars, unresolved departures and review questions for counsel.

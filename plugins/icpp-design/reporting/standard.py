@@ -40,6 +40,8 @@ def checked(skill):
 def visual(mark):
     if mark and mark["method"]=="PDF text" and mark["kind"]=="Record":
         return rating("location","A record identifier occurs at this PDF location.","Original sheet and issue register")
+    if mark and mark["method"]=="PDF text" and mark["kind"] in ("Title block","Open note"):
+        return rating("location","The quoted text occurs at this PDF location.","Original sheet and issue register")
     if mark:
         return rating("visual","A visual cue or label requires confirmation. It establishes no site condition.",
                       "Original image and a competent person's inspection")

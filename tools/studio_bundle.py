@@ -30,7 +30,9 @@ def build_studio(dest):
 
     add("tools/evidence.py","evidence.py")
     add("tools/search.py","search.py")
-    for path in ("LICENSE","OUTPUT.md","STANDARDS.md","TRADES.md","NOTICE.md","AGENTS.md","CLAUDE.md","GEMINI.md",
+    add("studio/sheets.py","sheets.py")
+    add("studio/clauses.py","clauses.py")
+    for path in ("LICENSE","OUTPUT.md","STANDARDS.md","TRADES.md","PRIVACY.md","NOTICE.md","AGENTS.md","CLAUDE.md","GEMINI.md",
                  "start.py","review.py","brief.py","icpp.py","verify.py","requirements.txt",
                  "Install-Codex.cmd","Install-Codex.command","Run-ICPP.cmd","Run-ICPP.command","studio/report.xlsx","studio/view.html","assets/report.css",
                  "docs/workflows.csv","docs/studio.md","docs/origins.md","docs/crosswalk.csv",

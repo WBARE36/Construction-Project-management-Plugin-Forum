@@ -1,11 +1,10 @@
 {
   "owner": "WBARE36",
-  "name": "construction-project-management-plugins",
-  "description": "ICPP offers 6 general-purpose construction project management AI plugins and 84 skills. Start with one word for an Excel review and marked drawings. Basic AI chat experience is enough for guided use after setup. Quantity takeoff and the full scheduling framework are upcoming. Contact Wahid Billah for custom plugins.",
+  "name": "Construction-Project-management-Plugin-Forum",
+  "description": "6 general-purpose construction project management plugins and 84 workflows for Claude, ChatGPT, Gemini and OpenCode. Preconstruction, contracts, drawings, cost, schedule, site and handover, with cited evidence and local Python checks. Contact Wahid Billah for custom plugins.",
   "topics": [
     "construction-project-management",
     "construction-management",
-    "construction",
     "project-management",
     "project-controls",
     "construction-scheduling",
@@ -16,13 +15,14 @@
     "agent-skills",
     "claude-code",
     "codex",
-    "python",
     "icpp",
     "construction-technology",
     "document-control",
     "csi-masterformat",
     "opencode",
-    "gemini-cli"
+    "preconstruction",
+    "contract-management",
+    "drawing-review"
   ],
-  "homepage": "https://wbare36.github.io/construction-project-management-plugins/"
+  "homepage": "https://github.com/WBARE36/Construction-Project-management-Plugin-Forum"
 }
